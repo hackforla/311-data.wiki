@@ -1,1 +1,104 @@
-# Date
+# Date: 07-09-19
+
+## Attendees:
+Kevin Chrzanowski
+
+Russell Tan
+
+Joshua Marx
+
+Armett Johnson
+
+Lauren Sandberg
+
+Long Nguyen
+
+Rose Pender
+
+Bobby Araiza
+
+## Agenda:
+
+- Establish who needs admin access to github
+- ***DELIVERABLE*** Draft email for NC people about 311 data meeting (last Tues of the month)
+  - What is CodeForAmerica very brief
+  - What is Hackforla very brief
+  - Get them excited for the meeting
+    - Imagine the possibilities with 311 data at your fingertips
+  - Overview of the meeting and whats to be covered
+    - Brief on the questions that we have
+  - Mention cookies to encourage attendance
+- ***DELIVERABLE*** Draft Google survey Q&#39;s -\&gt; Bonnie will create actual survey
+  - Do you know about 311 data
+  - Do you use 311 data
+  - Are you a member of leadership or a regular councilmember?
+
+## Notes:
+- Link to deliverables: [https://docs.google.com/document/d/12JQ46SVsyywmdwEFPpE-Q1xFHdXNIP-AnbSaPKs0Kvk/edit#heading=h.k0arncwly1xs](https://docs.google.com/document/d/12JQ46SVsyywmdwEFPpE-Q1xFHdXNIP-AnbSaPKs0Kvk/edit#heading=h.k0arncwly1xs)
+- Link to survey: [https://docs.google.com/forms/d/1N\_cY23y4u04oHOlkyQId-K3k11J23lUGwMljmNHpmMk/edit](https://docs.google.com/forms/d/1N_cY23y4u04oHOlkyQId-K3k11J23lUGwMljmNHpmMk/edit)
+
+## Next Steps:
+- Create github admin snazzyness
+- Create brief write-ups of prototypes for voting/final sign off
+  - [https://docs.google.com/document/d/1CNEJ1yAa41WbjMLYDB-UuTUjnd51X5tTJ9kWVQlH9NM/edit#](https://docs.google.com/document/d/1CNEJ1yAa41WbjMLYDB-UuTUjnd51X5tTJ9kWVQlH9NM/edit#)
+- Create a market-analysis report (Overview of what&#39;s already there)
+  - What&#39;s out there
+  - How are other people using these?
+  - Prevent hours of explaining what&#39;s out there
+- Clean up documentation
+  - Utilize githubs tooling
+
+# Date: 07-02-19
+
+## Attendees:
+Russell Tan
+
+Joshua Marx
+
+Armett Johnson
+
+Lauren Sandberg
+
+Long Nguyen
+
+Rose Pender
+
+Bobby Araiza
+
+Kenneth Wyrick
+
+## Agenda:
+- Goals
+  - Continue brainstorming and thinking about what we might be able to do with the data
+  - Determine what frameworks we&#39;d like to use
+  - Prototype
+    - Machine learning model
+    - Explore correlations prototype
+      - Russell
+    - Explore YoY MoM WoW diffing prototype on particular columns
+
+## Notes:
+- Our knowledge base…
+  - Spark is the easiest machine learning framework (from Python)
+  - JavaScript
+  - D3 for visualization
+- Colaboratory
+  - Free tool for python collaboration
+  - [https://colab.research.google.com/](https://colab.research.google.com/)
+- Department of Transportation update re: 311
+  - Adding data on calls re: scooters!
+    - All scooter operators must comply
+    - You can now report on all kinds of stuff - where they&#39;re parked, multiple people on a single scooter, etc.
+  - MDS - Mobility Data Specification
+    - [https://github.com/CityOfLosAngeles/mobility-data-specification](https://github.com/CityOfLosAngeles/mobility-data-specification)
+- Open Questions:
+  - Success Metrics…
+    - Are we counting number of calls vs. number of actual incidents? (i.e. what if multiple people call about the same issue?)
+    - Issue created date vs. closed date (time to close)?
+
+## Next Steps:
+- Overview of prototype findings
+- Continue hacking on prototypes
+- Continue brainstorming
+
+
