@@ -4,7 +4,7 @@
 <a href="https://github.com/hackforla/311-data/wiki/Prototype-Proposals">Prototype Proposals</a>  
 <details>
   <summary>
-    <a href="https://github.com/hackforla/311-data/wiki/Agenda">Agendas Home</a>
+    <a href="https://github.com/hackforla/311-data/wiki/Agendas-Home">Agendas Home</a>
   </summary>
   <ul>
     <li>
@@ -17,7 +17,7 @@
 </details>
 <details>
   <summary>
-    <a href="https://github.com/hackforla/311-data/wiki/Resources">Resources Home</a>
+    <a href="https://github.com/hackforla/311-data/wiki/Resources-Home">Resources Home</a>
   </summary>
   <ul>
     <li>
