@@ -1,33 +1,16 @@
 Welcome to the 311-data wiki!
 
-# Project Defintion
+# Project Definition
 Empower Neighborhood Associations to Improve analysis of their initiatives using 311 data
 
-## Resources
-[Empower LA - HfLA Initial Meeting](https://docs.google.com/document/d/19jrYWjq_FfQbuqTfnwJFruWEo9pPF0R0qh4njDZsuzM)
-
-[Empower LA - HfLA Initial Questions](https://docs.google.com/document/d/14WRgY_vjqG0FFLUPrB3Z4iARfm7cAsN3w0gjqdtoyjw/)
-
-[Raw 311 data by year](https://data.lacity.org/browse?category=A+Well+Run+City&limitTo=filters&q=%22MyLA311+Service+Request+Data+201%22&sortBy=relevance)
-
-## Existing 311 visualization tools:
-[Link to resources wiki]()
-
-## People involved in the project
-[311-Data Roster](https://docs.google.com/spreadsheets/d/1CZHH_91zTb9avfsJG9MtakCqbhLWQzTyTtQVNDqKqyM/edit#gid=0)
-
-Facilitator to Stakeholder: [EmpowerLA](http://empowerla.org/)
-
-## Agendas
-[311-Data Agendas](https://docs.google.com/document/d/1Dr-AiOEBOGKDrAm7O2fxoZul2z5uSXH032QRzcUCYd0/edit)
+## [Resources](https://github.com/hackforla/311-data/wiki/Resources-Home)
+## [Existing 311 visualization tools](https://github.com/hackforla/311-data/wiki/Existing-Tools)
+## [People involved in the project](https://github.com/hackforla/311-data/wiki/Team)
+## [Agendas](https://github.com/hackforla/311-data/wiki/Agendas-Home)
+## [Deliverables](https://github.com/hackforla/311-data/wiki/Deliverables)
 
 ## Working Documents
 [Diff Dashboard](https://docs.google.com/document/d/1CNEJ1yAa41WbjMLYDB-UuTUjnd51X5tTJ9kWVQlH9NM/edit)
-
-## Deliverables
-[Email to NC Members](https://docs.google.com/document/d/12JQ46SVsyywmdwEFPpE-Q1xFHdXNIP-AnbSaPKs0Kvk/edit#)
-
-[NC initial survey](https://drive.google.com/open?id=1N_cY23y4u04oHOlkyQId-K3k11J23lUGwMljmNHpmMk)
 
 ### Empty Docs
 [2](https://docs.google.com/document/d/1_x34EPUycr6qN9FvDxc82Kx32AEapYjO4IRQqMgH2Vs/)
