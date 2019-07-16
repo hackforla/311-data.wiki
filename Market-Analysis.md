@@ -1,1 +1,1 @@
-# Competitors
+[Competitor Analysis](https://docs.google.com/spreadsheets/d/1mR1ohsLm7-jRO28nOxbEziI-ogV3gEr05A3D-uW_OxY) 
