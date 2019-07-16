@@ -2,6 +2,7 @@
 <br>
 <a href="https://github.com/hackforla/311-data/wiki/Team">Team</a>  
 <a href="https://github.com/hackforla/311-data/wiki/Prototype-Proposals">Prototype Proposals</a>  
+<a href="https://github.com/hackforla/311-data/wiki/Deliverables">Deliverables</a>  
 <details>
   <summary>
     <a href="https://github.com/hackforla/311-data/wiki/Agendas-Home">Agendas Home</a>
