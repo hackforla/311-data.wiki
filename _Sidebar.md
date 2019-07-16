@@ -22,9 +22,6 @@
   </summary>
   <ul>
     <li>
-      <a href="https://github.com/hackforla/311-data/wiki/Market-Analysis">Market Analysis</a>
-    </li>
-    <li>
       <a href="https://github.com/hackforla/311-data/wiki/Existing-Tools">Existing Tools</a>
     </li>
   </ul
