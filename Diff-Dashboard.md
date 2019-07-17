@@ -1,4 +1,3 @@
-
 # Diff Dashboard Brainstorm 
 ## Engineering:
 ### Stack:
@@ -14,6 +13,7 @@
   * Be able to see selections in a reasonable amount of time
   * Only if time allows, not terribly necessary
 
+*** 
 ## UI/UX:
   * Define a slick color scheme
   * Mock out a basic MVP
@@ -22,6 +22,7 @@
   * Develop user persona
   * Competitive/comparative analysis of existing, similar products (if applicable)
 
+*** 
 ## Business
   * Improve on description above
   * Have an elevator pitch
