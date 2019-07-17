@@ -3,12 +3,20 @@
 ## Diff Dashboard
 Description: A tool that enables easy comparisons on a column given a time frame.
 Value Prop:
+Feasibility:
+Business Value: 
 
-## Visualizing Correlations among unrelated data
+*** 
+## Gov Correlations
 Description: A tool that reveals unexpected correlations among all open data(or whatever is feasible)
 Value Prop:
+Feasibility:
+Business Value:
 
-## Machine learning...thing?
+*** 
+## Initiative ROI...ROII(Return on initiative investment)
 Description: Given a known budget towards an initiative, predict the efficiency given variable investment.
 Value Prop: Enable councils to optimize ROI
+Feasibility:
+Business Value:
 
