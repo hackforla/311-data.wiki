@@ -1,6 +1,6 @@
 # Date: 07-16-19
 
-## Attendees: Lauren Sandberg, Joshua Marx, Rose Pender
+## Attendees: Lauren Sandberg, Joshua Marx, Lexie Ulven
 
 ## Agenda:
 - Fill out [Team Roster](https://docs.google.com/spreadsheets/d/1c4pYPX8YgSzkZ4iE8fOG98py56n4umUmlq5FQ40yniI/edit#gid=0)
