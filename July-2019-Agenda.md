@@ -86,13 +86,13 @@ Bobby Araiza
 # Date: 07-02-19
 
 ## Attendees:
-Russell Tan
-Joshua Marx
-Armett Johnson
-Lauren Sandberg
-Long Nguyen
-Rose Pender
-Bobby Araiza
+Russell Tan,
+Joshua Marx,
+Armett Johnson,
+Lauren Sandberg,
+Long Nguyen,
+Rose Pender,
+Bobby Araiza,
 Kenneth Wyrick
 
 ## Agenda:
