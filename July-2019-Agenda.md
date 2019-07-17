@@ -31,8 +31,9 @@ Rose Pender
 - Agreed to move forward with the Diff Dashboard (primary goal) and Initiative ROI/ROII (stretch goal) prototypes
 
 ## Next Steps:
-- Review agenda outline a final time before July 30th meeting
-- Review survey results
+- Kevin to fill out comparison criteria section of Market Analysis report
+- Review agenda outline a final time before July 30th meeting, determine who is doing/saying what
+- Review NC survey results
 - Consider generating visualizations of survey results to share with NC members
 
 
