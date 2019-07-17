@@ -1,8 +1,24 @@
-<a href="https://github.com/hackforla/311-data/wiki">Home</a>
-<br>
+<a href="https://github.com/hackforla/311-data/wiki">Home</a>  
 <a href="https://github.com/hackforla/311-data/wiki/Team">Team</a>  
-<a href="https://github.com/hackforla/311-data/wiki/Prototype-Proposals">Prototype Proposals</a>  
 <a href="https://github.com/hackforla/311-data/wiki/Deliverables">Deliverables</a>  
+
+<details>
+  <summary>
+    <a href="https://github.com/hackforla/311-data/wiki/Prototype-Proposals">Prototype Proposals</a>  
+  </summary>
+  <ul>
+    <li>
+      <a href="https://github.com/hackforla/311-data/wiki/Diff-Dashboard">Diff Dashboard</a>    
+    </li>
+    <li>
+      <a href="https://github.com/hackforla/311-data/wiki/Gov-Correlations">Gov Correlations</a>    
+    </li>
+    <li>
+      <a href="https://github.com/hackforla/311-data/wiki/Initiative-ROI">Initiative ROI</a>    
+    </li>
+  </ul>
+</details>
+
 <details>
   <summary>
     <a href="https://github.com/hackforla/311-data/wiki/Agendas-Home">Agendas Home</a>
@@ -16,6 +32,7 @@
     </li>
   </ul>
 </details>
+
 <details>
   <summary>
     <a href="https://github.com/hackforla/311-data/wiki/Resources-Home">Resources Home</a>
