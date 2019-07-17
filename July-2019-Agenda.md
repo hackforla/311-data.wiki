@@ -22,7 +22,7 @@
 - Drafted detailed outline for NC Member meeting agenda
 - Room, projector, etc. are all reserved for NC Member meeting
 - Decided to remove the Gov Correlations prototype idea at this point
-- Agreed to move forward with a combo Diff Dashboard and Initiative ROI/ROII (stretch goal) prototype
+- Agreed to move forward with the Diff Dashboard (primary goal) and Initiative ROI/ROII (stretch goal) prototypes
 
 ## Next Steps:
 - Review agenda outline a final time before July 30th meeting
