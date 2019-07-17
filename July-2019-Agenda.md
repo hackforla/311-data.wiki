@@ -1,20 +1,35 @@
+# Date: 07-16-19
+
+## Attendees:
+
+## Agenda:
+- Overview of github administration items
+- Create brief write-ups of prototypes for voting/final sign off
+  - [https://docs.google.com/document/d/1CNEJ1yAa41WbjMLYDB-UuTUjnd51X5tTJ9kWVQlH9NM/edit#](https://docs.google.com/document/d/1CNEJ1yAa41WbjMLYDB-UuTUjnd51X5tTJ9kWVQlH9NM/edit#)
+- Review market-analysis report (Overview of what&#39;s already there)
+  - What&#39;s out there
+  - How are other people using these?
+  - Prevent hours of explaining what&#39;s out there
+- Review github documentation
+  - wiki
+  - readme's
+
+## Notes:
+
+## Next Steps:
+
+***
+
 # Date: 07-09-19
 
 ## Attendees:
 Kevin Chrzanowski
-
 Russell Tan
-
 Joshua Marx
-
 Armett Johnson
-
 Lauren Sandberg
-
 Long Nguyen
-
 Rose Pender
-
 Bobby Araiza
 
 ## Agenda:
@@ -48,23 +63,18 @@ Bobby Araiza
 - Clean up documentation
   - Utilize githubs tooling
 
+***
+
 # Date: 07-02-19
 
 ## Attendees:
 Russell Tan
-
 Joshua Marx
-
 Armett Johnson
-
 Lauren Sandberg
-
 Long Nguyen
-
 Rose Pender
-
 Bobby Araiza
-
 Kenneth Wyrick
 
 ## Agenda:
@@ -100,5 +110,3 @@ Kenneth Wyrick
 - Overview of prototype findings
 - Continue hacking on prototypes
 - Continue brainstorming
-
-
