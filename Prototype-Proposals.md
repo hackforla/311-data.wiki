@@ -1,13 +1,13 @@
 # Project prototype proposals for 07-30-19
 
 ## Diff Dashboard
-Description: A tool that enables easy comparisons on a column given a time frame.  
+Description: A  that enables easy comparisons on a column given a time frame.  
 Value Prop:    
 Engr Feasibility:  
 Business Value:   
 
 *** 
-## Gov Correlations
+## ~Gov Correlations~
 Description: A tool that reveals unexpected correlations among all open data(or whatever is feasible)  
 Value Prop:  
 Engr Feasibility:  
