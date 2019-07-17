@@ -1,11 +1,11 @@
 # Date: 07-16-19
 
 ## Attendees:
-Lauren Sandberg
-Joshua Marx
-Lexie Ulven
-Kevin Chrzanowski
-Russell Tan
+Lauren Sandberg,
+Joshua Marx,
+Lexie Ulven,
+Kevin Chrzanowski,
+Russell Tan,
 Rose Pender
 
 ## Agenda:
@@ -41,13 +41,13 @@ Rose Pender
 # Date: 07-09-19
 
 ## Attendees:
-Kevin Chrzanowski
-Russell Tan
-Joshua Marx
-Armett Johnson
-Lauren Sandberg
-Long Nguyen
-Rose Pender
+Kevin Chrzanowski,
+Russell Tan,
+Joshua Marx,
+Armett Johnson,
+Lauren Sandberg,
+Long Nguyen,
+Rose Pender,
 Bobby Araiza
 
 ## Agenda:
