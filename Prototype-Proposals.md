@@ -1,9 +1,9 @@
 # Project prototype proposals for 07-30-19
 
 ## Diff Dashboard
-Description: A tool that enables comparisons between two or more variables for a given time period.  
-Value Prop:    
-Engr Feasibility:  
+Description: A tool/dashboard that enables comparisons between two or more variables(such as call volume) for different time periods(Year over Year, Month over Month, Week over Week).   
+Value Prop: Initiative tracking over time    
+Engr Feasibility: 8/10  
 Business Value:   
 
 *** 
