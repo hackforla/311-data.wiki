@@ -26,6 +26,8 @@
 
 ## Next Steps:
 - Review agenda outline a final time before July 30th meeting
+- Review survey results
+- Consider generating visualizations of survey results to share with NC members
 
 
 ***
