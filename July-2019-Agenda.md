@@ -6,7 +6,8 @@ Joshua Marx,
 Lexie Ulven,
 Kevin Chrzanowski,
 Russell Tan,
-Rose Pender
+Rose Pender,
+Armett Johnson
 
 ## Agenda:
 - Review [email](https://docs.google.com/document/d/16ZXh9dYMYe1SDMlMXj9-lZVARIpTflWZO6rcrev5cqQ/edit) that went out to NC Members
