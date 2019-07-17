@@ -3,6 +3,9 @@
 ## Attendees:
 
 ## Agenda:
+- Fill out [Team Roster](https://docs.google.com/spreadsheets/d/1c4pYPX8YgSzkZ4iE8fOG98py56n4umUmlq5FQ40yniI/edit#gid=0)
+- Review [email](https://docs.google.com/document/d/16ZXh9dYMYe1SDMlMXj9-lZVARIpTflWZO6rcrev5cqQ/edit) that went out to NC Members
+- Begin outline of NC Member meeting agenda
 - Overview of github administration items
 - Create brief write-ups of prototypes for voting/final sign off
   - [Prototype proposals wiki](https://github.com/hackforla/311-data/wiki/Prototype-Proposals)
