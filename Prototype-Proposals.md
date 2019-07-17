@@ -8,9 +8,9 @@ Business Value:
 
 *** 
 ## Initiative ROI...ROII(Return on initiative investment)
-Description: Given a known budget towards an initiative, predict the value added given an investment.  
-Value Prop: Enable councils to optimize ROI  
-Engr Feasibility:  
+Description: Given a known budget towards an initiative and prior budget allocations, predict the value added(ROI) given a variable investment change.  
+Value Prop: Enable councils to optimize ROI and enable real time decision making  
+Engr Feasibility: 5/10  
 Business Value:  
 
 *** 
