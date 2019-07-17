@@ -18,10 +18,15 @@
   - [Prototype proposals wiki](https://github.com/hackforla/311-data/wiki/Prototype-Proposals)
   - [Google Doc](https://docs.google.com/document/d/1CNEJ1yAa41WbjMLYDB-UuTUjnd51X5tTJ9kWVQlH9NM/edit#)
 
-
 ## Notes:
+- Drafted detailed outline for NC Member meeting agenda
+- Room, projector, etc. are all reserved for NC Member meeting
+- Decided to remove the Gov Correlations prototype idea at this point
+- Agreed to move forward with a combo Diff Dashboard and Initiative ROI/ROII (stretch goal) prototype
 
 ## Next Steps:
+- Review agenda outline a final time before July 30th meeting
+
 
 ***
 
