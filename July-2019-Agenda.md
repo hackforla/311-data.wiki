@@ -35,6 +35,7 @@ Rose Pender
 - Review agenda outline a final time before July 30th meeting, determine who is doing/saying what
 - Review NC survey results
 - Consider generating visualizations of survey results to share with NC members
+- Prototype or mock-up Diff Dashboard/Initiative ROI/ROII example for NC meeting
 
 
 ***
