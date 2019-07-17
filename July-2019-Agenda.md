@@ -13,7 +13,7 @@
   - What&#39;s out there
   - How are other people using these?
   - Prevent hours of explaining what&#39;s out there
-- Begin [outline of NC Member meeting agenda](https://docs.google.com/document/d/1xYLLPItCCnBltj-WZw5VxoHfxVTArrGQ5ywkRE_r3v8/edit?usp=sharing) for July 30th: 
+- Begin [outline of NC Member meeting agenda](https://docs.google.com/document/d/1xYLLPItCCnBltj-WZw5VxoHfxVTArrGQ5ywkRE_r3v8/edit?usp=sharing) for July 30th
 - Create brief write-ups of prototypes for voting/final sign off
   - [Prototype proposals wiki](https://github.com/hackforla/311-data/wiki/Prototype-Proposals)
   - [Google Doc](https://docs.google.com/document/d/1CNEJ1yAa41WbjMLYDB-UuTUjnd51X5tTJ9kWVQlH9NM/edit#)
