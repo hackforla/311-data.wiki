@@ -15,7 +15,7 @@ Rose Pender
   - wiki
   - readmes
 - Overview of github administration items
-- Review market-analysis report (Overview of what&#39;s already there)
+- Review [market-analysis report](https://docs.google.com/spreadsheets/d/1mR1ohsLm7-jRO28nOxbEziI-ogV3gEr05A3D-uW_OxY/edit?usp=sharing) (Overview of what&#39;s already there)
   - What&#39;s out there
   - How are other people using these?
   - Prevent hours of explaining what&#39;s out there
