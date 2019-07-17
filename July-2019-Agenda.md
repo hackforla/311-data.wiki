@@ -3,20 +3,21 @@
 ## Attendees: Lauren Sandberg, Joshua Marx, Lexie Ulven, Kevin Chrzanowski, Russell Tan
 
 ## Agenda:
-- Fill out [Team Roster](https://docs.google.com/spreadsheets/d/1c4pYPX8YgSzkZ4iE8fOG98py56n4umUmlq5FQ40yniI/edit#gid=0)
 - Review [email](https://docs.google.com/document/d/16ZXh9dYMYe1SDMlMXj9-lZVARIpTflWZO6rcrev5cqQ/edit) that went out to NC Members
-- Begin outline of NC Member meeting agenda for July 30th
+- Fill out [Team Roster](https://docs.google.com/spreadsheets/d/1c4pYPX8YgSzkZ4iE8fOG98py56n4umUmlq5FQ40yniI/edit#gid=0)
+- Review github documentation
+  - wiki
+  - readmes
 - Overview of github administration items
-- Create brief write-ups of prototypes for voting/final sign off
-  - [Prototype proposals wiki](https://github.com/hackforla/311-data/wiki/Prototype-Proposals)
-  - [Google Doc](https://docs.google.com/document/d/1CNEJ1yAa41WbjMLYDB-UuTUjnd51X5tTJ9kWVQlH9NM/edit#)
 - Review market-analysis report (Overview of what&#39;s already there)
   - What&#39;s out there
   - How are other people using these?
   - Prevent hours of explaining what&#39;s out there
-- Review github documentation
-  - wiki
-  - readme's
+- Begin outline of NC Member meeting agenda for July 30th
+- Create brief write-ups of prototypes for voting/final sign off
+  - [Prototype proposals wiki](https://github.com/hackforla/311-data/wiki/Prototype-Proposals)
+  - [Google Doc](https://docs.google.com/document/d/1CNEJ1yAa41WbjMLYDB-UuTUjnd51X5tTJ9kWVQlH9NM/edit#)
+
 
 ## Notes:
 
