@@ -1,12 +1,7 @@
 # Date: 06-25-19
 
 ## Attendees:
-Russell Tan (slack:Russell Tan, gh: sellnat77)
-Winston Laoh (slack: winston, gh: wlaoh)
-Joshua Marx (slack: Joshua Marx, gh: brodly)
-Harsh Bhatt (slack: Harsh Bhatt)
-Armett Johnson
-Kenneth Wyrick
+Please see [Team Roster](https://docs.google.com/spreadsheets/d/1c4pYPX8YgSzkZ4iE8fOG98py56n4umUmlq5FQ40yniI/edit#gid=0) for record of all session attendees.
 
 ## Agenda:
 - Administrative setup of github repo
@@ -35,14 +30,7 @@ Notes:
 # Date: 06-18-19
 
 ## Attendees:
-Russell Tan (slack:Russell Tan, gh: sellnat77)
-Winston Laoh (slack: winston, gh: wlaoh)
-Dean Church (slack:dean, gh: rankazze)
-Joshua Marx(slack: Joshua Marx, gh: brodly)
-Armett Johnson (slack: Armett Johnson, gh: moneymett)
-Harsh Bhatt (slack: Harsh Bhatt)
-Lauren Sandberg (slack: Lauren Sandberg, gh: laurenjsandberg)
-Nathan Danielsen (gh: ndanielsen)
+Please see [Team Roster](https://docs.google.com/spreadsheets/d/1c4pYPX8YgSzkZ4iE8fOG98py56n4umUmlq5FQ40yniI/edit#gid=0) for record of all session attendees.
 
 ## Agenda:
 
