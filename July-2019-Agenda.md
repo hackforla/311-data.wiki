@@ -1,6 +1,7 @@
 # Date: 07-23-19
 
 ## Attendees:
+Please see [Team Roster](https://docs.google.com/spreadsheets/d/1c4pYPX8YgSzkZ4iE8fOG98py56n4umUmlq5FQ40yniI/edit#gid=0) for record of all session attendees.
 
 ## Agenda:
 - Officially establish roles and team lead/representative
@@ -26,13 +27,7 @@ prototypes
 # Date: 07-16-19
 
 ## Attendees:
-Lauren Sandberg,
-Joshua Marx,
-Lexie Ulven,
-Kevin Chrzanowski,
-Russell Tan,
-Rose Pender,
-Armett Johnson
+Please see [Team Roster](https://docs.google.com/spreadsheets/d/1c4pYPX8YgSzkZ4iE8fOG98py56n4umUmlq5FQ40yniI/edit#gid=0) for record of all session attendees.
 
 ## Agenda:
 - Review [email](https://docs.google.com/document/d/16ZXh9dYMYe1SDMlMXj9-lZVARIpTflWZO6rcrev5cqQ/edit) that went out to NC Members
@@ -69,14 +64,7 @@ Armett Johnson
 # Date: 07-09-19
 
 ## Attendees:
-Kevin Chrzanowski,
-Russell Tan,
-Joshua Marx,
-Armett Johnson,
-Lauren Sandberg,
-Long Nguyen,
-Rose Pender,
-Bobby Araiza
+Please see [Team Roster](https://docs.google.com/spreadsheets/d/1c4pYPX8YgSzkZ4iE8fOG98py56n4umUmlq5FQ40yniI/edit#gid=0) for record of all session attendees.
 
 ## Agenda:
 
@@ -114,14 +102,7 @@ Bobby Araiza
 # Date: 07-02-19
 
 ## Attendees:
-Russell Tan,
-Joshua Marx,
-Armett Johnson,
-Lauren Sandberg,
-Long Nguyen,
-Rose Pender,
-Bobby Araiza,
-Kenneth Wyrick
+Please see [Team Roster](https://docs.google.com/spreadsheets/d/1c4pYPX8YgSzkZ4iE8fOG98py56n4umUmlq5FQ40yniI/edit#gid=0) for record of all session attendees.
 
 ## Agenda:
 - Goals
