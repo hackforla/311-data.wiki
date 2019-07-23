@@ -1,3 +1,28 @@
+# Date: 07-23-19
+
+## Attendees:
+
+## Agenda:
+- Officially establish roles and team lead/representative
+- Fill out [Team Roster](https://docs.google.com/spreadsheets/d/1c4pYPX8YgSzkZ4iE8fOG98py56n4umUmlq5FQ40yniI/edit#gid=0)
+- Continue [outline of NC Member meeting agenda](https://docs.google.com/document/d/1xYLLPItCCnBltj-WZw5VxoHfxVTArrGQ5ywkRE_r3v8/edit?usp=sharing) for July 30th
+  - Split up who says what and presentation slides/demo (if necessary)
+- Review write-ups of prototypes for voting/final sign off
+  - [Prototype proposals wiki](https://github.com/hackforla/311-data/wiki/Prototype-Proposals)
+  - [Google Doc](https://docs.google.com/document/d/1CNEJ1yAa41WbjMLYDB-UuTUjnd51X5tTJ9kWVQlH9NM/edit#)
+- Review comparison criteria section of Market Analysis report
+- Review NC survey results
+  - Consider generating visualizations of survey results to share with NC members
+- Prototype or mock-up Diff Dashboard/Initiative ROI/ROII example for NC meeting
+prototypes
+
+## Notes:
+
+## Next Steps:
+
+
+***
+
 # Date: 07-16-19
 
 ## Attendees:
