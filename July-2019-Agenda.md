@@ -1,24 +1,25 @@
+### Running Roll Call: [Team Roll Call](https://docs.google.com/spreadsheets/d/1CZHH_91zTb9avfsJG9MtakCqbhLWQzTyTtQVNDqKqyM/edit#gid=0)
+
+***
+
 # Date: 07-23-19
 
-## Attendees:
-Please see [Team Roll Call](https://docs.google.com/spreadsheets/d/1CZHH_91zTb9avfsJG9MtakCqbhLWQzTyTtQVNDqKqyM/edit#gid=0) for record of all session attendees.
-
 ## Agenda:
-- Officially establish roles and team lead/representative
-- Fill out [Team Roster](https://docs.google.com/spreadsheets/d/1c4pYPX8YgSzkZ4iE8fOG98py56n4umUmlq5FQ40yniI/edit#gid=0)
-- Continue [outline of NC Member meeting agenda](https://docs.google.com/document/d/1xYLLPItCCnBltj-WZw5VxoHfxVTArrGQ5ywkRE_r3v8/edit?usp=sharing) for July 30th
-  - Split up who says what and presentation slides/demo (if necessary)
-- Review write-ups of prototypes for voting/final sign off
-  - [Prototype proposals wiki](https://github.com/hackforla/311-data/wiki/Prototype-Proposals)
-  - [Google Doc](https://docs.google.com/document/d/1CNEJ1yAa41WbjMLYDB-UuTUjnd51X5tTJ9kWVQlH9NM/edit#)
-- Review comparison criteria section of Market Analysis report
-- Review NC survey results
+- [ ] Officially establish roles and team lead/representative
+- [ ] Fill out [Team Roster](https://docs.google.com/spreadsheets/d/1c4pYPX8YgSzkZ4iE8fOG98py56n4umUmlq5FQ40yniI/edit#gid=0)
+- [ ] Continue [outline of NC Member meeting agenda](https://docs.google.com/document/d/1xYLLPItCCnBltj-WZw5VxoHfxVTArrGQ5ywkRE_r3v8/edit?usp=sharing) for July 30th
+  - [ ] Split up who says what and presentation slides/demo (if necessary)
+- [ ] Review write-ups of prototypes for voting/final sign off
+  - [ ] [Prototype proposals wiki](https://github.com/hackforla/311-data/wiki/Prototype-Proposals)
+  - [ ] [Google Doc](https://docs.google.com/document/d/1CNEJ1yAa41WbjMLYDB-UuTUjnd51X5tTJ9kWVQlH9NM/edit#)
+- [ ] Review comparison criteria section of Market Analysis report
+- [ ] Review NC survey results
   - Consider generating visualizations of survey results to share with NC members
-- Prototype or mock-up Diff Dashboard/Initiative ROI/ROII example for NC meeting
+- [ ] Prototype or mock-up Diff Dashboard/Initiative ROI/ROII example for NC meeting
 prototypes
-- Finish card for web side
-- Create follow up list of people that didnt fill out the survey
-  - and those who did?
+- [ ] Finish card for web side
+- [ ] Create follow up list of people that didn't fill out the survey
+  - [ ]and those who did?
 
 ## Notes:
 
@@ -28,10 +29,6 @@ prototypes
 ***
 
 # Date: 07-16-19
-
-## Attendees:
-Please see [Team Roll Call](https://docs.google.com/spreadsheets/d/1CZHH_91zTb9avfsJG9MtakCqbhLWQzTyTtQVNDqKqyM/edit#gid=0) for record of all session attendees.
-
 
 ## Agenda:
 - Review [email](https://docs.google.com/document/d/16ZXh9dYMYe1SDMlMXj9-lZVARIpTflWZO6rcrev5cqQ/edit) that went out to NC Members
@@ -67,10 +64,6 @@ Please see [Team Roll Call](https://docs.google.com/spreadsheets/d/1CZHH_91zTb9a
 
 # Date: 07-09-19
 
-## Attendees:
-Please see [Team Roll Call](https://docs.google.com/spreadsheets/d/1CZHH_91zTb9avfsJG9MtakCqbhLWQzTyTtQVNDqKqyM/edit#gid=0) for record of all session attendees.
-
-
 ## Agenda:
 
 - Establish who needs admin access to github
@@ -105,10 +98,6 @@ Please see [Team Roll Call](https://docs.google.com/spreadsheets/d/1CZHH_91zTb9a
 ***
 
 # Date: 07-02-19
-
-## Attendees:
-Please see [Team Roll Call](https://docs.google.com/spreadsheets/d/1CZHH_91zTb9avfsJG9MtakCqbhLWQzTyTtQVNDqKqyM/edit#gid=0) for record of all session attendees.
-
 
 ## Agenda:
 - Goals
