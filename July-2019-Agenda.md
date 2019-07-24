@@ -15,7 +15,7 @@
 - [x] Review [comparison criteria](https://docs.google.com/spreadsheets/d/1mR1ohsLm7-jRO28nOxbEziI-ogV3gEr05A3D-uW_OxY/edit#gid=0) section of Market Analysis report
 - [x] Review NC survey results
   - Consider generating visualizations of survey results to share with NC members
-- [ ] Prototype or mock-up Diff Dashboard/Initiative ROI/ROII example for NC meeting
+- [ ] ~Prototype or mock-up Diff Dashboard/Initiative ROI/ROII example for NC meeting~
 prototypes
 - [x] Finish card for web side
 - [x] Create follow up list of people that didn't fill out the survey
@@ -64,6 +64,7 @@ prototypes
 - Kelvin Guevara <kelvinguevara95@gmail.com> - ***Did Not Fill***
 
 ## Next Steps:
+- [ ] Prototype or mock-up Diff Dashboard/Initiative ROI/ROII example for NC meeting
 
 
 ***
