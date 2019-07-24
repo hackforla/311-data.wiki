@@ -14,6 +14,13 @@
 **Business Value**:  
 
 *** 
+## Crowd sourced bulky item pickup/request type resolvers
+Description: A tool that reveals bulky items that people can pickup for extra cash
+Value Prop:  
+Engr Feasibility:  
+Business Value:  
+
+*** 
 ## ~Gov Correlations~
 Description: A tool that reveals unexpected correlations among all open data(or whatever is feasible)  
 Value Prop:  
