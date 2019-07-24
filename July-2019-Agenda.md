@@ -12,7 +12,7 @@
 - [ ] Review write-ups of prototypes for voting/final sign off
   - [ ] [Prototype proposals wiki](https://github.com/hackforla/311-data/wiki/Prototype-Proposals)
   - [ ] [Google Doc](https://docs.google.com/document/d/1CNEJ1yAa41WbjMLYDB-UuTUjnd51X5tTJ9kWVQlH9NM/edit#)
-- [ ] Review [comparison criteria](https://docs.google.com/spreadsheets/d/1mR1ohsLm7-jRO28nOxbEziI-ogV3gEr05A3D-uW_OxY/edit#gid=0) section of Market Analysis report
+- [x] Review [comparison criteria](https://docs.google.com/spreadsheets/d/1mR1ohsLm7-jRO28nOxbEziI-ogV3gEr05A3D-uW_OxY/edit#gid=0) section of Market Analysis report
 - [x] Review NC survey results
   - Consider generating visualizations of survey results to share with NC members
 - [ ] Prototype or mock-up Diff Dashboard/Initiative ROI/ROII example for NC meeting
