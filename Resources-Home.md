@@ -3,3 +3,4 @@
 [Raw 311 data by year](https://data.lacity.org/browse?category=A+Well+Run+City&limitTo=filters&q=%22MyLA311+Service+Request+Data+201%22&sortBy=relevance)  
 [Market Analysis](https://docs.google.com/spreadsheets/d/1mR1ohsLm7-jRO28nOxbEziI-ogV3gEr05A3D-uW_OxY)  
 [Existing Tools](https://github.com/hackforla/311-data/wiki/Existing-Tools)  
+[NC Budget Allocations](https://lacity.quickbase.com/db/bk6c27ec8?a=q&qid=11#)
