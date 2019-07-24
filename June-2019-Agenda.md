@@ -1,7 +1,8 @@
 # Date: 06-25-19
 
 ## Attendees:
-Please see [Team Roster](https://docs.google.com/spreadsheets/d/1c4pYPX8YgSzkZ4iE8fOG98py56n4umUmlq5FQ40yniI/edit#gid=0) for record of all session attendees.
+Please see [Team Roll Call](https://docs.google.com/spreadsheets/d/1CZHH_91zTb9avfsJG9MtakCqbhLWQzTyTtQVNDqKqyM/edit#gid=0) for record of all session attendees.
+
 
 ## Agenda:
 - Administrative setup of github repo
@@ -30,7 +31,8 @@ Notes:
 # Date: 06-18-19
 
 ## Attendees:
-Please see [Team Roster](https://docs.google.com/spreadsheets/d/1c4pYPX8YgSzkZ4iE8fOG98py56n4umUmlq5FQ40yniI/edit#gid=0) for record of all session attendees.
+Please see [Team Roll Call](https://docs.google.com/spreadsheets/d/1CZHH_91zTb9avfsJG9MtakCqbhLWQzTyTtQVNDqKqyM/edit#gid=0) for record of all session attendees.
+
 
 ## Agenda:
 
