@@ -9,9 +9,9 @@
 - [x] Fill out [Team Roster](https://docs.google.com/spreadsheets/d/1c4pYPX8YgSzkZ4iE8fOG98py56n4umUmlq5FQ40yniI/edit#gid=0)
 - [x] Continue [outline of NC Member meeting agenda](https://docs.google.com/document/d/1xYLLPItCCnBltj-WZw5VxoHfxVTArrGQ5ywkRE_r3v8/edit?usp=sharing) for July 30th
   - [x] Split up who says what and presentation slides/demo (if necessary)
-- [ ] Review write-ups of prototypes for voting/final sign off
-  - [ ] [Prototype proposals wiki](https://github.com/hackforla/311-data/wiki/Prototype-Proposals)
-  - [ ] [Google Doc](https://docs.google.com/document/d/1CNEJ1yAa41WbjMLYDB-UuTUjnd51X5tTJ9kWVQlH9NM/edit#)
+- [x] Review write-ups of prototypes for voting/final sign off
+  - [x] [Prototype proposals wiki](https://github.com/hackforla/311-data/wiki/Prototype-Proposals)
+  - [x] [Google Doc](https://docs.google.com/document/d/1CNEJ1yAa41WbjMLYDB-UuTUjnd51X5tTJ9kWVQlH9NM/edit#)
 - [x] Review [comparison criteria](https://docs.google.com/spreadsheets/d/1mR1ohsLm7-jRO28nOxbEziI-ogV3gEr05A3D-uW_OxY/edit#gid=0) section of Market Analysis report
 - [x] Review NC survey results
   - Consider generating visualizations of survey results to share with NC members
