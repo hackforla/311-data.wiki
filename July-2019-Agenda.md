@@ -17,6 +17,8 @@ Please see [Team Roll Call](https://docs.google.com/spreadsheets/d/1CZHH_91zTb9a
 - Prototype or mock-up Diff Dashboard/Initiative ROI/ROII example for NC meeting
 prototypes
 - Finish card for web side
+- Create follow up list of people that didnt fill out the survey
+  - and those who did?
 
 ## Notes:
 
