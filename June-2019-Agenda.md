@@ -30,10 +30,6 @@ Notes:
 
 # Date: 06-18-19
 
-## Attendees:
-Please see [Team Roll Call](https://docs.google.com/spreadsheets/d/1CZHH_91zTb9avfsJG9MtakCqbhLWQzTyTtQVNDqKqyM/edit#gid=0) for record of all session attendees.
-
-
 ## Agenda:
 
 Review [readme](https://docs.google.com/document/d/1wzD8BWgljvJkLT2ImxC6FCCEKNUXm9zX3K6JtkkVl-I) doc content and format
