@@ -22,6 +22,46 @@ prototypes
   - [x] and those who did?
 
 ## Notes:
+### NC Meeting Attendees (a/o 7/23/19 @ 8:30p)
+### Attending
+**H4LA**
+- Bonnie (bonnie@hackforla.org)
+- Nina Kin <nina@hackforla.org>
+- Lauren Sandberg <lauren.sandberg@gmail.com>
+- Roberta DePoppe <romero.roberta@gmail.com>
+- Joshua Marx <marx.joshua@gmail.com>
+- Russell Tan <sellnat77@gmail.com>
+
+**NC**
+- Albert Farias <albert.j.farias@gmail.com> - ***Filled Out***
+- Victoria Krauss <victoria.kraus@losfeliznc.org> - ***Filled Out***
+- Brandon Walker <yohaun.wanc@gmail.com> - ***Did Not Fill***
+- Gibson Nyambura <gibson.nyambura@lacity.org> - ***Did Not Fill***
+- Obiamaka Ude <obiamaka.ude@lacity.org> - ***Did Not Fill***
+- Kimberly Mitchell <kmitchell@eccandc.org> - ***Filled Out***
+- Tamura Fatheree <ctamtri@gmail.com> - ***Did Not Fill***
+
+### Declined
+**H4LA**
+
+**NC**
+- Thomas DeVoss <tdevossepnc@gmail.com> - ***Filled Out***
+
+### Waiting
+**H4LA**
+- Kevin Chrzanowski <dmarte781@gmail.com>
+- Lexie Ulven <lexieulven@gmail.com>
+- Armett Johnson <armettjohnson@yahoo.com>
+- Rose Pender <roseepender@gmail.com>
+- Laura Kim <laurakim120@gmail.com>
+
+**NC**
+- Brian Carroll <bcarroll@studiocitync.org> - ***Did Not Fill***
+- Julien Antelin <julien.antelin@lacity.org> - ***Did Not Fill***
+- Odalis Guevara <odalis.alice.guevara@gmail.com> - ***Did Not Fill***
+- Nolan Moore <nolanmwattsnc@gmail.com> - ***Did Not Fill***
+- Clint Birdsong <birdsong4gcp@gmail.com> - ***Did Not Fill***
+- Kelvin Guevara <kelvinguevara95@gmail.com> - ***Did Not Fill***
 
 ## Next Steps:
 
