@@ -1,7 +1,7 @@
 # Date: 07-23-19
 
 ## Attendees:
-Please see [Team RollCall](https://docs.google.com/spreadsheets/d/1CZHH_91zTb9avfsJG9MtakCqbhLWQzTyTtQVNDqKqyM/edit#gid=0) for record of all session attendees.
+Please see [Team Roll Call](https://docs.google.com/spreadsheets/d/1CZHH_91zTb9avfsJG9MtakCqbhLWQzTyTtQVNDqKqyM/edit#gid=0) for record of all session attendees.
 
 ## Agenda:
 - Officially establish roles and team lead/representative
