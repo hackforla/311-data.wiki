@@ -18,8 +18,8 @@
 - [ ] Prototype or mock-up Diff Dashboard/Initiative ROI/ROII example for NC meeting
 prototypes
 - [ ] Finish card for web side
-- [ ] Create follow up list of people that didn't fill out the survey
-  - [ ]and those who did?
+- [x] Create follow up list of people that didn't fill out the survey
+  - [x] and those who did?
 
 ## Notes:
 
