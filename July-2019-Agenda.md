@@ -27,7 +27,8 @@ prototypes
 # Date: 07-16-19
 
 ## Attendees:
-Please see [Team Roster](https://docs.google.com/spreadsheets/d/1c4pYPX8YgSzkZ4iE8fOG98py56n4umUmlq5FQ40yniI/edit#gid=0) for record of all session attendees.
+Please see [Team Roll Call](https://docs.google.com/spreadsheets/d/1CZHH_91zTb9avfsJG9MtakCqbhLWQzTyTtQVNDqKqyM/edit#gid=0) for record of all session attendees.
+
 
 ## Agenda:
 - Review [email](https://docs.google.com/document/d/16ZXh9dYMYe1SDMlMXj9-lZVARIpTflWZO6rcrev5cqQ/edit) that went out to NC Members
@@ -64,7 +65,8 @@ Please see [Team Roster](https://docs.google.com/spreadsheets/d/1c4pYPX8YgSzkZ4i
 # Date: 07-09-19
 
 ## Attendees:
-Please see [Team Roster](https://docs.google.com/spreadsheets/d/1c4pYPX8YgSzkZ4iE8fOG98py56n4umUmlq5FQ40yniI/edit#gid=0) for record of all session attendees.
+Please see [Team Roll Call](https://docs.google.com/spreadsheets/d/1CZHH_91zTb9avfsJG9MtakCqbhLWQzTyTtQVNDqKqyM/edit#gid=0) for record of all session attendees.
+
 
 ## Agenda:
 
@@ -102,7 +104,8 @@ Please see [Team Roster](https://docs.google.com/spreadsheets/d/1c4pYPX8YgSzkZ4i
 # Date: 07-02-19
 
 ## Attendees:
-Please see [Team Roster](https://docs.google.com/spreadsheets/d/1c4pYPX8YgSzkZ4iE8fOG98py56n4umUmlq5FQ40yniI/edit#gid=0) for record of all session attendees.
+Please see [Team Roll Call](https://docs.google.com/spreadsheets/d/1CZHH_91zTb9avfsJG9MtakCqbhLWQzTyTtQVNDqKqyM/edit#gid=0) for record of all session attendees.
+
 
 ## Agenda:
 - Goals
