@@ -16,6 +16,7 @@ Please see [Team Roll Call](https://docs.google.com/spreadsheets/d/1CZHH_91zTb9a
   - Consider generating visualizations of survey results to share with NC members
 - Prototype or mock-up Diff Dashboard/Initiative ROI/ROII example for NC meeting
 prototypes
+- Finish card for web side
 
 ## Notes:
 
