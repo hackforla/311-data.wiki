@@ -5,15 +5,21 @@
 # Date: 07-30-19
 
 ## Agenda:
-- [ ] Roll Call
-- [ ] Review Slides for meeting
-- [ ] Conduct meeting
-- [ ] Review meeting notes
-- [ ] Plan for next steps
+- [x] Roll Call
+- [x] Review Slides for meeting
+- [x] Conduct meeting
+- [x] Review meeting notes
+- [x] Plan for next steps
 
 ## Notes:
 
 ## Next Steps:
+Talk Tech!
+2nd Meeting on Tues, Sept 24th
+  - Get list of NC Regions from Empower
+  - Present Prototypes
+  - Presentation of Educational Material (NC)
+  - Presentation of Existing Visualization Tools
 
 
 ***
