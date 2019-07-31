@@ -17,7 +17,7 @@
     - Get list of NC Regions from Empower
     - Presentation of Existing Visualization Tools
     - Present **functional** Prototypes
-    - Presentation of Educational Material (NC)
+    - ~Presentation of Educational Material (NC)~
 
 
 ## Notes:
