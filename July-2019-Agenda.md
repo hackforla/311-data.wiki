@@ -2,6 +2,22 @@
 
 ***
 
+# Date: 07-30-19
+
+## Agenda:
+- [] Roll Call
+- [] Review Slides for meeting
+- [] Conduct meeting
+- [] Review meeting notes
+- [] Plan for next steps
+
+## Notes:
+
+## Next Steps:
+
+
+***
+
 # Date: 07-23-19
 
 ## Agenda:
