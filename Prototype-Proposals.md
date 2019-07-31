@@ -7,6 +7,20 @@
 **Business Value**:   
 
 *** 
+## [Heat Maps](https://github.com/hackforla/311-data/wiki/Heatmaps)
+**Description**: 
+**Value Prop**: 
+**Engr Feasibility**: 
+**Business Value**:  
+
+*** 
+## [Request Status](https://github.com/hackforla/311-data/wiki/RequestStatus)
+**Description**: 
+**Value Prop**: 
+**Engr Feasibility**: 
+**Business Value**:  
+
+*** 
 ## Initiative ROI...ROII(Return on Initiative Investment)
 **Description**: Given a known budget towards an initiative and prior budget allocations, predict the value added(ROI) given a variable investment change.  
 **Value Prop**: Enable councils to optimize ROI and enable real time decision making  
