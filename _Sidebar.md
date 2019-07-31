@@ -8,6 +8,12 @@
   </summary>
   <ul>
     <li>
+      <a href="https://github.com/hackforla/311-data/wiki/RequestStatus">Request Status</a>    
+    </li>
+    <li>
+      <a href="https://github.com/hackforla/311-data/wiki/Heatmaps">Heat Maps</a>    
+    </li>
+    <li>
       <a href="https://github.com/hackforla/311-data/wiki/Diff-Dashboard">Diff Dashboard</a>    
     </li>
     <li>
