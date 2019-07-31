@@ -8,10 +8,10 @@
   - [ ] Roll Call
   - [ ] Review meeting notes
   - [ ] Talk Tech!
-    - Heatmaps
-    - Request status update
-    - Diff Dashboard
-    - ROII
+    - [Heatmaps](https://github.com/hackforla/311-data/wiki/Heatmaps)
+    - [Request status update]((https://github.com/hackforla/311-data/wiki/RequestStatus)
+    - [Diff Dashboard}(https://github.com/hackforla/311-data/wiki/Diff-Dashboard)
+    - [ROII](https://github.com/hackforla/311-data/wiki/Initiative-ROI)
     - Educational tools
   - [ ] Prep 2nd Meeting on Tues, Sept 24th
     - Get list of NC Regions from Empower
