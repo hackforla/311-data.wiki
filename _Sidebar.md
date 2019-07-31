@@ -25,6 +25,9 @@
   </summary>
   <ul>
     <li>
+      <a href="https://github.com/hackforla/311-data/wiki/August-2019-Agenda">August-2019</a>
+    </li>
+    <li>
       <a href="https://github.com/hackforla/311-data/wiki/July-2019-Agenda">July-2019</a>
     </li>
     <li>
