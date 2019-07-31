@@ -1,6 +1,6 @@
 ***
-Presentation Slides for initial NC Member Meeting
-[**Final**](https://docs.google.com/presentation/d/1-eCcORimzVl34dgbXUaaZmOt6hOoZk5herPwdW7ZV-w/edit#slide=id.p)
+### Presentation Slides for initial NC Member Meeting  
+[**Final**](https://docs.google.com/presentation/d/1-eCcORimzVl34dgbXUaaZmOt6hOoZk5herPwdW7ZV-w/edit#slide=id.p)  
 [_Draft_](https://docs.google.com/presentation/d/12cDzPXwf4zWKcFAivy-UICm0dfXWaAP0dz3tqVuHwpo/edit#slide=id.p)
 
 ***
