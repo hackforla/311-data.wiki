@@ -5,11 +5,11 @@
 # Date: 07-30-19
 
 ## Agenda:
-- [] Roll Call
-- [] Review Slides for meeting
-- [] Conduct meeting
-- [] Review meeting notes
-- [] Plan for next steps
+- [ ] Roll Call
+- [ ] Review Slides for meeting
+- [ ] Conduct meeting
+- [ ] Review meeting notes
+- [ ] Plan for next steps
 
 ## Notes:
 
