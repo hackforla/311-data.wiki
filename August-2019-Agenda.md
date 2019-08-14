@@ -15,6 +15,7 @@
   - [ ] Review boilerplate frontend, backend, orchestration
   - [ ] Prep 2nd Meeting on Tues, Sept 24th
     - Format NC Meeting notes for distribution to NC Members
+      - No action required
     - Get list of NC Regions from Empower
     - Presentation of Existing Visualization Tools
     - Present **functional** Prototypes
