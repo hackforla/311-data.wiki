@@ -1,5 +1,30 @@
 ### Running Roll Call: [Team Roll Call](https://docs.google.com/spreadsheets/d/1CZHH_91zTb9avfsJG9MtakCqbhLWQzTyTtQVNDqKqyM/edit#gid=0)
 ***
+# Date: 08-20-19
+
+## Agenda:
+  - [ ] Roll Call
+  - [ ] Review last meeting's [notes](https://docs.google.com/document/d/1x1ZwADfnityGPAIxSt8AUH094qTrZnSpEs4kWdf188w/edit#heading=h.3feffkauayth)
+  - [ ] Talk Tech!
+    - [Heatmaps](https://github.com/hackforla/311-data/wiki/Heatmaps)
+    - [Request status update](https://github.com/hackforla/311-data/wiki/RequestStatus)
+    - [Diff Dashboard](https://github.com/hackforla/311-data/wiki/Diff-Dashboard)
+    - [ROII](https://github.com/hackforla/311-data/wiki/Initiative-ROI)
+    - Educational tools
+  - [ ] Review Travis setup
+  - [ ] Get boilerplate frontend, backend, orchestration into working order
+  - [ ] Discuss mocks/user personas/etc
+  - [ ] Volunteer/delegate tasks for implementation of mocks
+  - [ ] Mini learning sesh?
+
+
+## Notes:
+
+## Next Steps:
+
+
+***
+
 
 # Date: 08-13-19
 
