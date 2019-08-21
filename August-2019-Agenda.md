@@ -22,6 +22,7 @@
     - Draft generalization questions and long form questions
   - [ ] Volunteer/delegate tasks for implementation of mocks
   - [ ] Mini learning sesh?
+  - [ ] Determine if need to include live stream in survey questions
 
 
 ## Notes:
