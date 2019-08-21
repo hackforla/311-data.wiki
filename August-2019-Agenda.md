@@ -28,6 +28,8 @@
 ## Notes:
 
 ## Next Steps:
+Begin Visualization exploration phase
+  - Draft out numerous visualization examples in any means necessary
 
 
 ***
