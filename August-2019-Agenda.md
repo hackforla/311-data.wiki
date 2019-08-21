@@ -10,14 +10,14 @@
     - [Request status update](https://github.com/hackforla/311-data/wiki/RequestStatus)
     - [Diff Dashboard](https://github.com/hackforla/311-data/wiki/Diff-Dashboard)
     - [ROII](https://github.com/hackforla/311-data/wiki/Initiative-ROI)
-    - Educational tools
+    - ~Educational tools~
   - [ ] Rehash architecture whatnots
     - Whats really necessary to get MVP's
     - Github pages
     - Later deployments to Heroku
       - Postgres limitation
-  - [ ] Review Travis setup
-  - [ ] Get boilerplate frontend, backend, orchestration into working order
+  - [x] ~Review Travis setup~
+  - [x] ~Get boilerplate frontend, backend, orchestration into working order~
   - [ ] Discuss mocks/user personas/etc
     - Draft generalization questions and long form questions
   - [ ] Volunteer/delegate tasks for implementation of mocks
