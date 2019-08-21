@@ -11,6 +11,11 @@
     - [Diff Dashboard](https://github.com/hackforla/311-data/wiki/Diff-Dashboard)
     - [ROII](https://github.com/hackforla/311-data/wiki/Initiative-ROI)
     - Educational tools
+  - [ ] Rehash architecture whatnots
+    - Whats really necessary to get MVP's
+    - Github pages
+    - Later deployments to Heroku
+      - Postgres limitation
   - [ ] Review Travis setup
   - [ ] Get boilerplate frontend, backend, orchestration into working order
   - [ ] Discuss mocks/user personas/etc
