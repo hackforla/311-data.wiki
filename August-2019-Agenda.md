@@ -36,16 +36,16 @@
 # Date: 08-13-19
 
 ## Agenda:
-  - [ ] Roll Call
-  - [ ] Review last meeting's notes
-  - [ ] Talk Tech!
+  - [x] Roll Call
+  - [x] Review last meeting's notes
+  - [x] Talk Tech!
     - [Heatmaps](https://github.com/hackforla/311-data/wiki/Heatmaps)
     - [Request status update](https://github.com/hackforla/311-data/wiki/RequestStatus)
     - [Diff Dashboard](https://github.com/hackforla/311-data/wiki/Diff-Dashboard)
     - [ROII](https://github.com/hackforla/311-data/wiki/Initiative-ROI)
     - Educational tools
-  - [ ] Review boilerplate frontend, backend, orchestration
-  - [ ] Prep 2nd Meeting on Tues, Sept 24th
+  - [x] Review boilerplate frontend, backend, orchestration
+  - [x] Prep 2nd Meeting on Tues, Oct 29th
     - Format NC Meeting notes for distribution to NC Members
       - No action required
     - Get list of NC Regions from Empower
@@ -57,22 +57,26 @@
 ## Notes:
 
 ## Next Steps:
-
+* Continue on Mock Ups (Dev)
+* Work on Personas & UI/UX (Mett & Rose)
+* Getting started on Docker/Project Setup (Dev)
+* Read up on Project Management (Roberta)
+* Review Travis set-up (Dev)
 
 ***
 
-# Date: 08-07-19
+# Date: 08-06-19
 
 ## Agenda:
-  - [ ] Roll Call
-  - [ ] Review meeting notes
-  - [ ] Talk Tech!
+  - [x] Roll Call
+  - [x] Review meeting notes
+  - [x] Talk Tech!
     - [Heatmaps](https://github.com/hackforla/311-data/wiki/Heatmaps)
     - [Request status update](https://github.com/hackforla/311-data/wiki/RequestStatus)
     - [Diff Dashboard](https://github.com/hackforla/311-data/wiki/Diff-Dashboard)
     - [ROII](https://github.com/hackforla/311-data/wiki/Initiative-ROI)
     - Educational tools
-  - [ ] Prep 2nd Meeting on Tues, Sept 24th
+  - [x] Prep 2nd Meeting on Tues, Sept 24th
     - Get list of NC Regions from Empower
     - Presentation of Existing Visualization Tools
     - Present **functional** Prototypes
@@ -82,5 +86,10 @@
 ## Notes:
 
 ## Next Steps:
+* Mockup of what the Dashboard
+* Establish boilerplate tech stack
+* Explore Tableau/Carto
+* Explore and slice up data
+
 
 
