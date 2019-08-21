@@ -29,8 +29,10 @@
 
 ## Next Steps:
 Begin Visualization exploration phase
-  - Draft out numerous visualization examples in any means necessary
-
+  - Draft out numerous visualization examples by any means necessary
+      - heat map, line graph, pie chart... (Dev)
+  - Create github issues for the above (heat map, line graph, etc) - (PM)
+  - Layout exploration (UI)
 
 ***
 
