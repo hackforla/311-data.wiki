@@ -19,6 +19,7 @@
   - [ ] Review Travis setup
   - [ ] Get boilerplate frontend, backend, orchestration into working order
   - [ ] Discuss mocks/user personas/etc
+    - Draft generalization questions and long form questions
   - [ ] Volunteer/delegate tasks for implementation of mocks
   - [ ] Mini learning sesh?
 
