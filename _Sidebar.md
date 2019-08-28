@@ -50,5 +50,8 @@
     <li>
       <a href="https://github.com/hackforla/311-data/wiki/Existing-Tools">Existing Tools</a>
     </li>
-  </ul
+    <li>
+      <a href="https://github.com/hackforla/311-data/wiki/Visualization-Exploration">Visualization Exploration</a>
+    </li>
+  </ul>
 </details>
