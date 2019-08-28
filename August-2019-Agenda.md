@@ -1,5 +1,31 @@
 ### Running Roll Call: [Team Roll Call](https://docs.google.com/spreadsheets/d/1CZHH_91zTb9avfsJG9MtakCqbhLWQzTyTtQVNDqKqyM/edit#gid=0)
 ***
+# Date: 08-27-19
+
+## Agenda:
+  - [ ] Roll Call
+  - [ ] Review last meeting's [notes](https://github.com/hackforla/311-data/wiki/August-2019-Agenda#date-08-20-19)
+  - [ ] Review/create github issues for visualizations
+    - heat map, line graph, pie chart... (Dev)
+  - [ ] Layout exploration (UI)
+  - [ ] Rehash architecture whatnots
+    - Whats really necessary to get MVP's
+    - Github pages
+    - Later deployments to Heroku
+      - Postgres limitation
+  - [] Review Travis setup
+  - [ ] Discuss mocks/user personas/etc
+  - [ ] Volunteer/delegate tasks for implementation of mocks
+  - [ ] Mini learning sesh?
+  - [ ] Determine if need to include live stream in survey questions
+
+
+## Notes:
+
+## Next Steps:
+
+***
+
 # Date: 08-20-19
 
 ## Agenda:
