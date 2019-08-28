@@ -25,10 +25,16 @@
   - [ ] Mini learning sesh?
   - [ ] Determine if need to include live stream in survey questions
 
-
 ## Notes:
 
 ## Next Steps:
+
+Heatmap (Dev - Kevin)
+TreeMap (Dev - Russell)
+Map with Pins (Dev - Josh)
+Candles (Dev - Angie)
+Clickable Prototype (UI - Rose)
+Organize Project Board (PM - Roberta)
 
 ***
 
