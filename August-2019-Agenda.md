@@ -3,27 +3,27 @@
 # Date: 08-27-19
 
 ## Agenda:
-  - [ ] Roll Call
-  - [ ] Review last meeting's [notes](https://github.com/hackforla/311-data/wiki/August-2019-Agenda#date-08-20-19)
-  - [ ] Review Kevin's _Slick_ [visualizations](https://github.com/hackforla/311-data/wiki/Visualization-Exploration)
-  - [ ] Review/create github issues for visualizations
-* [heat map May 2019,](https://github.com/hackforla/311-data/blob/master/improved_heatmap_May_2019_311_Calls.png) 
-* [bar graph,](https://github.com/hackforla/311-data/blob/master/311_prototype_bar_graph.png) 
-* [bar graph 2016,](https://github.com/hackforla/311-data/blob/master/311_requests_by_month_2016.png)
-* [bar graph 2017,](https://github.com/hackforla/311-data/blob/master/311_requests_by_month_2017.png) 
-* [bar graph 2019,](https://github.com/hackforla/311-data/blob/master/311_requests_by_month_2019.png)
+  - [x] Roll Call
+  - [x] Review last meeting's [notes](https://github.com/hackforla/311-data/wiki/August-2019-Agenda#date-08-20-19)
+  - [x] Review Kevin's _Slick_ [visualizations](https://github.com/hackforla/311-data/wiki/Visualization-Exploration)
+  - [x] Review/create github issues for visualizations
+* [heat map May 2019](https://github.com/hackforla/311-data/blob/master/improved_heatmap_May_2019_311_Calls.png) 
+* [bar graph](https://github.com/hackforla/311-data/blob/master/311_prototype_bar_graph.png) 
+* [bar graph 2016](https://github.com/hackforla/311-data/blob/master/311_requests_by_month_2016.png)
+* [bar graph 2017](https://github.com/hackforla/311-data/blob/master/311_requests_by_month_2017.png) 
+* [bar graph 2019](https://github.com/hackforla/311-data/blob/master/311_requests_by_month_2019.png)
 * [bar graph by week 2016](https://github.com/hackforla/311-data/blob/master/311_requests_by_weekday.png)
-  - [ ] Layout exploration (UI)
-  - [ ] Rehash architecture whatnots
+  - [x] Layout exploration (UI)
+  - [x] Rehash architecture whatnots
     - Whats really necessary to get MVP's
     - Github pages
     - Later deployments to Heroku
       - Postgres limitation
-  - [ ] Review Travis setup
-  - [ ] Discuss mocks/user personas/etc
-  - [ ] Volunteer/delegate tasks for implementation of mocks
-  - [ ] Mini learning sesh?
-  - [ ] Determine if need to include live stream in survey questions
+  - [ ] ~Review Travis setup~
+  - [x] Discuss mocks/user personas/etc
+  - [x] Volunteer/delegate tasks for implementation of mocks
+  - [ ] ~Mini learning sesh?~
+  - [ ] ~Determine if need to include live stream in survey questions~
 
 ## Notes:
 
