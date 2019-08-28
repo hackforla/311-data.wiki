@@ -5,6 +5,7 @@
 ## Agenda:
   - [ ] Roll Call
   - [ ] Review last meeting's [notes](https://github.com/hackforla/311-data/wiki/August-2019-Agenda#date-08-20-19)
+  - [ ] Review Kevin's _Slick_ [visualizations](https://github.com/hackforla/311-data/wiki/Visualization-Exploration)
   - [ ] Review/create github issues for visualizations
     - heat map, line graph, pie chart... (Dev)
   - [ ] Layout exploration (UI)
