@@ -12,7 +12,7 @@
 [bar graph 2016,](https://github.com/hackforla/311-data/blob/master/311_requests_by_month_2016.png)
 [bar graph 2017,](https://github.com/hackforla/311-data/blob/master/311_requests_by_month_2017.png) 
 [bar graph 2019,](https://github.com/hackforla/311-data/blob/master/311_requests_by_month_2019.png)
-[bar graph by week 2016] (https://github.com/hackforla/311-data/blob/master/311_requests_by_weekday.png)
+[bar graph by week 2016](https://github.com/hackforla/311-data/blob/master/311_requests_by_weekday.png)
   - [ ] Layout exploration (UI)
   - [ ] Rehash architecture whatnots
     - Whats really necessary to get MVP's
