@@ -13,7 +13,7 @@
     - Github pages
     - Later deployments to Heroku
       - Postgres limitation
-  - [] Review Travis setup
+  - [ ] Review Travis setup
   - [ ] Discuss mocks/user personas/etc
   - [ ] Volunteer/delegate tasks for implementation of mocks
   - [ ] Mini learning sesh?
