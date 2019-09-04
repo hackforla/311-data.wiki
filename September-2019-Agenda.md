@@ -3,14 +3,14 @@
 # Date: 09-03-19
 
 ## Agenda:
-  - [ ] Roll Call
-  - [ ] Review Kevin's _Slick_ visualizations
-  - [ ] Review Russell's _Slick_ visualizations
-  - [ ] Review Josh's _Slick_ visualizations
-  - [ ] Review/create github issues for visualizations
-  - [ ] Layout exploration (UI)
-  - [ ] Rehash/revisit architecture whatnots
-  - [ ] Discuss mocks/user personas/etc
+  - [x] Roll Call
+  - [x] Review Kevin's _Slick_ visualizations
+  - [x] Review Russell's _Slick_ visualizations
+  - [x] Review Josh's _Slick_ visualizations
+  - [x] Review/create github issues for visualizations
+  - [ ] ~Layout exploration (UI)~
+  - [x] Rehash/revisit architecture whatnots
+  - [ ] ~Discuss mocks/user personas/etc~
   - [ ] ~Determine if need to include live stream in survey questions~
   - [ ] ~Review Travis setup~
 
