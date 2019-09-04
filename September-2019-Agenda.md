@@ -17,12 +17,9 @@
 ## Notes:
 
 ## Next Steps:
-
-* Heatmap (Dev - Kevin)
-* TreeMap (Dev - Russell)
-* Map with Pins (Dev - Josh)
-* Candles (Dev - Angie)
-* Clickable Prototype (UI - Rose)
+* Investigate combining projects into shared gh-pages
+* Improve on working prototypes
+  * Time sliders
 * Organize Project Board (PM - Roberta)
 
 
