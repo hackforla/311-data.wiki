@@ -31,5 +31,3 @@ Bar graph showing the call volume by weekday for 2016
 
 Three Heat Maps of May 2019 Call Volume by Neighborhood Council. For the 2nd heat map a darker hue indicates a greater call volume.
 
-***
-![boxplot of service times](http://rpubs.com/angelamhkim/test311)
