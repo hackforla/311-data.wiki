@@ -30,3 +30,6 @@ Bar graph showing the call volume by weekday for 2016
 ![May 2019 Call Volume by Neighborhood Council with Legend](https://github.com/hackforla/311-data/blob/master/Documentation/Resources/improved_heatmap_May_2019_311_Calls.png)
 
 Three Heat Maps of May 2019 Call Volume by Neighborhood Council. For the 2nd heat map a darker hue indicates a greater call volume.
+
+***
+![boxplot of service times](http://rpubs.com/angelamhkim/test311)
