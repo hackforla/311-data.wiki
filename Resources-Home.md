@@ -1,3 +1,4 @@
+[Architectural Decision Record](https://docs.google.com/document/d/1OMajW3Yd2hR0d4LJNctnfrgxrO80ZeWJRczUS_15DwU/edit?usp=sharing)
 [Empower LA - HfLA Initial Meeting](https://docs.google.com/document/d/19jrYWjq_FfQbuqTfnwJFruWEo9pPF0R0qh4njDZsuzM)  
 [Empower LA - HfLA Initial Questions](https://docs.google.com/document/d/14WRgY_vjqG0FFLUPrB3Z4iARfm7cAsN3w0gjqdtoyjw/)  
 [Raw 311 data by year](https://data.lacity.org/browse?category=A+Well+Run+City&limitTo=filters&q=%22MyLA311+Service+Request+Data+201%22&sortBy=relevance)  
