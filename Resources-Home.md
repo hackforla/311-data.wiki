@@ -7,3 +7,4 @@
 [NC Budget Allocations](https://lacity.quickbase.com/db/bk6c27ec8?a=q&qid=11#)  
 [NC Spending](https://cityclerk.lacity.org/NCFundPortal/Dashboard.html)  
 [Google Docs Repository](https://drive.google.com/drive/u/0/folders/10_KYe3pbZqiq6reeLA8zDDeIlz-4PxWM)
+[Additional LA Datasets](https://github.com/hackforla/311-data/blob/master/Documentation/DataSources.md)
