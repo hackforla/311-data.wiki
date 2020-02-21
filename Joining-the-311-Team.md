@@ -1,21 +1,22 @@
+## # Joining the HackforLA.org 311 Data Team
+John Ritchey edited this page on Feb 20 · 1 revisions
 
-Joining the HackforLA.org Website Team
-Harish Lingam edited this page on Jan 19 · 35 revisions
-Introduction
 
-Welcome to the Hack for LA website development team! This guide will help get you up to speed on what you need to know to get started as a project team member.
+## Introduction
+
+Welcome to the Hack for LA 311 team! This guide will help get you up to speed on what you need to know to get started as a project team member.
 Let's go!
 
-If you have not read the Guide for New Volunteers, please do so.
+If you have not read the [Guide for New Volunteers](https://github.com/hackforla/311-data/wiki/Joining-the-311-Team), please do so.
 
-    Join the #hfla-site slack channel and introduce yourself.
-    Slack our PM Harish with your email address.
-    Accept your Google Drive invite to access the shared folder.
-    Add yourself to the Team Roster. Then, Slack our PM with "Added to Roster".
-    Read Introduction to the Project.
+1. Join the [#hfla-site](https://hackforla.slack.com/archives/CJY4R382X) slack channel and introduce yourself.
+1. Slack our [PM John Ritchey](https://hackforla.slack.com/archives/DN9GX0ZFT) with your email address.
+1. Accept your Google Drive invite to access the shared folder.
+1. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1c4pYPX8YgSzkZ4iE8fOG98py56n4umUmlq5FQ40yniI/edit#gid=0). Then, Slack our PM with "Added to Roster".
+1. Read Introduction to the Project.
+1. *Review [INSERT SLIDE DECK or VIDEO THAT SHOWS HOW WE USE THE PROJECT BOARDS IN GITHUB TO MANAGE WORKFLOW]. *This step is under development.
 
-*6. Review [INSERT SLIDE DECK or VIDEO THAT SHOWS HOW WE USE THE PROJECT BOARDS IN GITHUB TO MANAGE WORKFLOW]. *This step is under development.
-Who are you?
+## Who are you?
 
 Click the link that applies to you to find a sequence of immediate action steps:
 
@@ -25,13 +26,7 @@ UI/UX Designer
 
 Data Scientist
 
-Copywriter
-
 Project Manager
 
 Other Volunteer
-Accessibility standards
 
-Title III of the Americans with Disabilities Act (ADA) requires that all websites be accessible to people with disabilities. The World Wide Web (W3C) Consortium's Web Content Accessibility Guidelines (WCAG) 2.0 Level AA function as the current legal standard for website accessibility.
-
-Get acquainted with accessibility: https://www.ada.gov/pcatoolkit/chap5toolkit.htm
