@@ -24,7 +24,7 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 UI/UX Designer
 
-Data Scientist
+[Data Scientist](https://github.com/hackforla/311-data/blob/master/Documentation/sqlIngest_documentation.ipynb)  
 
 Project Manager
 
