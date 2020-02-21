@@ -7,7 +7,7 @@ John Ritchey edited this page on Feb 20 · 1 revisions
 Welcome to the Hack for LA 311 team! This guide will help get you up to speed on what you need to know to get started as a project team member.
 Let's go!
 
-If you have not read the [Guide for New Volunteers](https://github.com/hackforla/311-data/wiki/Joining-the-311-Team), please do so.
+If you have not read the [Readme.md](https://github.com/hackforla/311-data), please do so at the bottom of our main page on github.
 
 1. Join the [#hfla-site](https://hackforla.slack.com/archives/CJY4R382X) slack channel and introduce yourself.
 1. Slack our [PM John Ritchey](https://hackforla.slack.com/archives/DN9GX0ZFT) with your email address.
