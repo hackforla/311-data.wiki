@@ -9,6 +9,6 @@ Empower Neighborhood Associations to Improve analysis of their initiatives using
 ## [Resources](https://github.com/hackforla/311-data/wiki/Resources-Home)
 ## [Existing 311 visualization tools](https://github.com/hackforla/311-data/wiki/Existing-Tools)
 ## [Team](https://github.com/hackforla/311-data/wiki/Team)
-## [Agendas](https://github.com/hackforla/311-data/wiki/Agendas-Home)
+## [Agendas & Meeting Minutes](https://github.com/hackforla/311-data/wiki/Agendas-Home)
 ## [Deliverables](https://github.com/hackforla/311-data/wiki/Deliverables)
 
