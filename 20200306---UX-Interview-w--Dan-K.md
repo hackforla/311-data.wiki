@@ -17,7 +17,7 @@
 * Navigation Tabs must always be present and be clearly designated as such
 
 ### General Request
-Is there any association between traffic data and 311 data?  E.G. Areas of High Truck Traffic, Accidents, or Air Pollution
+Is there any association between traffic data and 311 data?  E.G. Areas of High Truck Traffic, Accidents, or Air Pollution?
 
 [Link to Interview Recording](https://drive.google.com/open?id=1OwZzEh-4FaGSd4rImRQt2y5z7NFt7yq8)  
 
