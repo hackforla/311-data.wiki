@@ -31,7 +31,7 @@ Project Manager
 Other Volunteer
 
 # When and where do we meet?
-We hold our weekly standup every Tuesday at 7pm on zoom here: https://us04web.zoom.us/j/8358875318  
+We hold our weekly standup every Tuesday at 7pm on zoom here: https://us04web.zoom.us/j/8358875318.  After standup, we break up into our teams below.  
 We also hold a weekly meeting with our EVP on Thursdays at 7pm on zoom here: https://zoom.us/j/4451450308  
 
 ### Backend
