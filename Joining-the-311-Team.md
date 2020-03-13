@@ -1,8 +1,8 @@
-## # Joining the HackforLA.org 311 Data Team
+# Joining the HackforLA.org 311 Data Team
 John Ritchey edited this page on Feb 20 · 1 revisions
 
 
-## Introduction
+# Introduction
 
 Welcome to the Hack for LA 311 team! This guide will help get you up to speed on what you need to know to get started as a project team member.
 Let's go!
@@ -16,7 +16,21 @@ If you have not read the [Readme.md](https://github.com/hackforla/311-data), ple
 1. Read Introduction to the Project.
 1. *Review [INSERT SLIDE DECK or VIDEO THAT SHOWS HOW WE USE THE PROJECT BOARDS IN GITHUB TO MANAGE WORKFLOW]. *This step is under development.
 
-## When and where do we meet?
+# Who are you?
+
+Click the link that applies to you to find a sequence of immediate action steps:
+
+[Web Developer](https://github.com/hackforla/311-data/blob/master/GETTING_STARTED.md)  
+
+UI/UX Designer
+
+[Data Scientist](https://github.com/hackforla/311-data/blob/master/dataAnalysis/onboarding/311-onboarding.ipynb)  
+
+Project Manager
+
+Other Volunteer
+
+# When and where do we meet?
 We hold our weekly standup every Tuesday at 7pm on zoom here: https://us04web.zoom.us/j/8358875318  
 We also hold a weekly meeting with our EVP on Thursdays at 7pm on zoom here: https://zoom.us/j/4451450308  
 
@@ -35,17 +49,3 @@ We also hold a weekly meeting with our EVP on Thursdays at 7pm on zoom here: htt
 ### UI/UX  
 **Lead**: Joyce Lee  
 **Zoom**:  
-
-## Who are you?
-
-Click the link that applies to you to find a sequence of immediate action steps:
-
-[Web Developer](https://github.com/hackforla/311-data/blob/master/GETTING_STARTED.md)  
-
-UI/UX Designer
-
-[Data Scientist](https://github.com/hackforla/311-data/blob/master/dataAnalysis/onboarding/311-onboarding.ipynb)  
-
-Project Manager
-
-Other Volunteer
