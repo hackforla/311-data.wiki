@@ -16,6 +16,26 @@ If you have not read the [Readme.md](https://github.com/hackforla/311-data), ple
 1. Read Introduction to the Project.
 1. *Review [INSERT SLIDE DECK or VIDEO THAT SHOWS HOW WE USE THE PROJECT BOARDS IN GITHUB TO MANAGE WORKFLOW]. *This step is under development.
 
+## When and where do we meet?
+We hold our weekly standup every Tuesday at 7pm on zoom here: https://us04web.zoom.us/j/8358875318
+We also hold a weekly meeting with our EVP on Thursdays at 7pm on zoom here: https://zoom.us/j/4451450308
+
+### Backend
+**Lead**: Russel Tan
+**Zoom**: 
+### Data Scientist
+**Lead**: Ryan Swan
+**Zoom**:
+### Frontend
+**Lead**: Joshua Marx
+**Zoom**: 
+### Product Manager
+**Lead**: John Ritchey
+**Zoom**: https://us04web.zoom.us/j/8358875318
+### UI/UX
+**Lead**: Joyce Lee
+**Zoom**: 
+
 ## Who are you?
 
 Click the link that applies to you to find a sequence of immediate action steps:
