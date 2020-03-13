@@ -1,3 +1,5 @@
+### Front End Developer
+
 ### Back End Lead
 
 ### Software Development Engineer Test
@@ -13,3 +15,5 @@
     Load testing (jmeter)
     Familiarity with Postman/curl
     requires python
+
+### Architect
