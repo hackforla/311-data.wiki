@@ -39,7 +39,7 @@ We also hold a weekly meeting with our EVP on Thursdays at 7pm on zoom here: htt
 **Zoom**:  
 ### Data Scientist
 **Lead**: Ryan Swan  
-**Zoom**:  
+**Zoom**: https://us04web.zoom.us/j/236499667
 ### Frontend
 **Lead**: Joshua Marx  
 **Zoom**:  
