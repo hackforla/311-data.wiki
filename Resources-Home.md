@@ -9,7 +9,7 @@
 [NC Spending](https://cityclerk.lacity.org/NCFundPortal/Dashboard.html)  
 [Google Docs Repository](https://drive.google.com/drive/u/0/folders/10_KYe3pbZqiq6reeLA8zDDeIlz-4PxWM)
 
-[Additional LA Datasets](https://github.com/hackforla/311-data/blob/master/Documentation/DataSources.md)
+[Additional LA Datasets](https://github.com/hackforla/311-data/blob/master/Documentation/DataSources.md)  
 [Web Accessibility Requirements](https://www.w3.org/TR/WCAG20/)
 
 [Report Generator Tool](https://hackforla.github.io/311-report)  
