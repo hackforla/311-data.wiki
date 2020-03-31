@@ -20,7 +20,7 @@
 
 # Architect
 
-# UI/UX
+# UX Team Member
 ### Volunteer Job Responsibilities:
 * Uncover insights and discover areas of opportunity through qualitative and quantative data, analytics, trends, UX best practices, and competitive analysis and translate these insights in to intuitive user experiences
 * Create thoughtful and impactful product concepts, wireframes, flows, information architecture, prototypes, and UI pattern
