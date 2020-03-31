@@ -1,3 +1,4 @@
+<a href="https://github.com/hackforla/311-data/wiki/Join-Us">Join Us</a>
 <a href="https://github.com/hackforla/311-data/wiki">Home</a>  
 <a href="https://github.com/hackforla/311-data/wiki/Team">Team</a>  
 <a href="https://github.com/hackforla/311-data/wiki/Deliverables">Deliverables</a>  
