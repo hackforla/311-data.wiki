@@ -1,4 +1,5 @@
 ### Volunteer Job Responsibilities:
+* Minimum 6 hour a week commitment
 * Uncover insights and discover areas of opportunity through qualitative and quantitative data, analytics, trends, UX best practices, and competitive analysis and translate these insights in to intuitive user experiences
 * Create thoughtful and impactful product concepts, wireframes, flows, information architecture, prototypes, and UI pattern
 * Make strategic design and user-experience decisions related to core, and new, functions and features 
