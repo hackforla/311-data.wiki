@@ -16,6 +16,11 @@
 
 [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/TR/WCAG20/)
 
+[Screen Reader Tutorial (Accessibility)](https://teachaccess.github.io/tutorial/)
+
+[WAVE Accessibility Online Screener](http://wave.webaim.org/)
+
+[AXE Accessibility Screen Chrome Plugin (For Devs)](https://www.deque.com/axe/)
 
 [Additional LA Datasets](https://github.com/hackforla/311-data/blob/master/Documentation/DataSources.md)  
 [Web Accessibility Requirements](https://www.w3.org/TR/WCAG20/)
