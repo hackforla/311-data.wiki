@@ -9,6 +9,10 @@
 [NC Spending](https://cityclerk.lacity.org/NCFundPortal/Dashboard.html)  
 [Google Docs Repository](https://drive.google.com/drive/u/0/folders/10_KYe3pbZqiq6reeLA8zDDeIlz-4PxWM)
 
+[Accessibility Checklist](https://accessibility.18f.gov/checklist/)
+[Accessibility for Members of a Digital Teams](https://accessibility.digital.gov/)
+[Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/TR/WCAG20/)
+
 [Additional LA Datasets](https://github.com/hackforla/311-data/blob/master/Documentation/DataSources.md)  
 [Web Accessibility Requirements](https://www.w3.org/TR/WCAG20/)
 
