@@ -3,7 +3,7 @@
 # Where do you fit?
 ## Architect
 ## Back End Lead
-## Data Scientist
+## [Data Scientist](https://github.com/hackforla/311-data/wiki/Data-Science-Recruiting)
 ## Front End Developer 
 ## [Software Development Engineer Test](https://github.com/hackforla/311-data/wiki/Software-Development-Engineer-Test)  
 ## [UX Team Member](https://github.com/hackforla/311-data/wiki/UX-Team-Member)
