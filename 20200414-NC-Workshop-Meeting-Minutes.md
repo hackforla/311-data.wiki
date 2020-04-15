@@ -8,7 +8,7 @@ Julien - EmpowerLA
 Gibson - EmpowerLA
 Adriana - MarVista
 ### H4LA
-Ryan Swan, Russell Tan, Charmy, Joyce Lee, Ryan Gao, John Ritchey, Jake, Adam Kendis, Joshua Marx, Bonnie Wolf, Regan Hutson, Mina M, 
+Ryan Swan, Russell Tan, Charmy, Joyce Lee, Ryan Gao, John Ritchey, Jake, Adam Kendis, Joshua Marx, Bonnie Wolf, Regan Hutson, Mina M, Raymond,
 
 
 
