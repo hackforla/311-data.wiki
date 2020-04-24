@@ -16,6 +16,6 @@ Ryan Swan, Russell Tan, Charmy, Joyce Lee, Ryan Gao, John Ritchey, Jake Mensch, 
 ## Links
 [Github Issue Board](https://github.com/hackforla/311-data/projects/6)  
 [Presentation Google Slides](https://docs.google.com/presentation/d/1_IRZYJWaC4KJ6jXe7cUVc6z4QO_8bFIuxwn6FgXaaSk/edit#slide=id.g65018a5995_0_95)  
-[Survey Results](https://drive.google.com/drive/u/0/folders/1T_sSphvNXSjQeqmbgjRVdp0s8EKipq0-)  
+[Survey Results](https://drive.google.com/file/d/123bhUVYNDHaz0-hTpt7pVuEYwx9MKjEv/view?usp=sharing)  
 [Zoom Chat Text](https://drive.google.com/file/d/1SpBtY6zU1a5BoLdpZiSk-NBTKkkkvq-b/view?usp=sharing)  
 [Zoom Video Recording](https://drive.google.com/open?id=1KzYRI_AJct5IpfrJ9_LpH-PxUOpYjDhx)  
