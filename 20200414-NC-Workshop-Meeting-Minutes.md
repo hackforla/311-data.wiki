@@ -12,13 +12,13 @@ Adriana - MarVista
 Ryan Swan, Russell Tan, Charmy, Joyce Lee, Ryan Gao, John Ritchey, Jake Mensch, Adam Kendis, Joshua Marx, Bonnie Wolf, Regan Hutson, Mina M, Raymond,
 
 ## Encouraging Words
-"I think the graphics are clear, nice, understandable. looks intuitive"
-Workshop Survey Rating: 10/10
-Most useful: 
-"I like the graphics, I think the comparison tool will be very helpful and fun to use"
-"The ability to generate a report based on frequency of SR filings within each NC"
-"The demo of the first app (mapping tool of 311 requests)"
-"We need to build more tools [like this] that give NCs information they can use in CIS submittals to the City Council"
+"I think the graphics are clear, nice, understandable. looks intuitive"  
+Workshop Survey Rating: 10/10  
+Most useful:  
+* "I like the graphics, I think the comparison tool will be very helpful and fun to use"
+* "The ability to generate a report based on frequency of SR filings within each NC"
+* "The demo of the first app (mapping tool of 311 requests)"
+* "We need to build more tools [like this] that give NCs information they can use in CIS submittals to the City Council"
 
 ## Features Committed
 * Make Site ADA compliant
@@ -36,10 +36,10 @@ Most useful:
 **Note:** We will not be displaying COVID testing locations since this is being managed by the County of Los Angeles.
 
 ## Partnership Opportunities We Should Investigate
-Empower LA: Improve website to connect training, DB, and website
-Build More Tools that Get Useful Data to NCs
-Setup Digital Communication Toolkit for Neighborhood Councils so they don't need to setup their own platforms to communicate with the public.
-City of Los Angeles: Improve 311 Request tracking so users more clearly know what is happening with the request as well as with the regulations (and other blockers) that hold back the department from fulfilling the request 
+* Empower LA: Improve website to connect training, DB, and website
+* Build More Tools that Get Useful Data to NCs
+* Setup Digital Communication Toolkit for Neighborhood Councils so they don't need to setup their own platforms to communicate with the public.
+* City of Los Angeles: Improve 311 Request tracking so users more clearly know what is happening with the request as well as with the regulations (and other blockers) that hold back the department from fulfilling the request 
 
 ## Next Steps
 * Build the features above needed to go live to the public
