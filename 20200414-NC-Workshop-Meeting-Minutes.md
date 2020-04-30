@@ -14,6 +14,7 @@ Ryan Swan, Russell Tan, Charmy, Joyce Lee, Ryan Gao, John Ritchey, Jake Mensch, 
 ## Encouraging Words
 "I think the graphics are clear, nice, understandable. looks intuitive"  
 "We need to build more tools [like this] that give NCs information they can use in CIS submittals to the City Council"  
+
 Workshop Survey Rating: 10/10  
 
 **Most useful**:  
