@@ -1,7 +1,7 @@
 ## Attendees
 **Note**: This was literally the first day that EmpowerLA was allowed to conduct meetings online. This was a blocker for those that might otherwise have attended.
 
-**External** 
+**External**  
 Thomas DeVoss - Echo Park  
 Dan Kegal - Mid Wilshire  
 Julien - EmpowerLA  
