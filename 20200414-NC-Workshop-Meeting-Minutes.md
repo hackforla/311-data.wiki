@@ -13,13 +13,13 @@ Ryan Swan, Russell Tan, Charmy, Joyce Lee, Ryan Gao, John Ritchey, Jake Mensch, 
 
 ## Encouraging Words
 "I think the graphics are clear, nice, understandable. looks intuitive"  
+"We need to build more tools [like this] that give NCs information they can use in CIS submittals to the City Council"  
 Workshop Survey Rating: 10/10  
 
 **Most useful**:  
 "I like the graphics, I think the comparison tool will be very helpful and fun to use"  
 "The ability to generate a report based on frequency of SR filings within each NC"  
 "The demo of the first app (mapping tool of 311 requests)"  
-"We need to build more tools [like this] that give NCs information they can use in CIS submittals to the City Council"  
 
 ## Features Committed
 * Make Site ADA compliant
