@@ -1,17 +1,23 @@
 ## Attendees
 **Note**: This was literally the first day that EmpowerLA was allowed to conduct meetings online. This was a blocker for those that might otherwise have attended.
 
-### External 
+**External** 
 Thomas DeVoss - Echo Park  
-Dan Kegal - Mid Wilshire?  
+Dan Kegal - Mid Wilshire  
 Julien - EmpowerLA  
 Gibson - EmpowerLA  
 Adriana - MarVista  
 
-### H4LA
+**H4LA**
 Ryan Swan, Russell Tan, Charmy, Joyce Lee, Ryan Gao, John Ritchey, Jake Mensch, Adam Kendis, Joshua Marx, Bonnie Wolf, Regan Hutson, Mina M, Raymond,
 
+## Features Requested
 
+## Features Committed
+
+## Partnership Opportunities
+
+## Next Steps
 
 ## Links
 [Github Issue Board](https://github.com/hackforla/311-data/projects/6)  
