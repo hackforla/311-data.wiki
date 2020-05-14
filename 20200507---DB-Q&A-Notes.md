@@ -10,10 +10,10 @@
 # Resources:
 [Meeting Video Recording](https://drive.google.com/file/d/1cB_eymzPYKCIBOy7fEp1QEqBPji-4jA9/view?usp=sharing)  
 [PG Performance Test](https://gist.github.com/joelparkerhenderson/c641d7cdf61c429d5d980b84ac0ddeea)  
-[Postgres SQL Range Types]9https://www.postgresql.org/docs/9.3/rangetypes.html)  
+[Postgres SQL Range Types](https://www.postgresql.org/docs/9.3/rangetypes.html)  
 [Intro to materialized views:](https://spin.atomicobject.com/2018/04/09/postgres-materialized-views/)  
 [PG Pass](https://www.postgresql.org/docs/9.4/libpq-pgpass.html)  
-[Allows for Env File auto look at startup](https://direnv.net/)
+[Allows for Env File auto look at startup](https://direnv.net/)  
 
 # Purpose(s) of the meeting:
 * Background: 3 teams were looking for help with their postgres DB.  We reached out to CFA and got Tim and Joel (with H4LA) to advise our devs.
