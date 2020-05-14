@@ -17,11 +17,26 @@
 
 # Purpose(s) of the meeting:
 * Background: 3 teams were looking for help with their postgres DB.  We reached out to CFA and got Tim and Joel (with H4LA) to advise our devs.
-* 311 - Needs help improving DB performance to have much faster response times for user requests prior to beta release in time for meeting with the mayor.
+* 311 - Needs help improving DB performance to have much faster response times for user requests prior to beta release in time for meeting with the mayor.  We only write to the database once per day.  The user only reads from the database. 32 fields.  5.2M rows. Only use 9 of those fields.  User Submits filters.  When broad enough, can take 10-15 seconds for a typical query.  Redis running.  Looking for strategies to improve read times.
 * Food Oasis - Needs some help with postgres.  John has a lot of experience with DB Administration
 * Civic Tech Index - Needs to setup a database for the project.
 
 # Notes:
+### Make DB Smaller / (Slower for quick response user response times)
+* Normalize our 1 table
+* Remove unused cols
+
+## 311-Speed up Solutions
+Postgres is a great transactional DB.  For Speed, do more with Redis or similarly designed solution. Build things as ready to serve as possible:
+### Pre-Join everything together
+### Have redundant data and pull out one doc at a time
+### Pagination
+* 1st Filter Set needs to hit Postgres
+
+* Faster Open Source Alternatives to Postgres: Redis / MongoDB.
+* Date Range Queries are very slow. Make a clustered index that starts with that date field.
+* Make dates a day or week number as an index so searching is faster.  (strings, vchar etc. are very slow. Needs to be enum. Will be 10x faster)
+* Have pages for most common queries
 
 
 ### PG Performance Test
