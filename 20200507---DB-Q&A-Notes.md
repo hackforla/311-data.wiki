@@ -38,6 +38,8 @@ Postgres is a great transactional DB.  For Speed, do more with Redis or similarl
 * Make dates a day or week number as an index so searching is faster.  (strings, vchar etc. are very slow. Needs to be enum. Will be 10x faster)
 * Have pages for most common queries
 
+## Food Oasis Q & A
+
 
 ### PG Performance Test
 Joel, using a typical MacBook, typical PG 12, and I generated a demo table and data. A few findings are below.
