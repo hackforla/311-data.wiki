@@ -25,4 +25,5 @@
 
 ### Misc
 [Report Generator Tool](https://hackforla.github.io/311-report)  
-[Prototype of 311 Data MVP](https://www.figma.com/proto/9RJJyaGAdT5hcRuv9PUMOY/311-Wireframe-v1.0?node-id=1629%3A43218&scaling=scale-down)
+[Prototype of 311 Data MVP](https://www.figma.com/proto/9RJJyaGAdT5hcRuv9PUMOY/311-Wireframe-v1.0?node-id=1629%3A43218&scaling=scale-down)  
+[311-Data Privacy Policy](https://docs.google.com/document/d/1688az36WXvDfm57qCHJMofSihrwU4OExgsqjKGLyfwk/edit?usp=sharing)  
