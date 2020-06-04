@@ -13,6 +13,9 @@
 [NC Budget Allocations](https://lacity.quickbase.com/db/bk6c27ec8?a=q&qid=11#)  
 [NC Spending](https://cityclerk.lacity.org/NCFundPortal/Dashboard.html)
 
+### Marketing
+[URL Referral Codes](https://docs.google.com/spreadsheets/d/19OB1oW6T_nDvv8xIiuuBLiCXeXYb-WGkzM-gYBWBjIc/edit#gid=0)  
+
 ### Accessibility
 [Accessibility Checklist](https://accessibility.18f.gov/checklist/)  
 [Accessibility for Members of a Digital Teams](https://accessibility.digital.gov/)  
