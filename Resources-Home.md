@@ -15,6 +15,7 @@
 
 ### Marketing
 [URL Referral Codes](https://docs.google.com/spreadsheets/d/19OB1oW6T_nDvv8xIiuuBLiCXeXYb-WGkzM-gYBWBjIc/edit#gid=0)  
+[Social Media Link Highlight](https://github.com/hackforla/.github/blob/master/.github/ISSUE_TEMPLATE/control-what-appears-when-you-paste-your-sites-link-in-social-media-sites.md)  
 
 ### Accessibility
 [Accessibility Checklist](https://accessibility.18f.gov/checklist/)  
