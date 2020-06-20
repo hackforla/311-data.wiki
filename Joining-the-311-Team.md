@@ -35,17 +35,17 @@ We hold our weekly standup every Tuesday at 7pm on zoom here: https://us04web.zo
 We also hold a weekly meeting with our EVP on Thursdays at 7pm on zoom here: https://zoom.us/j/4451450308  
 
 ### Backend
-**Lead**: Russel Tan  
+**Lead**: Jake Mensch  
 **Zoom**:  
 ### Data Scientist
 **Lead**: Ryan Swan  
 **Zoom**: https://us04web.zoom.us/j/236499667
 ### Frontend
-**Lead**: Joshua Marx  
+**Lead**: Adam Kendis  
 **Zoom**:  
 ### Product Manager  
 **Lead**: John Ritchey  
 **Zoom**: https://us04web.zoom.us/j/8358875318  
 ### UI/UX  
-**Lead**: Joyce Lee  
+**Lead**: Dana Chen  
 **Zoom**:  
