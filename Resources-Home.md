@@ -6,6 +6,7 @@
 ### Dev
 [Architectural Decision Record](https://docs.google.com/document/d/1OMajW3Yd2hR0d4LJNctnfrgxrO80ZeWJRczUS_15DwU/edit?usp=sharing)  
 [Jmeter Performance Testing Demo](https://drive.google.com/open?id=1KTm1VdBMtHUIRoqdzYxM_54rJV3i7HNr)  
+[Jake's Mapbox Demo](https://311-data.vercel.app/)  
 
 ### Data
 [Raw 311 data by year](https://data.lacity.org/browse?category=A+Well+Run+City&limitTo=filters&q=%22MyLA311+Service+Request+Data+201%22&sortBy=relevance)  
@@ -19,6 +20,7 @@
 [Social Media Link Highlight](https://github.com/hackforla/.github/blob/master/.github/ISSUE_TEMPLATE/control-what-appears-when-you-paste-your-sites-link-in-social-media-sites.md)  
 [URL Referral Codes](https://docs.google.com/spreadsheets/d/19OB1oW6T_nDvv8xIiuuBLiCXeXYb-WGkzM-gYBWBjIc/edit#gid=0)  
 [311-Data Launch Plan](https://docs.google.com/document/d/1vYEwPfVP77ar4kHsdo1T23oWwJ1paFsN_D88dwnRSvc/edit#)
+[H4LA Logos](https://drive.google.com/file/d/11a54IY0idZ1XtbZYTQRtEzQHUJiHIKcd/view?usp=sharing)
 
 ### Accessibility
 [Accessibility Checklist](https://accessibility.18f.gov/checklist/)  
