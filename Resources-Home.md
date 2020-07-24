@@ -22,6 +22,10 @@
 [311-Data Launch Plan](https://docs.google.com/document/d/1vYEwPfVP77ar4kHsdo1T23oWwJ1paFsN_D88dwnRSvc/edit#)
 [H4LA Logos](https://drive.google.com/file/d/11a54IY0idZ1XtbZYTQRtEzQHUJiHIKcd/view?usp=sharing)
 
+External:
+[Mayor's Sustainable Development Goals](https://sdg.lamayor.org/)  
+[Know Your Community](https://know-your-community-lahub.hub.arcgis.com/)
+
 ### Accessibility
 [Accessibility Checklist](https://accessibility.18f.gov/checklist/)  
 [Accessibility for Members of a Digital Teams](https://accessibility.digital.gov/)  
