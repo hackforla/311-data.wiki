@@ -23,8 +23,9 @@ We had some issues getting up and started. I believe Elida was running a chrome 
 4. Make it immediately apparent when scrolling is available.
 5. More intuitive way to switch between maps and charts?
 6. Make scrolling more visible on charts page
-7. Spell out what the abbreviations are and mean on pie charts somewhere.
-8. Explore a design where the more advanced users can do multiple selections for charts, but perhaps the default is one item. The first time someone visits our site, we should keep the charts & maps simple and clear.  (E.G. bulky items & graffiti on one chart is probably confusing for a 1st time user)
+7. She asked how to read the line chart, and which line is which type request she chose. (Definitely, need to implement our sticky legend design asap)
+8. Spell out what the abbreviations are and mean on pie charts somewhere.
+9. Explore a design where the more advanced users can do multiple selections for charts, but perhaps the default is one item. The first time someone visits our site, we should keep the charts & maps simple and clear.  (E.G. bulky items & graffiti on one chart is probably confusing for a 1st time user)
 
 # UX Process Improvement Suggestions
 * Need better email on the invite with zoom instructions
