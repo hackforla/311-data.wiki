@@ -27,10 +27,10 @@ We had some issues getting up and started. I believe Elida was running a chrome 
 8. Explore a design where the more advanced users can do multiple selections for charts, but perhaps the default is one item. The first time someone visits our site, we should keep the charts & maps simple and clear.  (E.G. bulky items & graffiti on one chart is probably confusing for a 1st time user)
 
 # UX Process Improvement Suggestions
-Need better email on the invite with zoom instructions
-Need Pre-Scripted Questions
-Instructions for using zoom
-Change UX Interview Form to include if they have used zoom before (how familiar)
+* Need better email on the invite with zoom instructions
+* Need Pre-Scripted Questions
+* Instructions for using zoom
+* Change UX Interview Form to include if they have used zoom before (how familiar)
 
 # Resources
 * [Video of Interview](https://drive.google.com/file/d/1OVLunwVhTuKXjLPimtCJGTxRyXkC0YIf/view?usp=sharing)  
