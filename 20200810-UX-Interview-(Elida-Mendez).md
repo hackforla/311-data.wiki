@@ -33,4 +33,4 @@ Instructions for using zoom
 Change UX Interview Form to include if they have used zoom before (how familiar)
 
 # Resources
-[Video of Interview](https://drive.google.com/file/d/1OVLunwVhTuKXjLPimtCJGTxRyXkC0YIf/view?usp=sharing)  
+* [Video of Interview](https://drive.google.com/file/d/1OVLunwVhTuKXjLPimtCJGTxRyXkC0YIf/view?usp=sharing)  
