@@ -12,9 +12,9 @@ We had some issues getting up and started. I believe Elida was running a chrome 
 3. Tried to click on the EC South east text, but only box is selectable to check the box.
 4. It wasn't immediately apparant that there was a submit button on the query. It didn't look scrollable till she hovered over the scroll area.
 5. I had to tell her about how to find the data visualization area.  I think there is probably a more intuitive way to have people switch between maps and charts.
-6. Scrolling wasn't immediately apparant for her on the charts either.
+6. Scrolling wasn't immediately apparent on the charts either.
 7. Can't tell what the abbreviations on the pie charts are.
-8. A little confused by multiple types in the charts.
+8. A little confused by multiple types in the charts.  We should make the default on this simpler and easier to understand.
 
 # New Feature Suggestions
 1. Make Menu selections at top clickable anywhere on the bar nearby
@@ -24,7 +24,7 @@ We had some issues getting up and started. I believe Elida was running a chrome 
 5. More intuitive way to switch between maps and charts?
 6. Make scrolling more visible on charts page
 7. Spell out what the abbreviations are and mean on pie charts somewhere.
-8. Explore a design where the more advanced users can do multiple selections for charts, but perhaps the default is one item
+8. Explore a design where the more advanced users can do multiple selections for charts, but perhaps the default is one item. The first time someone visits our site, we should keep the charts & maps simple and clear.  (E.G. bulky items & graffiti on one chart is probably confusing for a 1st time user)
 
 # UX Process Improvement Suggestions
 Need better email on the invite with zoom instructions
