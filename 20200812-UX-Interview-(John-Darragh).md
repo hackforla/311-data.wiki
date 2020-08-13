@@ -4,7 +4,7 @@
 * Dana Chen 
 
 # Description of what took place
-During this UX interview the user (John Darrag) was asked to do the following tasks to test for usability 
+During this UX interview the user (John Darrag) was asked to do the following tasks to test for usability: 
 
 1) Explore the site and create charts that shows homeless encampments in the east and Central Hollywood Neighborhood Council from July 6th through 12th of 2020. (Testing the filter feature and the "data visualization" tab)
 
