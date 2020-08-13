@@ -1,4 +1,4 @@
-[Interview Video](https://drive.google.com/file/d/1OynQsVWVZik0nk5YBXC0AMPdBafDyCYk/view?usp=sharing)# Attendees
+# Attendees
 * Kevin Perez
 * John Darragh
 * Dana Chen 
@@ -26,4 +26,4 @@
 * Limiting the address finder to only the neighborhoods within the councils
 
 # Resources
-* [Video of Interview]()  
+* [Video of Interview](https://drive.google.com/file/d/1OynQsVWVZik0nk5YBXC0AMPdBafDyCYk/view?usp=sharing)  
