@@ -4,6 +4,14 @@
 * Dana Chen 
 
 # Description of what took place
+During this UX interview the user (John Darrag) was asked to do the following tasks to test for usability 
+
+1) Explore the site and create charts that shows homeless encampments in the east and Central Hollywood Neighborhood Council from July 6th through 12th of 2020. (Testing the filter feature and the "data visualization" tab)
+
+2) Keeping the same criteria, use the map and see if you can visually identify which street had the most homeless encampment requests in either central or east hollywood
+(looking at the zoom function, map, the clusters)
+
+The user was also asked questions that pertained to color blindness, suggested improvements, and overall usability. During the interview the user also had the opportunity to use the current version the Dev team is working on, exploring the map feature.
 
 
 # Problems Encountered
