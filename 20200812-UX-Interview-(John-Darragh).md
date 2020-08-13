@@ -20,18 +20,25 @@ The user was also asked questions that pertained to color blindness, suggested i
 3. Did not understand the line graph
 4. Did not understand why the line graph (frequencies) was a repeat of the bar graph (total request)
 6. Current colors are semi hard to see; however, the colorblindness choices was even harder to differentiate
-7. Was confused why there are different clusters in the same region
-8. Noticed when he zooms in and out, the map moves
-9. The map and data button on new design is confusing 
-10. The graph on the top right was also confusing, not sure why you need it
+7. Was confused why there are different with the same color clusters in the same region
+8. Was confused by the highlighting of the regions/NCs, expected only regions in filter criteria would be highlighted 
+9. Noticed when he zooms in and out, the pins moves
+10. User is red-green color blind and had difficulty differentiate dots when all request types were selected with the new WCAG compliant colors (did mention that he wouldn't ever look at all request types at once)
+10. The map and data button on new design is confusing 
+11. The graph on the top right was also confusing, not sure why you need it
 
+# What Worked/Was Helpful
+1. The acronyms near the request types were helpful to identify request types when colors were hard to differentiate 
+2. The filter bar on the left with all the request types acted as a legend the user could reference while looking at charts
+3. Preferred the design of the dots over the pin markers
 
 # New Feature Suggestions
-1. 
-2. 
+1. Have maps auto-zoom into the area/s selected in the filter criteria
 
 # UX Process Improvement Suggestions
 * Limiting the address finder to only the neighborhoods within the councils
+* Remove submit button and have filters work in real time 
+* Use different icon shapes for the request types, rather than having all circles, and have the points on charts show the icon shape relative to the request type
 
 # Resources
 * [Video of Interview](https://drive.google.com/file/d/1OynQsVWVZik0nk5YBXC0AMPdBafDyCYk/view?usp=sharing)  
