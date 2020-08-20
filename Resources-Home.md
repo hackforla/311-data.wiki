@@ -23,7 +23,7 @@
 [Market Analysis](https://docs.google.com/spreadsheets/d/1mR1ohsLm7-jRO28nOxbEziI-ogV3gEr05A3D-uW_OxY)
 
 ### Product
-[Product Road Map](https://https://docs.google.com/spreadsheets/d/1TipvVwhifg9vFwaLBvJJRC6B2Kpjj1AULDGl5hWVV2o/edit#gid=0)
+[Product Road Map](https://docs.google.com/spreadsheets/d/1TipvVwhifg9vFwaLBvJJRC6B2Kpjj1AULDGl5hWVV2o/edit?usp=sharing)
 
 ### External
 [Mayor's Sustainable Development Goals](https://sdg.lamayor.org/)  
