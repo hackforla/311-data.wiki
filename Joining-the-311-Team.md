@@ -13,8 +13,8 @@ If you have not read the [Readme.md](https://github.com/hackforla/311-data), ple
 1. Slack our [PM John Ritchey](https://hackforla.slack.com/archives/DN9GX0ZFT) with your email address.
 1. Accept your Google Drive invite to access the shared folder.
 1. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1c4pYPX8YgSzkZ4iE8fOG98py56n4umUmlq5FQ40yniI/edit#gid=0). Then, Slack our PM with "Added to Roster".
+1. [Enable Two Factor Authentication](https://www.hackforla.org/guide-pages/2FA.html) on your Github Account  
 1. Read Introduction to the Project.
-1. *Review [INSERT SLIDE DECK or VIDEO THAT SHOWS HOW WE USE THE PROJECT BOARDS IN GITHUB TO MANAGE WORKFLOW]. *This step is under development.
 
 # Who are you?
 
