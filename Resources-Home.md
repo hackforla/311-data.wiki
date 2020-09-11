@@ -24,6 +24,7 @@
 
 ### Product
 [Product Road Map](https://docs.google.com/spreadsheets/d/1TipvVwhifg9vFwaLBvJJRC6B2Kpjj1AULDGl5hWVV2o/edit?usp=sharing)
+[Feature List by Persona](https://docs.google.com/document/d/1DU6tN1xrBimskMpmKaCGntfJA6UxVwVaq0wa2lniqB0/edit)
 
 ### External
 [Mayor's Sustainable Development Goals](https://sdg.lamayor.org/)  
