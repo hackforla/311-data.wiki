@@ -43,11 +43,12 @@
 ### UX
 [Mobile Site Mockup](https://www.figma.com/proto/eF63O8yIGz2soQ4JJFfyoK/311_Data_UXUI?node-id=1%3A4)  
 [More Responsive Design Prototype](https://311-data-2aovzttt2.vercel.app)  
+[Hot Jar Document](https://311-data-2aovzttt2.vercel.app)
 
 ### Misc
 [Report Generator Tool](https://hackforla.github.io/311-report)  
 [Prototype of 311 Data MVP](https://www.figma.com/proto/9RJJyaGAdT5hcRuv9PUMOY/311-Wireframe-v1.0?node-id=1629%3A43218&scaling=scale-down)  
-[311-Data Privacy Policy](https://docs.google.com/document/d/1688az36WXvDfm57qCHJMofSihrwU4OExgsqjKGLyfwk/edit?usp=sharing)  
+[311-Data Privacy Policy](https://docs.google.com/spreadsheets/d/1-71hlngdeysgF0Sd5LtfnaWzuAFx_2ZJvBC_07LC3VY/edit?usp=sharing)  
 
 ### H4LA
 [One Pagers](https://github.com/hackforla/product-managment/issues/3)  
