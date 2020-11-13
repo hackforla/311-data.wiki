@@ -37,9 +37,6 @@ We also hold a weekly meeting with our EVP on Thursdays at 7pm on zoom here: htt
 ### Backend
 **Lead**: Jake Mensch  
 **Zoom**:  
-### Data Scientist
-**Lead**: Ryan Swan  
-**Zoom**: https://us04web.zoom.us/j/236499667
 ### Frontend
 **Lead**: Adam Kendis  
 **Zoom**:  
