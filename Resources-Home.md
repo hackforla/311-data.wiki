@@ -46,6 +46,8 @@
 [More Responsive Design Prototype](https://311-data-2aovzttt2.vercel.app)  
 [Hot Jar Document](https://docs.google.com/spreadsheets/d/1-71hlngdeysgF0Sd5LtfnaWzuAFx_2ZJvBC_07LC3VY/edit?usp=sharing)
 
+[Figma Model V2](https://www.figma.com/file/eF63O8yIGz2soQ4JJFfyoK/311_Data_UXUI?node-id=1597%3A15701)
+
 ### Misc
 [Report Generator Tool](https://hackforla.github.io/311-report)  
 [Prototype of 311 Data MVP](https://www.figma.com/proto/9RJJyaGAdT5hcRuv9PUMOY/311-Wireframe-v1.0?node-id=1629%3A43218&scaling=scale-down)  
