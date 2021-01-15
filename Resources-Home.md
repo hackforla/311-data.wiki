@@ -9,10 +9,11 @@
 
 ### Data
 [Raw 311 data by year](https://data.lacity.org/browse?category=A+Well+Run+City&limitTo=filters&q=%22MyLA311+Service+Request+Data+201%22&sortBy=relevance)  
-[Visualzation Exploration](https://github.com/hackforla/311-data/wiki/Visualization-Exploration)  
+[Visualization Exploration](https://github.com/hackforla/311-data/wiki/Visualization-Exploration)  
 [NC Budget Allocations](https://lacity.quickbase.com/db/bk6c27ec8?a=q&qid=11#)  
 [NC Spending](https://cityclerk.lacity.org/NCFundPortal/Dashboard.html)  
 [Data Analysis Google Docs](https://drive.google.com/drive/u/1/folders/1xMr8MjDO17LYQBLI1pXsozhro46ZxVzy)
+[Claremont Colleges AI Club](https://www.p-ai.org/)  
 
 ### Marketing
 [311 Project One Pager](https://docs.google.com/document/d/1vC9TH4VAX20IKFghlUkZfsurbA4QOHyRHBYp5uRzJKA/edit?pli=1#)  
