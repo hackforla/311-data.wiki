@@ -7,6 +7,12 @@
 [Jmeter Performance Testing Demo](https://drive.google.com/open?id=1KTm1VdBMtHUIRoqdzYxM_54rJV3i7HNr)  
 [Jake's Mapbox Demo](https://311-data.vercel.app/)  
 
+### UXUI Design
+[Figma File](https://www.figma.com/file/eF63O8yIGz2soQ4JJFfyoK/311_Data_UXUI?node-id=1%3A5)
+[UXR Training](https://github.com/hackforla/311-data/wiki/Training-for-Interviews)
+[V2 Vercel](https://311-data-2aovzttt2.vercel.app/)
+[Hot Jar Notes of V1](https://docs.google.com/spreadsheets/d/1-71hlngdeysgF0Sd5LtfnaWzuAFx_2ZJvBC_07LC3VY/edit?usp=sharing)
+
 ### Data
 [Raw 311 data by year](https://data.lacity.org/browse?category=A+Well+Run+City&limitTo=filters&q=%22MyLA311+Service+Request+Data+201%22&sortBy=relevance)  
 [Visualization Exploration](https://github.com/hackforla/311-data/wiki/Visualization-Exploration)  
@@ -41,13 +47,6 @@
 [AXE Accessibility Screen Chrome Plugin (For Devs)](https://www.deque.com/axe/)  
 [Additional LA Datasets](https://github.com/hackforla/311-data/blob/master/Documentation/DataSources.md)  
 [Web Accessibility Requirements](https://www.w3.org/TR/WCAG20/)  
-
-### UX
-[UXR Training](https://github.com/hackforla/311-data/wiki/Training-for-Interviews)
-[Figma File](https://www.figma.com/file/eF63O8yIGz2soQ4JJFfyoK/311_Data_UXUI?node-id=1%3A5)
-
-[More Responsive Design Prototype](https://311-data-2aovzttt2.vercel.app)
-[Hot Jar Document](https://docs.google.com/spreadsheets/d/1-71hlngdeysgF0Sd5LtfnaWzuAFx_2ZJvBC_07LC3VY/edit?usp=sharing)
 
 ### Misc
 [Report Generator Tool](https://hackforla.github.io/311-report)  
