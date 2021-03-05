@@ -45,7 +45,6 @@
 ### UX
 [UXR Training](https://github.com/hackforla/311-data/wiki/Training-for-Interviews)
 [Figma File](https://www.figma.com/file/eF63O8yIGz2soQ4JJFfyoK/311_Data_UXUI?node-id=1%3A5)
-[Mobile Site Mockup](https://www.figma.com/proto/eF63O8yIGz2soQ4JJFfyoK/311_Data_UXUI?node-id=1%3A4)  
 [More Responsive Design Prototype](https://311-data-2aovzttt2.vercel.app)  
 [Hot Jar Document](https://docs.google.com/spreadsheets/d/1-71hlngdeysgF0Sd5LtfnaWzuAFx_2ZJvBC_07LC3VY/edit?usp=sharing)
 
