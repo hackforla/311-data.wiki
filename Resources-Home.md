@@ -8,10 +8,10 @@
 [Jake's Mapbox Demo](https://311-data.vercel.app/)  
 
 ### UXUI Design
-[Figma File](https://www.figma.com/file/eF63O8yIGz2soQ4JJFfyoK/311_Data_UXUI?node-id=1%3A5)
-[UXR Training](https://github.com/hackforla/311-data/wiki/Training-for-Interviews)
-[V2 Vercel](https://311-data-2aovzttt2.vercel.app/)
-[Hot Jar Notes of V1](https://docs.google.com/spreadsheets/d/1-71hlngdeysgF0Sd5LtfnaWzuAFx_2ZJvBC_07LC3VY/edit?usp=sharing)
+[Figma File](https://www.figma.com/file/eF63O8yIGz2soQ4JJFfyoK/311_Data_UXUI?node-id=1%3A5)  
+[UXR Training](https://github.com/hackforla/311-data/wiki/Training-for-Interviews)  
+[V2 Vercel](https://311-data-2aovzttt2.vercel.app/)  
+[Hot Jar Notes of V1](https://docs.google.com/spreadsheets/d/1-71hlngdeysgF0Sd5LtfnaWzuAFx_2ZJvBC_07LC3VY/edit?usp=sharing)  
 
 ### Data
 [Raw 311 data by year](https://data.lacity.org/browse?category=A+Well+Run+City&limitTo=filters&q=%22MyLA311+Service+Request+Data+201%22&sortBy=relevance)  
