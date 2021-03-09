@@ -9,7 +9,8 @@
 
 ### UXUI Design
 [Figma File](https://www.figma.com/file/eF63O8yIGz2soQ4JJFfyoK/311_Data_UXUI?node-id=1%3A5)  
-[UXR Training](https://github.com/hackforla/311-data/wiki/Training-for-Interviews)  
+[UXR Interview Training](https://github.com/hackforla/311-data/wiki/Training-for-Interviews)  
+[UXR Extension Interview Training](https://docs.google.com/document/d/1c-Rcvkn6lBtk2f1hwz3P5cuhaYbsIGUZ_nw_baPT9Cg/edit?usp=sharing)   
 [V2 Vercel](https://311-data-2aovzttt2.vercel.app/)  
 [Hot Jar Notes of V1](https://docs.google.com/spreadsheets/d/1-71hlngdeysgF0Sd5LtfnaWzuAFx_2ZJvBC_07LC3VY/edit?usp=sharing)  
 
