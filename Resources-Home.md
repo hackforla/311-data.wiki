@@ -13,6 +13,9 @@
 [UXR Extension Interview Training](https://docs.google.com/document/d/1c-Rcvkn6lBtk2f1hwz3P5cuhaYbsIGUZ_nw_baPT9Cg/edit?usp=sharing)   
 [V2 Vercel](https://311-data-2aovzttt2.vercel.app/)  
 [Hot Jar Notes of V1](https://docs.google.com/spreadsheets/d/1-71hlngdeysgF0Sd5LtfnaWzuAFx_2ZJvBC_07LC3VY/edit?usp=sharing)  
+Personas: [Civilian](https://drive.google.com/file/d/1HUhZeuQmt1hcx9VLqDFN3EXmGqjU8dWC/view?usp=sharing), [Neighborhood Council](https://drive.google.com/file/d/1ayQ53CFM6vFS21q5P71P3Z-SebSJpnIP/view?usp=sharing) (Created: 03/09/20)  
+[Journey Map](https://drive.google.com/file/d/1SjgIKmdUcKqIuyxifCDIYurLvt5lK6X3/view?usp=sharing)   
+
 
 ### Data
 [Raw 311 data by year](https://data.lacity.org/browse?category=A+Well+Run+City&limitTo=filters&q=%22MyLA311+Service+Request+Data+201%22&sortBy=relevance)  
