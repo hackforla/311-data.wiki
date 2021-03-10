@@ -41,7 +41,7 @@ We also hold a weekly meeting with our EVP on Thursdays at 7pm on zoom here: htt
 **Lead**: Adam Kendis  
 **Zoom**:  
 ### Product Manager  
-**Lead**: John Ritchey / Pras
+**Lead**: Mahmudul / Pras
 **Zoom**: https://us04web.zoom.us/j/8358875318  
 ### UI/UX  
 **Lead**: Dana Chen  
