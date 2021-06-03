@@ -18,6 +18,7 @@ Personas: [Civilian](https://drive.google.com/file/d/1HUhZeuQmt1hcx9VLqDFN3EXmGq
 
 
 ### Data
+[How To Onboard - Data Team](https://docs.google.com/document/d/1fNIxKJl91YZ_b6PRvKMdyd7tXJwWbfGIAJ5VTfe8Jow)
 [Raw 311 data by year](https://data.lacity.org/browse?category=A+Well+Run+City&limitTo=filters&q=%22MyLA311+Service+Request+Data+201%22&sortBy=relevance)  
 [Visualization Exploration](https://github.com/hackforla/311-data/wiki/Visualization-Exploration)  
 [NC Budget Allocations](https://lacity.quickbase.com/db/bk6c27ec8?a=q&qid=11#)  
