@@ -9,7 +9,7 @@ Let's go!
 
 If you have not read the [Readme.md](https://github.com/hackforla/311-data), please do so at the bottom of our main page on github.
 
-1. Join the [#311-data](https://hackforla.slack.com/archives/CJY4R382X) slack channel and introduce yourself.
+1. Join the [#311-data](https://hackforla.slack.com/archives/CJY4R382X) slack channel and introduce yourself and send us your email so we can get you added to our resources.
 1. Slack [Mahmudul](https://hackforla.slack.com/archives/U01G7600RJM) with your email address.
 1. Accept your Google Drive invite to access the shared folder.
 1. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1c4pYPX8YgSzkZ4iE8fOG98py56n4umUmlq5FQ40yniI/edit#gid=0). Then, Slack our PM with "Added to Roster".
