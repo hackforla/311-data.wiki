@@ -1,7 +1,6 @@
-<a href="https://github.com/hackforla/311-data/wiki">Home</a>  
-[Join Us]https://github.com/hackforla/311-data/wiki/Joining-the-311-Team
-<a href="https://github.com/hackforla/311-data/wiki/Team">Team</a>  
-<a href="https://github.com/hackforla/311-data/wiki/Deliverables">Deliverables</a>  
+[Home](Home)  
+[Join Us](Joining-the-311-Team)  
+[Deliverables](Deliverables) 
 
 <details>
   <summary>
