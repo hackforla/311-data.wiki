@@ -4,7 +4,6 @@ Welcome to the 311-data wiki!
 Empower Neighborhood Associations to Improve analysis of their initiatives using 311 data
 
 ## [Join Us](https://github.com/hackforla/311-data/wiki/Join-Us)  
-## [Requirements](https://github.com/hackforla/311-data/wiki/Resources-Home)
 ## [Resources](https://github.com/hackforla/311-data/wiki/Resources-Home)
 ## [Existing 311 tools](https://github.com/hackforla/311-data/wiki/Existing-Tools)
 ## [Team](https://github.com/hackforla/311-data/wiki/Team)
