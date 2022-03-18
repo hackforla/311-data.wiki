@@ -18,7 +18,7 @@ If you have not read the [Readme.md](https://github.com/hackforla/311-data), ple
 
 Click the link that applies to you to find a sequence of immediate action steps:
 
-[Web Developer](https://github.com/hackforla/311-data/blob/master/GETTING_STARTED.md)  
+[Web Developer](https://github.com/hackforla/311-data/blob/dev/CONTRIBUTING.md)  
 
 UI/UX (Product) Designer
 
