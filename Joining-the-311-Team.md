@@ -13,17 +13,14 @@ This part is a work in progress.  Help us make it better.
 
 Click the link that applies to you to find a sequence of immediate action steps:
 
-[Web Developer](https://github.com/hackforla/311-data/blob/dev/CONTRIBUTING.md)  
+* [Web Developer](https://github.com/hackforla/311-data/blob/dev/CONTRIBUTING.md)  
+* Designer
+* Research
+* Data Scientist
+* Product Manager
+* Other Volunteer
 
-UI/UX (Product) Designer
-
-Data Scientist
-
-Project Manager
-
-Other Volunteer
-
-# When and where do we meet?
+## When and where do we meet?
 We hold our weekly 
 team meetings every Thursday at 6:30pm
 pm meetings every Friday at 5:00pm (not always required)
