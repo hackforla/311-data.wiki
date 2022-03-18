@@ -22,7 +22,7 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 UI/UX (Product) Designer
 
-[Data Scientist](https://github.com/hackforla/311-data/blob/master/dataAnalysis/onboarding/311-onboarding.ipynb)  
+Data Scientist
 
 Project Manager
 
