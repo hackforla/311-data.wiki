@@ -41,4 +41,4 @@ The user was also asked questions that pertained to color blindness, suggested i
 * Use different icon shapes for the request types, rather than having all circles, and have the points on charts show the icon shape relative to the request type
 
 # Resources
-* [Video of Interview](https://drive.google.com/file/d/1OynQsVWVZik0nk5YBXC0AMPdBafDyCYk/view?usp=sharing)  
+* [Video of Interview](https://drive.google.com/open?id=1Sw11R0bREcBm7EUfKvqm2JMd2VrwOtG6&authuser=hworthen%40gmail.com&usp=drive_fs)  
