@@ -1,6 +1,7 @@
 [Onboard yourself here](https://github.com/hackforla/311-data/wiki/Joining-the-311-Team).  
 
 # Where do you fit?
+## Product Manager
 ## Architect
 ## Back End Lead
 ## [Data Scientist](https://github.com/hackforla/311-data/wiki/Data-Science-Recruiting)
