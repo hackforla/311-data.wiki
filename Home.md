@@ -19,9 +19,9 @@ We hold weekly team meetings every Wednesday at 7 p.m. PST on Zoom.
 ### Navigating GitHub
 * [How to Read and Interpret Labels](https://github.com/hackforla/311-data/wiki/How-to-Read-and-Interpret-Labels)
 * [Getting the Most Out of GitHub Issues](https://www.hackforla.org/guide-pages/github-issues)
-* [How to Create Issues](https://github.com/hackforla/311-data/wiki/How-to-Create-Issues)
 
 ### Issue Formatting
+* [How to Create Issues](https://github.com/hackforla/311-data/wiki/How-to-Create-Issues) - **Read First**
 * [Writing an Issue - Data Science](https://github.com/hackforla/311-data/wiki/How-to-Write-an-Issue-for-a-Data-Scientist)
 * [Writing an Issue - Engineering](https://github.com/hackforla/311-data/wiki/How-to-Write-an-Issue-for-an-Engineer)
 * [Writing an Issue - UI/UX Design](https://github.com/hackforla/311-data/wiki/How-to-Write-an-Issue-for-a-UI-UX-Designer)
