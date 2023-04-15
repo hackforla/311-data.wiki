@@ -1,6 +1,7 @@
 # General Guidelines 
 When writing an issue for a data scientist, it's important to be clear and specific about the problem you are trying to solve or the task you want them to perform. Here are some tips on how to write an effective issue for a data scientist:
 
+1. Provide a one-line overview: Begin by providing a one-line overview of the issue. This should be a brief and clear summary of the problem you are trying to solve or the task you need the engineer to perform.
 1. **Clearly define the problem**: Clearly define the problem you are trying to solve or the task you want the data scientist to perform. Be specific about the desired outcome and any constraints or limitations that must be taken into account.
 1. **Specify the workspace requirements**: Specify any requirements for the workspace, such as the tools, software, and data needed to complete the project. Include any constraints, such as budget or timeline, that the data scientist should consider when creating the workspace.
 1. **Provide data and examples**: Provide data and examples that the data scientist can use to understand the problem and develop a solution. This can include sample data sets, visualizations, or other relevant information.
