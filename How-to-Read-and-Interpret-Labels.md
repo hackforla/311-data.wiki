@@ -26,7 +26,7 @@
 [#howtocommunicate]: https://github.com/hackforla/311-data/wiki/How-to-communicate-with-the-team
 [#howtocreateissues]: https://github.com/hackforla/311-data/wiki/How-to-create-issues
 [#projectboard]: https://github.com/hackforla/311-data/projects/10
-[#issueapprovalcolumn]: https://github.com/hackforla/311-data/projects/10#column-19428964
+[#issueapprovalcolumn]:https://github.com/hackforla/311-data/projects/10#column-15704782
 [#howtoweeklyupdate]: https://github.com/hackforla/311-data/wiki/How-to-communicate-with-the-team#how-to-give-weekly-progress-updates
 
 
