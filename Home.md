@@ -29,7 +29,7 @@ We hold weekly team meetings every Wednesday at 7 p.m. PST on Zoom.
 * [311-Data Sytem Architecture](https://docs.google.com/document/d/1hgJyxs45aZv1mVOPnbBm783KBiHVjI0zWIX1jOxz-3s/edit?pli=1#heading=h.tqyocgo4qd86)
 
 ### Leadership How-To
-[Onboarding New Members](https://github.com/hackforla/311-data/wiki/Onboarding-New-Team-Members)
+* [Onboarding New Members](https://github.com/hackforla/311-data/wiki/Onboarding-New-Team-Members)
 
 ### Additional Links
 * [Accumulated Resources](https://github.com/hackforla/311-data/wiki/Resources-Home)
