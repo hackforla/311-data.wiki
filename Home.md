@@ -22,6 +22,7 @@ We hold weekly team meetings every Wednesday at 7 p.m. PST on Zoom.
 * [How to Create Issues](https://github.com/hackforla/311-data/wiki/How-to-Create-Issues)
 * [Writing an Issue - Data Science](https://github.com/hackforla/311-data/wiki/How-to-Write-an-Issue-for-a-Data-Scientist)
 * [Writing an Issue - Engineering](https://github.com/hackforla/311-data/wiki/How-to-Write-an-Issue-for-an-Engineer)
+* [Writing an Issue - UI/UX Design](https://github.com/hackforla/311-data/wiki/How-to-Write-an-Issue-for-a-UI-UX-Designer)
 
 ### Role-Specific Onboarding
 * [Developer](https://github.com/hackforla/311-data/wiki/How-to-Join-the-Engineering-Team)
