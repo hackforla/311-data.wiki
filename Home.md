@@ -23,7 +23,7 @@ We hold weekly team meetings every Wednesday at 7 p.m. PST on Zoom.
 * Product Manager
 
 ### Additional Links
-* [Additional Resources](https://github.com/hackforla/311-data/wiki/Resources-Home)
+* [Accumulated Resources](https://github.com/hackforla/311-data/wiki/Resources-Home)
 * [Existing 311 tools](https://github.com/hackforla/311-data/wiki/Existing-Tools)
 
 
