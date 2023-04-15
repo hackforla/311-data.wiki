@@ -4,7 +4,7 @@
 1. Send Sophie a message with contact information
 1. Look over how the [Kanban Board](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit) is organized
 1. Attend your first weekly meeting
-1. Get an understanding of how the system architecture, how the project is organized and requirements for issues 
+1. Get an understanding of how the system architecture and requirements for issues 
 1. Take on your first issue as a product manager on the Kanban board 
 
 
