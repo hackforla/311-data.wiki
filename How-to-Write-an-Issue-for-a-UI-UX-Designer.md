@@ -1,4 +1,4 @@
-# Guidelines: 
+# General Guidelines: 
 1. **Provide a one-line overview:** Begin by providing a brief and clear one-line overview of the issue. This should be a summary of the problem you are trying to solve or the task you need the designer to perform.
 1. **Specify the workplace requirements:** Specify any requirements for the workplace, such as the tools, software, and data needed to complete the project. This can include specific versions of software or libraries that are required to design the UI/UX. Be clear about what is needed and any constraints that must be taken into account.
 1. **Provide links to workspaces:** If there are existing workspaces that are relevant to the issue, provide links to those workspaces. This can help the designer understand the problem and identify potential solutions.
