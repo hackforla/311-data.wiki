@@ -7,6 +7,11 @@ Welcome to the UI/UX team at 311-Data.
 1. Attend your first weekly team meeting at 311 Data 
 1. Reach out to your team lead to be assigned to your first issue
 1. Familiarize yourself with the [Kanban Board](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit) and how to find issues that fit your role 
+1. Create first issue [Name] Environment Set-Up: 
+1. [Figma Registration](https://www.figma.com)
+1. [Miro Registration](https://miro.com)
+1. Familiarize yourself with the [311-Data Figma](https://www.figma.com/file/eF63O8yIGz2soQ4JJFfyoK/311_Data_UXUI?node-id=1009-1004). Look through each page on the 311-Data and read through each content description.Before creating any content on the Figma document, read through the Design System, reference previous assets, and review any useful information on the Wiki.
+	
 
 # Resources: 
 * [Data System Architecture](https://docs.google.com/document/d/1hgJyxs45aZv1mVOPnbBm783KBiHVjI0zWIX1jOxz-3s/edit?pli=1#heading=h.tqyocgo4qd86)
