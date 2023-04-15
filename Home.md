@@ -1,7 +1,12 @@
 Welcome to the 311-data wiki!
 
 # Project Definition
-Empower Neighborhood Associations to Improve analysis of their initiatives using 311 data
+Empower Neighborhood Associations to Improve analysis of their initiatives using 311 data. 
+
+
+
+New Here? Start with Onboarding. 
+
 
 ## [Join Us](https://github.com/hackforla/311-data/wiki/Join-Us)  
 ## [Resources](https://github.com/hackforla/311-data/wiki/Resources-Home)
