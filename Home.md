@@ -1,4 +1,4 @@
-Welcome to the 311-data wiki. We are a team of volunteers working together to improve data accessibility in Los Angeles. 
+Welcome to the 311-data wiki. We are a team of volunteers working together to improve data accessibility and help improve communities. 
 
 # Project Definition
 Empower Neighborhood Associations to Improve analysis of their initiatives using 311 data. 
