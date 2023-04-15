@@ -6,6 +6,7 @@ Empower Neighborhood Associations to Improve analysis of their initiatives using
 
 ### New Here? Start with Onboarding
 * [Joining the 311-Data Team](https://github.com/hackforla/311-data/wiki/Joining-the-311-Team)
+* [How to Communicate with the Team](https://github.com/hackforla/311-data/wiki/How-to-Communicate-with-the-Team)
 
 ## [Resources](https://github.com/hackforla/311-data/wiki/Resources-Home)
 ## [Existing 311 tools](https://github.com/hackforla/311-data/wiki/Existing-Tools)
