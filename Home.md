@@ -4,8 +4,7 @@ Welcome to the 311-data wiki!
 Empower Neighborhood Associations to Improve analysis of their initiatives using 311 data. 
 
 
-
-New Here? Start with Onboarding. 
+### New Here? Start with Onboarding
 
 
 ## [Join Us](https://github.com/hackforla/311-data/wiki/Join-Us)  
