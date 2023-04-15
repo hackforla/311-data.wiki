@@ -8,7 +8,7 @@ Empower Neighborhood Associations to improve their analysis of their initiatives
 We hold weekly team meetings every Wednesday at 7 p.m. PST on Zoom.
 
 ### Learn About Our Product
-
+* [Product Overview](https://github.com/hackforla/311-data/wiki/Detailed-Product-Introduction)
 
 ### New Here? Start with Onboarding
 * [Joining the 311-Data Team](https://github.com/hackforla/311-data/wiki/Joining-the-311-Team)
