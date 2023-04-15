@@ -34,7 +34,7 @@ We hold weekly team meetings every Wednesday at 7 p.m. PST on Zoom.
 
 ### Leadership Guides
 * [Onboarding New Members](https://github.com/hackforla/311-data/wiki/Onboarding-New-Team-Members)
-* [Creating a New Issue Template](https://github.com/hackforla/311-data/wiki/Creating-an-Issue-Template)
+* [Creating New Issue Templates](https://github.com/hackforla/311-data/wiki/Creating-an-Issue-Template)
 
 ### Additional Links
 * [Accumulated Resources](https://github.com/hackforla/311-data/wiki/Resources-Home)
