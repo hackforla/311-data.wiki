@@ -12,9 +12,9 @@ Empower Neighborhood Associations to Improve analysis of their initiatives using
 * [How to Read and Interpret Labels](https://github.com/hackforla/311-data/wiki/How-to-Read-and-Interpret-Labels)
 * [How to Create Issues](https://github.com/hackforla/311-data/wiki/How-to-Create-Issues)
 
+### For Developers
+
 ## [Resources](https://github.com/hackforla/311-data/wiki/Resources-Home)
 ## [Existing 311 tools](https://github.com/hackforla/311-data/wiki/Existing-Tools)
-
-### For Developers
 
 
