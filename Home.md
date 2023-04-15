@@ -15,6 +15,7 @@ We hold weekly team meetings every Wednesday at 7 p.m. PST on Zoom.
 ### Navigating GitHub
 * [How to Read and Interpret Labels](https://github.com/hackforla/311-data/wiki/How-to-Read-and-Interpret-Labels)
 * [How to Create Issues](https://github.com/hackforla/311-data/wiki/How-to-Create-Issues)
+* [Getting the Most Out of GitHub Issues](https://www.hackforla.org/guide-pages/github-issues)
 
 ### Role-Specific Onboarding
 * [Developer](https://github.com/hackforla/311-data/blob/dev/CONTRIBUTING.md)
