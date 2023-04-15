@@ -24,6 +24,4 @@ Click the link that applies to you to find a sequence of immediate action steps:
 * Other Volunteer
 
 ## When and where do we meet?
-We hold our weekly 
-team meetings every Thursday at 6:30pm
-pm meetings every Friday at 5:00pm (not always required)
+We hold our weekly team meetings every Wednesday at 7 p.m. PST
