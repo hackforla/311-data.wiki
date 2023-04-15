@@ -10,6 +10,7 @@ If you have not read the [Guide for New Volunteers](https://github.com/hackforla
 1. Accept your Google Drive invite to access the shared folder.
    1. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1c4pYPX8YgSzkZ4iE8fOG98py56n4umUmlq5FQ40yniI/edit#gid=0). 
 1. Read [How Hack for LA Uses Kanban](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit)
+1. Read now to navigate GitHub 
 
 ## Additional details by role 
 This part is a work in progress.  Help us make it better.
