@@ -13,6 +13,11 @@ Empower Neighborhood Associations to Improve analysis of their initiatives using
 * [How to Create Issues](https://github.com/hackforla/311-data/wiki/How-to-Create-Issues)
 
 ### Role-Specific Onboarding
+* Developer
+* UI/UX Designer
+* UI/UX Researcher
+* Data Scientist
+* Product Manager
 
 ## [Resources](https://github.com/hackforla/311-data/wiki/Resources-Home)
 ## [Existing 311 tools](https://github.com/hackforla/311-data/wiki/Existing-Tools)
