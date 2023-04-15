@@ -19,7 +19,7 @@ Click the link that applies to you to find a sequence of immediate action steps:
 * [Web Developer](https://github.com/hackforla/311-data/blob/dev/CONTRIBUTING.md)  
 * Designer
 * Research
-* Data Scientist
+* [Data Scientist](https://github.com/hackforla/311-data/wiki/Joining-the-Data-Science-Team)
 * Product Manager
 
 ## When and where do we meet?
