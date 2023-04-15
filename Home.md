@@ -1,8 +1,8 @@
-Welcome to the 311-Data wiki! We are a team of volunteers working together to improve data accessibility. 
-Below are some resources to help new members get started and as a point of reference throughout your time on the project. 
+Welcome to the 311-Data wiki. We are a team of volunteers working together to improve data accessibility. 
+Below are some resources to help new members get started in addition to serving as a point of reference throughout your time on the project. 
 
 # Project Definition
-Empower Neighborhood Associations to Improve analysis of their initiatives using 311 data. We work with the Los Angeles Neighborhood Initiative in order to make data on citizen ticketing requests available and easy to visualize. 
+Empower Neighborhood Associations to improve their analysis of their initiatives using 311 data. We work with the Los Angeles Neighborhood Initiative in order to make data on citizen ticketing requests available and easy to visualize. 
 
 ## When and where do we meet?
 We hold weekly team meetings every Wednesday at 7 p.m. PST on Zoom.
