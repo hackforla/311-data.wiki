@@ -1,3 +1,12 @@
+# Benefits to Creating an Issue Template
+Creating an issue template on GitHub has several benefits, including:
+1.** Consistency**: By creating an issue template, you can ensure that all issues created in your repository follow a consistent format and include all the necessary information. This can help improve communication and collaboration within your team.
+1. **Efficiency**: With an issue template, you can save time by not having to write the same instructions or questions over and over again for each new issue. Instead, all the necessary information is already provided in the template, which can help streamline the issue creation process.
+1. **Clarity**: A well-designed issue template can help ensure that all necessary information is provided upfront, which can help prevent confusion and misunderstandings about the issue. This can also help ensure that issues are properly triaged and assigned to the correct team members.
+1. **Collaboration**: When using an issue template, team members can collaborate more effectively because everyone knows what information is expected in each issue. This can help ensure that all stakeholders have the information they need to contribute to resolving the issue.
+
+Overall, creating an issue template is a best practice for any GitHub project. It can help streamline the issue creation process, improve communication and collaboration, and ensure that all necessary information is provided upfront.
+
 # Review Guidelines
 1. Look over [appropriate issue formatting](https://github.com/hackforla/311-data/wiki/How-to-Create-Issues) to get an understanding of what a good issue looks step-by-step
 1. Make sure the new issue template you are creating encompasses the set standard 
