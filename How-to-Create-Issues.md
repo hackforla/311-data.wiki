@@ -42,7 +42,6 @@ Hello everyone! This guide is all about issue creation. As a member of the Hack 
   * [Step 2: Choose the right template.][#s2]
   * [Step 3: Give a good overview][#s3]
   * [Step 4: Write good action items][#s4]
-  * [Step 4-1: Additional Action Items for Issues Involving HfLA Website Admin Drive][#s4-1]
   * [Step 5: Give further instructions and resources][#s5]
   * [Step 6: Add the right labels to the issue][#s6]
   * [Step 7: Move the issue into the project board][#s7]
@@ -138,21 +137,6 @@ What do you do when you are unsure of what to write? For example, feasibility is
 Lastly, when writing action items, it is also perfectly fine to just write down whatever comes to mind! You can always come back and edit things later! What is worse than a messy issue, is getting an issue lost because it is undocumented! Since all new issues go through an approval process, it does not matter if it is messy, as someone else will review it with you.
 
 [Return to top][#toc]
-
-
-## Step 4-1: Additional action items for issues involving HfLA Website Admin Drive
-
-If you are writing an issue that requires access to the _HfLA Website Admin_ Google Drive, please include the following as the last action items in the issue:
-```
-#### Technical Lead, Merge Team Member, or Product Manager
-The Technical Lead, Merge Team Member, or Product Manager completing the action items below need to have the following: 1) a 1Password account with Hack for LA, 2) access to the “Hackforla.org website” vault in 1Password, and 3) Manager level access in the _HfLA Website Admin_ Google Drive.
-- [ ] Once this issue is completed,
-  - [ ] Remove the developer from the _HfLA Website Admin_ Google Drive
-  - [ ] Update the ElizabethHonest token and key following the instructions in the [How to Update Elizabeth Honest Bot Token section of the Wins Form Admin Guide](https://docs.google.com/document/d/1j1JTX5XzotgVCVZ91ImvenedPN5-IVjdSKDukq1B9iE/edit#heading=h.cy11pkunr7d9).
-```
-
-[Return to top][#toc]
-
 
 ## Step 5: Give further instructions and resources
 
