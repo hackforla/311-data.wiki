@@ -18,7 +18,7 @@ We hold weekly team meetings every Wednesday at 7 p.m. PST on Zoom.
 * [Developer](https://github.com/hackforla/311-data/blob/dev/CONTRIBUTING.md)
 * UI/UX Designer
 * UI/UX Researcher
-* [Data Scientist](https://github.com/hackforla/311-data/wiki/Data-Science-Onboarding)
+* [Data Scientist](https://github.com/hackforla/311-data/wiki/Joining-the-Data-Science-Team)
 * Product Manager
 
 ## [Resources](https://github.com/hackforla/311-data/wiki/Resources-Home)
