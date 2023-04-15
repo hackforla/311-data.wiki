@@ -16,11 +16,11 @@ This part is a work in progress.  Help us make it better.
 
 Click the link that applies to you to find a sequence of immediate action steps:
 
-* [Web Developer](https://github.com/hackforla/311-data/blob/dev/CONTRIBUTING.md)  
-* Designer
-* Research
+* [Developer](https://github.com/hackforla/311-data/blob/dev/CONTRIBUTING.md)
+* [UI/UX Design Team](https://github.com/hackforla/311-data/wiki/Joining-the-UI-UX-Team-at-311-Data)
+* [UI/UX Research Team](https://github.com/hackforla/311-data/wiki/Joining-the-UI-UX-Research-Team)
 * [Data Scientist](https://github.com/hackforla/311-data/wiki/Joining-the-Data-Science-Team)
-* Product Manager
+* [Product Manager](https://github.com/hackforla/311-data/wiki/Joining-the-Product-Management-Team)
 
 ## When and where do we meet?
 We hold weekly team meetings every Wednesday at 7 p.m. PST on Zoom.
