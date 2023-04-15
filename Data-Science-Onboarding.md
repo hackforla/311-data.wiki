@@ -1,6 +1,6 @@
 Welcome to the Data Science Team at 311-Data. 
 
-Here are some resources to help you get started: 
+### Here are some resources to help you get started: 
 1. Join our Slack Channel at #311-Data
 1. Read the [Joining the 311-Data Team](https://github.com/hackforla/311-data/wiki/Joining-the-311-Team) and [Communication Guide](https://github.com/hackforla/311-data/wiki/How-to-Communicate-with-the-Team)
 1. Review the [Data Scientist On-Boarding Guide](https://docs.google.com/document/d/1fNIxKJl91YZ_b6PRvKMdyd7tXJwWbfGIAJ5VTfe8Jow/edit#heading=h.mbgbayvf7oe7)
