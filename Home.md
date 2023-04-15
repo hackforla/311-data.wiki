@@ -9,7 +9,7 @@ Empower Neighborhood Associations to Improve analysis of their initiatives using
 * [How to Communicate with the Team](https://github.com/hackforla/311-data/wiki/How-to-Communicate-with-the-Team)
 
 ### Navigating GitHub
-* [How to Read and Interpret Labels] (https://github.com/hackforla/311-data/wiki/How-to-Read-and-Interpret-Labels)
+* [How to Read and Interpret Labels](https://github.com/hackforla/311-data/wiki/How-to-Read-and-Interpret-Labels)
 
 ## [Resources](https://github.com/hackforla/311-data/wiki/Resources-Home)
 ## [Existing 311 tools](https://github.com/hackforla/311-data/wiki/Existing-Tools)
