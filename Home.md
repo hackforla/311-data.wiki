@@ -15,7 +15,7 @@ We hold weekly team meetings every Wednesday at 7 p.m. PST on Zoom.
 * [How to Create Issues](https://github.com/hackforla/311-data/wiki/How-to-Create-Issues)
 
 ### Role-Specific Onboarding
-* Developer
+* [Developer](https://github.com/hackforla/311-data/blob/dev/CONTRIBUTING.md)
 * UI/UX Designer
 * UI/UX Researcher
 * Data Scientist
