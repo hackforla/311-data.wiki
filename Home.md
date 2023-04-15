@@ -22,7 +22,8 @@ We hold weekly team meetings every Wednesday at 7 p.m. PST on Zoom.
 * [Data Scientist](https://github.com/hackforla/311-data/wiki/Joining-the-Data-Science-Team)
 * Product Manager
 
-## [Resources](https://github.com/hackforla/311-data/wiki/Resources-Home)
-## [Existing 311 tools](https://github.com/hackforla/311-data/wiki/Existing-Tools)
+
+# [Additional Resources](https://github.com/hackforla/311-data/wiki/Resources-Home)
+# [Existing 311 tools](https://github.com/hackforla/311-data/wiki/Existing-Tools)
 
 
