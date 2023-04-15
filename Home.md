@@ -9,6 +9,7 @@ We hold weekly team meetings every Wednesday at 7 p.m. PST on Zoom.
 
 ### Learn About Our Product
 * [Product Overview](https://github.com/hackforla/311-data/wiki/Introduction-to-Our-Product)
+* [Introduction to Our Users](https://github.com/hackforla/311-data/wiki/Introduction-to-Our-Users)
 
 ### New Here? Start with Onboarding
 * [Joining the 311-Data Team](https://github.com/hackforla/311-data/wiki/Joining-the-311-Team)
