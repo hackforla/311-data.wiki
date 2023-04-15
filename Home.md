@@ -3,6 +3,8 @@ Welcome to the 311-data wiki!
 # Project Definition
 Empower Neighborhood Associations to Improve analysis of their initiatives using 311 data. 
 
+## When and where do we meet?
+We hold weekly team meetings every Wednesday at 7 p.m. PST on Zoom.
 
 ### New Here? Start with Onboarding
 * [Joining the 311-Data Team](https://github.com/hackforla/311-data/wiki/Joining-the-311-Team)
