@@ -21,7 +21,6 @@ Click the link that applies to you to find a sequence of immediate action steps:
 * Research
 * Data Scientist
 * Product Manager
-* Other Volunteer
 
 ## When and where do we meet?
 We hold weekly team meetings every Wednesday at 7 p.m. PST on Zoom.
