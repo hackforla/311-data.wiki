@@ -12,3 +12,5 @@ Welcome to the Data Science Team at 311-Data.
 * [311-Data Figma](https://www.figma.com/file/eF63O8yIGz2soQ4JJFfyoK/311_Data_UXUI)
 * [311 Data Dictionary](https://docs.google.com/spreadsheets/d/1dks4-68YhoOccl3Pv-jiSSw2CFsw5-jc/edit#gid=1082300605)
 * [How to Work with Requests ](https://colab.research.google.com/drive/1u8uIjvv9g0FZSCNOCtFS_GIos2SD3ib7#scrollTo=uPD8mkmV-VGK)
+* [311 Data Service Request Data 2023](https://data.lacity.org/City-Infrastructure-Service-Requests/MyLA311-Service-Request-Data-2023/4a4x-mna2)
+* [311 Data Service Request Data 2022](https://data.lacity.org/City-Infrastructure-Service-Requests/MyLA311-Service-Request-Data-2022/i5ke-k6by)
