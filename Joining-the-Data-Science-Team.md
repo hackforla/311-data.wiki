@@ -11,3 +11,4 @@ Welcome to the Data Science Team at 311-Data.
 * [Data System Architecture](https://docs.google.com/document/d/1hgJyxs45aZv1mVOPnbBm783KBiHVjI0zWIX1jOxz-3s/edit?pli=1#heading=h.tqyocgo4qd86)
 * [311-Data Figma](https://www.figma.com/file/eF63O8yIGz2soQ4JJFfyoK/311_Data_UXUI)
 * [311 Data Dictionary](https://docs.google.com/spreadsheets/d/1dks4-68YhoOccl3Pv-jiSSw2CFsw5-jc/edit#gid=1082300605)
+* [How to Work with Requests ](https://colab.research.google.com/drive/1u8uIjvv9g0FZSCNOCtFS_GIos2SD3ib7#scrollTo=uPD8mkmV-VGK)
