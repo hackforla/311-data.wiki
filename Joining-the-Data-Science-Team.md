@@ -8,10 +8,12 @@ Welcome to the Data Science Team at 311-Data.
 1. Reach out to your team lead to be assigned to your first issue
 
 # How to Work with the Dataset 
-1. Download the [311 Data Service Request Data 2023](https://data.lacity.org/City-Infrastructure-Service-Requests/MyLA311-Service-Request-Data-2023/4a4x-mna2)
-1. Download the [311 Data Service Request Data 2022](https://data.lacity.org/City-Infrastructure-Service-Requests/MyLA311-Service-Request-Data-2022/i5ke-k6by)
+1. Download the [311 Data Service Request Data 2023](https://data.lacity.org/City-Infrastructure-Service-Requests/MyLA311-Service-Request-Data-2023/4a4x-mna2) as a CSV
+1. Download the [311 Data Service Request Data 2022](https://data.lacity.org/City-Infrastructure-Service-Requests/MyLA311-Service-Request-Data-2022/i5ke-k6by) as a CSV
 1. Read this page [Introduction to Utils Server](https://github.com/hackforla/311-data/tree/dev/server/utils)
 1. Read the page about [Data Sources](https://github.com/hackforla/311-data/blob/dev/misc/DataSources.md)
+1. Create a Google Colaboratory in your own folder where you import the two CSV files 
+1. Look at this [example code](https://colab.research.google.com/drive/1Oo5f3Htu4n27J190wko0joXCBO1mLoNH?usp=sharing)
 
 # Resources: 
 * [Data System Architecture](https://docs.google.com/document/d/1hgJyxs45aZv1mVOPnbBm783KBiHVjI0zWIX1jOxz-3s/edit?pli=1#heading=h.tqyocgo4qd86)
