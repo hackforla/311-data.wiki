@@ -7,10 +7,9 @@ Welcome to the Data Science Team at 311-Data.
 1. Attend your first weekly team meeting at 311 Data 
 1. Reach out to your team lead to be assigned to your first issue
 
-#How to Work with the Dataset 
-1. Download the (Data Service Request Data 2023](https://data.lacity.org/City-Infrastructure-Service-Requests/MyLA311-Service-Request-Data-2023/4a4x-mna2)
+# How to Work with the Dataset 
+1. Download the [311 Data Service Request Data 2023](https://data.lacity.org/City-Infrastructure-Service-Requests/MyLA311-Service-Request-Data-2023/4a4x-mna2)
 1. Download the [311 Data Service Request Data 2022](https://data.lacity.org/City-Infrastructure-Service-Requests/MyLA311-Service-Request-Data-2022/i5ke-k6by)
-1. 
 
 # Resources: 
 * [Data System Architecture](https://docs.google.com/document/d/1hgJyxs45aZv1mVOPnbBm783KBiHVjI0zWIX1jOxz-3s/edit?pli=1#heading=h.tqyocgo4qd86)
