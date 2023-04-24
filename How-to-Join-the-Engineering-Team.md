@@ -9,3 +9,4 @@
 # Resources:
 * [Data System Architecture](https://docs.google.com/document/d/1hgJyxs45aZv1mVOPnbBm783KBiHVjI0zWIX1jOxz-3s/edit?pli=1#heading=h.tqyocgo4qd86)
 * [311-Data Figma](https://www.figma.com/file/eF63O8yIGz2soQ4JJFfyoK/311_Data_UXUI?node-id=1009-1004)
+* [Getting Started with Engineering](https://github.com/hackforla/311-data/blob/dev/client/README.md)
