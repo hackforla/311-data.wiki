@@ -15,7 +15,7 @@ This part is a work in progress.  Help us make it better.
 
 Click the link that applies to you to find a sequence of immediate action steps:
 
-* [Developer](https://github.com/hackforla/311-data/blob/dev/CONTRIBUTING.md)
+* [Developer](https://github.com/hackforla/311-data/blob/main/contributing.md)
 * [UI/UX Design Team](https://github.com/hackforla/311-data/wiki/Joining-the-UI-UX-Team-at-311-Data)
 * [UI/UX Research Team](https://github.com/hackforla/311-data/wiki/Joining-the-UI-UX-Research-Team)
 * [Data Scientist](https://github.com/hackforla/311-data/wiki/Joining-the-Data-Science-Team)
