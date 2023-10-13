@@ -3,21 +3,32 @@
 ## Current Team
 
 
-Name | Role | Slack ID | GitHub Handle | LinkedIn
--- | -- | -- | -- | --
-Bonnie Wolfe | Portfolio Manager, Executive Director HfLA | UE1UG1YFP | ExperimentsInHonesty | www.linkedin.com/in/bonnieawolfe/
-Shannan Bunch | Front End Dev |   | funbunch |  
-Edwin Jue | Tech Lead | U03SUUZMFEV | edwinjue | www.linkedin.com/in/lu-lu-aa7441248
-Holly Worthen | UX Research | U03RPBE9DL6 | hworthen | www.linkedin.com/in/holly-worthen-b293b959
-Henry Pak | Fullstack Dev | U61DDB29L | henurah | https://www.linkedin.com/in/pakhenry/
-Ryan Chase | Engineering / PM | U052L9R6ETD | ryanfchase | www.linkedin.com/in/ryanfchase/
-Anna Kim | UX Design / PM | U05JKGV3F4N | annaseulgi | https://www.linkedin.com/in/annaseulgikim
-Graem Krietzman | UX Design / PM | U05GDBF9R2P | graemo27 | www.linkedin.com/in/graem-krietzman
-Muhammad Basil | Product Manager | U05G6QRSKSA | MBasil03 | www.linkedin.com/in/basilmuhammad
-Christopher Cotton | Product Manager | U05MQ8CB2S1 | CottonChristopher | www.linkedin.com/in/christopherjcotton/
-Sanju | Product Manager | U05KFTD3AKA | sanjumv | www.linkedin.com/in/sanjumv
-Bethlihem Berhane | Product Manager | U05QV9AKPNU | bberhane | www.linkedin.com/in/bethlehem-berhane
-
+Name | Role | LinkedIn
+-- | -- | --
+Bonnie Wolfe | Portfolio Manager, Executive Director HfLA | www.linkedin.com/in/bonnieawolfe/
+Shannan Bunch | Front End Dev |  
+Edwin Jue | Tech Lead | www.linkedin.com/in/lu-lu-aa7441248
+Holly Worthen | UX Research | www.linkedin.com/in/holly-worthen-b293b959
+Henry Pak | Fullstack Dev | https://www.linkedin.com/in/pakhenry/
+Ryan Chase | Engineering / PM | www.linkedin.com/in/ryanfchase/
+Anna Kim | UX Design / PM | https://www.linkedin.com/in/annaseulgikim
+Christopher Cotton | Product Manager | www.linkedin.com/in/christopherjcotton/
+Sanju | Product Manager | www.linkedin.com/in/sanjumv
+Bethlihem Berhane | Product Manager | www.linkedin.com/in/bethlehem-berhane
+Rong Ren | UX Researcher | https://www.linkedin.com/in/rrenasu/
+Brian Monroe | UX Research | www.linkedin.com/in/brian-m-monroe/
+Anna Lee | Fullstack Dev | https://www.linkedin.com/in/inanlee/
+William Baron | Fullstack Dev | https://www.linkedin.com/in/william-m-baron/
+Sophia Bui | Fullstack Dev | www.linkedin.com/in/sophiabui
+Mrudula Andey | Data Scientist |  
+Jiazong Gong | Fullstack Dev | https://www.linkedin.com/in/jiazong/
+Yanting Luo | Fullstack Dev | https://www.linkedin.com/in/yantingluo/
+Johnny Wu | Fullstack Dev | https://www.linkedin.com/in/johnnyhcwu/
+Joy Truex | UX Design |  
+Ahmed Awadalla | Product Manager | https://www.linkedin.com/in/ahmed-awadalla-178b0b19a/
+Peter Gwon | UX Design |  
+Paul Kim | UX Design | https://www.linkedin.com/in/paulskimmm/
+Shu | UX Design | https://www.linkedin.com/in/shu-z-8ba680168/
 
 ## Former Team Members
 
@@ -153,3 +164,5 @@ Anupriya Jayakumar | Data Analysis / Data Science |  
 Arnav Dadarya | Backend/Data Engineering/Frontend |  
 Michael David Ng | Data Analysis |  
 Jackie Kwon | Data Analytics | https://www.linkedin.com/in/jacqueline-kwon/
+Graem Krietzman | UX Design / PM | www.linkedin.com/in/graem-krietzman
+Muhammad Basil | Product Manager | www.linkedin.com/in/basilmuhammad
