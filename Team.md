@@ -23,6 +23,7 @@
 | Billy Phan         | Fullstack Dev                              | [linkedin.com/in/billyphancode](https://www.linkedin.com/in/billyphancode/)                   |
 | Angela Wu          | UX Design                                  | [linkedin.com/in/angela-w-622301138](https://www.linkedin.com/in/angela-w-622301138/)         |
 | Allison Jeon       | UX Design                                  | [linkedin.com/in/allison-jeon](https://www.linkedin.com/in/allison-jeon/)                     |
+| Andrew Aquino      | Fullstack Dev                              | [linkedin.com/in/aqandrew](https://www.linkedin.com/in/aqandrew/) |
 
 ## Former Team Members
 
