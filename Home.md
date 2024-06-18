@@ -28,12 +28,28 @@ Empower Neighborhood Associations to improve their analysis of their initiatives
 * [Writing an Issue - UI/UX Design](https://github.com/hackforla/311-data/wiki/How-to-Write-an-Issue-for-a-UI-UX-Designer)
 * [Writing an Issue - User Research](https://github.com/hackforla/311-data/wiki/How-to-Write-a-UX-Research-Issue)
 
+### Project Board Management (For PMs)
+Check for missing labels
+- [Feature](https://github.com/hackforla/311-data/issues?q=is%3Aopen+is%3Aissue+-label%3A%22feature%3A+Communication%22+-label%3A%22feature%3A+GitHub+board%2Fonboarding%22+-label%3A%22feature%3A+hosting%22+-label%3A%22feature+missing%22+-label%3A%22feature%3A+site+analytics%22+-label%3A%22feature%3A+stakeholder%22+-label%3A%22Needs+Feature+Origin%22+-label%3A%22p-feature%3A+user+management%22+-label%3A%22p-feature%3A+reports%22+-label%3A%22p-feature%3A+privacy+policy%22+-label%3A%22p-feature%3A+navigation%22+-label%3A%22p-feature%3A+mobile%22+-label%3A%22p-feature%3A+map%22+-label%3A%22p-feature%3A+footer%22+-label%3A%22p-feature%3A+FAQ%22+-label%3Aenhancement+-label%3A%22p-feature%3A+desktop%22+-label%3A%22p-feature%3A+contact+us%22+-label%3A%22p-feature%3A+about%22+-label%3A%22p-feature%3A+accessibility%22+-label%3A%22feature%3A+meeting+notes+%2F+agendas%22+-label%3A%22feature%3A+user+feedback%22+-label%3A%22Feature%3A+Communication%22+-label%3A%22Feature%3A+Data+Quality%22+-label%3A%22Feature%3A+Documentation%22+-label%3A%22Feature%3A+GitHub+Board%2FOnboarding%22+-label%3A%22Feature%3A+Hosting%22+-label%3A%22Feature%3A+Meeting+Notes%2FAgendas%22+-label%3A%22Feature%3A+Missing%22+-label%3A%22Feature%3A+Optimization%22+-label%3A%22Feature%3A+Site+Analytics%22+-label%3A%22Feature%3A+Stakeholder%22+-label%3A%22Feature%3A+User+Feedback%22+-label%3A%22P-feature%3A+About%22+-label%3A%22P-feature%3A+Accessibility%22+-label%3A%22P-feature%3A+Analytics%22+-label%3A%22P-feature%3A+Contact+Us%22+-label%3A%22P-feature%3A+Desktop%22+-label%3A%22P-feature%3A+FAQ%22+-label%3A%22P-feature%3A+Footer%22+-label%3A%22P-feature%3A+Map%22+-label%3A%22P-feature%3A+Mobile%22+-label%3A%22P-feature%3A+Navigation%22+-label%3A%22P-feature%3A+Privacy+Policy%22+-label%3A%22P-feature%3A+Reports%22+-label%3A%22P-feature%3A+User+Management%22+-label%3A%22Feature+Roadmap%22+-label%3A%22Feature%3A+Research%22+-label%3A%22Feature%3A+agenda%22+-label%3A%22Feature%3A+Code+Health%22+-label%3A%22Feature%3A+General+Management%22+-label%3A%22feature%3A+guide%22+-label%3A%22Feature%3A+Recruitment%22+-label%3A%22Feature%3A+Testing%22+-label%3A%22P-feature%3A+Content%22+-label%3A%22P-feature%3A+Dashboard%22)
+- [Size](https://github.com/hackforla/311-data/issues?q=is%3Aopen+is%3Aissue+-label%3A%22size%3A+13pt%22++-label%3A%22size%3A+1pt%22+-label%3A%22size%3A+2pt%22+-label%3A%22size%3A+3pt%22+-label%3A%22size%3A+5pt%22+-label%3A%22size%3A+8pt%22+-label%3A%22size%3A+0.50pt%22+-label%3A%22size%3A+0.25pt%22+-label%3A%22size%3A+Missing%22+)
+- [Role](https://github.com/hackforla/311-data/issues?q=is%3Aopen+-label%3A%22Role%3A+Missing%22+-label%3A%22Role%3A+Backend%22+-label%3A%22role%3A+data+analysis%22+-label%3A%22Role%3A+Data+Science%22+-label%3A%22Role%3A+DevOps%22+-label%3A%22Role%3A+Frontend%22+-label%3A%22Role%3A+Marketing%22+-label%3A%22Role%3A+Product+Management%22+-label%3A%22role%3A+UI%2FUX+Design%22+-label%3A%22role%3A+UI%2FUX+Research%22+is%3Aissue)
+- [Milestone](https://github.com/hackforla/311-data/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone+-label%3A%22Milestone%3A+Missing%22+)
+- [no project](https://github.com/hackforla/311-data/issues?q=is%3Aissue+is%3Aopen+no%3Aproject)
+
 ### Role-Specific Onboarding
 * [Developer](https://github.com/hackforla/311-data/wiki/How-to-Join-the-Engineering-Team)
 * [UI/UX Design Team](https://github.com/hackforla/311-data/wiki/Joining-the-UI-UX-Team-at-311-Data)
 * [UI/UX Research Team](https://github.com/hackforla/311-data/wiki/Joining-the-UI-UX-Research-Team)
 * [Data Scientist](https://github.com/hackforla/311-data/wiki/Joining-the-Data-Science-Team)
 * [Product Manager](https://github.com/hackforla/311-data/wiki/Joining-the-Product-Management-Team)
+
+### Recruiting 
+[How to Recruit](https://github.com/hackforla/311-data/issues/1410)
+- Product Manager 
+- Software Engineer 
+- Data Analytics/Science 
+- UI/UX Design 
+- UI/UX Research 
 
 ### Issues by Role
 - [role: product management](https://github.com/hackforla/311-data/projects/10?card_filter_query=label%3A%22role%3A+product+management%22)
