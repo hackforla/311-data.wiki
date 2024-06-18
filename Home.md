@@ -53,5 +53,10 @@ Empower Neighborhood Associations to improve their analysis of their initiatives
 ### Additional Links
 * [Accumulated Resources](https://github.com/hackforla/311-data/wiki/Resources-Home)
 * [Existing 311 tools](https://github.com/hackforla/311-data/wiki/Existing-Tools)
-
+Handy Links
+- New [Google Drive](https://drive.google.com/drive/folders/1ObUz4mTQmSCwND_WQcOXAuCeKpCwNzmz)
+- Old [Google Drive](https://drive.google.com/drive/u/2/folders/10_KYe3pbZqiq6reeLA8zDDeIlz-4PxWM)
+- New [Figma](https://www.figma.com/files/team/1039983981189012111/311-data?fuid=1037059110867770957)
+- Old [Figma](https://www.figma.com/file/eF63O8yIGz2soQ4JJFfyoK/311_Data_UXUI?node-id=1%3A5)
+- [API](https://dev-api.311-data.org/docs#/default/get_report_reports_get)
 
