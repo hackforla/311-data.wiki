@@ -35,6 +35,13 @@ Empower Neighborhood Associations to improve their analysis of their initiatives
 * [Data Scientist](https://github.com/hackforla/311-data/wiki/Joining-the-Data-Science-Team)
 * [Product Manager](https://github.com/hackforla/311-data/wiki/Joining-the-Product-Management-Team)
 
+### Issues by Role
+- [role: product management](https://github.com/hackforla/311-data/projects/10?card_filter_query=label%3A%22role%3A+product+management%22)
+- [role: frontend](https://github.com/hackforla/311-data/projects/10?card_filter_query=label%3A%22role%3A+frontend%22)
+- [role: UI/UX Design](https://github.com/hackforla/311-data/projects/10?card_filter_query=label%3A%22role%3A+ui%2Fux+design%22)
+- [role: UI/UX Research](https://github.com/hackforla/311-data/projects/10?card_filter_query=label%3A%22role%3A+ui%2Fux+research%22)
+- [ready for prioritization](https://github.com/hackforla/311-data/projects/10?card_filter_query=label%3A%22ready+for+prioritization%22)
+
 ### Understanding the Project
 * [311-Data Figma](https://www.figma.com/file/eF63O8yIGz2soQ4JJFfyoK/311_Data_UXUI?node-id=1009-1004)
 * [311-Data Sytem Architecture](https://docs.google.com/document/d/1hgJyxs45aZv1mVOPnbBm783KBiHVjI0zWIX1jOxz-3s/edit?pli=1#heading=h.tqyocgo4qd86)
