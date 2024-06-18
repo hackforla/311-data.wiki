@@ -5,7 +5,8 @@ Below are some resources to help new members get started in addition to serving 
 Empower Neighborhood Associations to improve their analysis of their initiatives using 311 data. We work with the Los Angeles Neighborhood Initiative in order to make data on citizen ticketing requests available and easy to visualize. 
 
 ## When and where do we meet?
-We hold weekly team meetings every Wednesday at 7 p.m. PST on Zoom.
+- Product Planning: 1st Wednesday each month - 7:00 PM (PST) - Team Leads and PMs
+- Team Meeting: Wednesday - 7:00 PM (PST) - All Members 
 
 ### Learn About Our Product
 * [Product Overview](https://github.com/hackforla/311-data/wiki/Introduction-to-Our-Product)
