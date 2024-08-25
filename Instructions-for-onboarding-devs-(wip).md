@@ -65,7 +65,11 @@ You can't do anything without their gmail and github. They cannot check off thei
 - Adding Member to Read/Write Teams
   - When it asks to confirm about each repo, you can safely click Confirm
   - We do this in order to provide the member with permissions for **all** repos associated with 311 Data
-
+- Sharing Environment Variables
+  - Check in with the PM Lead or Dev Lead
+  - We have just been passing this around via direct messages
+  - Not terribly important for Mapbox
+  - Please do not commit the Github personal access token (members should not need this for the Quickstart section)
 
 # Resources
 
