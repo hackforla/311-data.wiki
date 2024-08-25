@@ -9,17 +9,17 @@ These are instructions for how to how the developer lead or PM should onboard a 
 
 ### Tracking onboarding
 
-The onboarding tickets are our primary mechanism for tracking member onboarding. There are onboard tickets for each team (see R.1). We onboard new members by using a re-usable markdown section, posted on the issue's original post (OP). This copied markdown serves as the checklist to be followed while processing the new member. As mentioned in the ticket's action items, please copy the needed markdown and re-post it as a new comment. To discourage lost progress, feel free to post the comment un-altered, frequently re-editing as needed. Please ensure that you provide the following information to the post:
+The onboarding tickets are our primary mechanism for tracking member onboarding. There are onboard tickets for each team, see R.1 to view the complete list. We onboard new members by using a re-usable markdown section, posted on the issue's original post (OP). This copied markdown serves as the checklist to be followed while processing the new member. As mentioned in the ticket's action items, please copy the needed markdown (see R.2) and re-post it as a new comment. To discourage lost progress, feel free to post the comment un-altered, frequently re-editing as needed. Please ensure that you provide the following information to the post:
 - the current date in the YYYY-MM-DD format
 - the member's full name
 
 Note: The date is mostly used when the admin team needs to cross reference membership dates.
 
-In order to complete the onboarding process, you'll now need to complete the checklist by utilizing the links on the OP's `Resources/Instructions` section. When working through these with Bonnie, please move your windows into a split screen configuration, with the Resources on one side, and the new member's checklist on the other. See R.2
+In order to complete the onboarding process, you'll now need to complete the checklist by utilizing the links on the OP's `Resources/Instructions` section. When working through these with Bonnie, please move your windows into a split screen configuration, with the Resources on one side, and the new member's checklist on the other. See R.3 for a screen grab of an example of viewing the Resources and Checklist on the same screen.
 
 ### Granting read / write permissions
 
-The most important thing to signal to the member that they are being onboarded is to share their onboarding post with them.
+The most important aspect of onboarding a new member is for them to receive a signal/feedback about their onboarding progress. When onboarding members directly on a zoom call, this feedback is already apparent. When onboarding a member asynchronously, sending them a link to their onboarding post lets them stay informed on their onboarding progress. See R.4 for locating the comment's `Copy Link` dropdown menu item.
 
 # Resources
 
@@ -32,7 +32,7 @@ The most important thing to signal to the member that they are being onboarded i
 ### R.2 Example Copy/Paste Markdown
 
 
-<details><summary>Click to see example of copy/pate markdown</summary>
+<details><summary>Click to see example of copy/paste markdown</summary>
 <p>
 
 ```
@@ -92,3 +92,13 @@ The most important thing to signal to the member that they are being onboarded i
 
 </p>
 </details> 
+
+### R.4 Copying A Comment URL
+
+<details><summary>Click to see screenshot of copy url dropdown menu</summary>
+<p>
+
+![image](https://github.com/user-attachments/assets/0a5e08dc-2dc6-46d5-bcf0-6d262b8a560a)
+
+</p>
+</details>
