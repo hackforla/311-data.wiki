@@ -25,6 +25,8 @@ The most important aspect of onboarding a new member is for them to receive a si
 
 We can also encourage new members to participate in their onboarding by checking off boxes as they gain access to that resources (e.g. Slack Channels, Google Drive). In general, it's a good idea to have the member visually confirm they indeed have access to each of the items on their list.
 
+---
+
 ### What to Prioritize
 
 No matter what the order of the checklist at the time of reading this, the following items should be prioritized:
@@ -35,10 +37,14 @@ No matter what the order of the checklist at the time of reading this, the follo
 
 You can't do anything without their gmail and github. They cannot check off their checklist without read/write permissions. They will not be able to access the roster without access to the shared drive.
 
+---
+
 ### Checklist-Specific Tips
 
 - Slack channel membership
   - Review R.6
+    - typing `/invite` will pop up the invite action menu in slack
+    - choose "Invite someone to this channel" and provide their name or email
 - Adding members to the 311-Data Shared Drive
   - Review R.5
     - Finding Shared Drives in the GDrive interface (left red box)
