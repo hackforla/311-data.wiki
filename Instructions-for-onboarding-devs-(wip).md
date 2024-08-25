@@ -87,8 +87,8 @@ The most important thing to signal to the member that they are being onboarded i
 <details><summary>Click to see screenshot of split screen configuration</summary>
 <p>
 
+![split-screen-onboard](https://github.com/user-attachments/assets/39ecd619-e831-417f-af4e-096d73eaed29)
 
-<img src="https://github.com/hackforla/311-data/assets/6414668/45fc1596-ef3d-4aa5-a586-495e5eb1df58" width="254">
 
 </p>
 </details> 
