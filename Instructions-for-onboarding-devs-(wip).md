@@ -59,6 +59,13 @@ You can't do anything without their gmail and github. They cannot check off thei
   - There is a dropdown section at the bottom of the copy/paste markdown section with the "Required Roster Fields" for devs
   - Bonnie really hates it when members accidentally add 1000 rows to the bottom of the spreadsheet (see R.7)
     - this can be avoided by adding a single row for each new expected member
+  - Check for Public
+    - Proceed to the relevant URL resource in the onboarding doc for this step
+  - See R.8 to visually confirm they have completed this step
+- Adding Member to Read/Write Teams
+  - When it asks to confirm about each repo, you can safely click Confirm
+  - We do this in order to provide the member with permissions for **all** repos associated with 311 Data
+
 
 # Resources
 
@@ -173,6 +180,17 @@ Please simply add 1 row for the new member to avoid having to prune 1000 empty r
 
 </p>
 </details>
+
+### R.8 Checking For Public on the People Page
+
+<details><summary>Click to see screenshot of Checking Public on People Page</summary>
+<p>
+
+![image](https://github.com/user-attachments/assets/dfb7c9b0-627a-4ca8-a120-07e5283e7895)
+
+</p>
+</details>
+
 
 
 ### For Editors
