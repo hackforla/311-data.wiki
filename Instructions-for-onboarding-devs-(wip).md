@@ -2,12 +2,12 @@
 These are instructions for how to how the developer lead or PM should onboard a new member to the 311 Data dev team. It will cover in greater detail what is provided on the [engineering onboard issue](https://github.com/hackforla/311-data/issues/1578).
 
 # Outline
-1. Tracking onboarding
-2. Granting read/write permissions
+1. Tracking Onboarding
+2. What to Prioritize
 
 # Contents
 
-### Tracking onboarding
+### Tracking Onboarding
 
 ##### One Post Per Onboard
 The onboarding tickets are our primary mechanism for tracking member onboarding. There are onboard tickets for each team, see R.1 to view the complete list. We onboard new members by using a re-usable markdown section, posted on the issue's original post (OP). This copied markdown serves as the checklist to be followed while processing the new member. As mentioned in the ticket's action items, please copy the needed markdown (see R.2) and re-post it as a new comment. To discourage lost progress, feel free to post the comment un-altered, frequently re-editing as needed. Please ensure that you provide the following information to the post:
@@ -20,9 +20,19 @@ Note: The date is mostly used when the admin team needs to cross reference membe
 In order to complete the onboarding process, you'll now need to complete the checklist by utilizing the links on the OP's `Resources/Instructions` section. When working through these with Bonnie, please move your windows into a split screen configuration, with the Resources on one side, and the new member's checklist on the other. See R.3 for a screen grab of an example of viewing the Resources and Checklist on the same screen.
 
 ##### Sharing Progress
-The most important aspect of onboarding a new member is for them to receive a signal/feedback about their onboarding progress. When onboarding members directly on a zoom call, this feedback is already apparent. When onboarding a member asynchronously, sending them a link to their onboarding post lets them stay informed on their onboarding progress. See R.4 for locating the comment's `Copy Link` dropdown menu item.
+The most important aspect of onboarding a new member is for them to receive a signal/feedback about their onboarding progress. It is strongly encouraged to send them a link to their onboarding post. This lets them stay informed on their onboarding progress, see R.4 for locating the comment's `Copy Link` dropdown menu item.
 
 We can also encourage new members to participate in their onboarding by checking off boxes as they gain access to that resources (e.g. Slack Channels, Google Drive). In general, it's a good idea to have the member visually confirm they indeed have access to each of the items on their list.
+
+### What to Prioritize
+
+No matter what the order of the checklist at the time of reading this, the following items should be prioritized:
+
+1. Ask for the member's gmail and Github handle
+2. Add the member to the 311-Data and 311-Data write Teams (aka permissions groups)
+3. Add the member as a Contributor to the 311-Data shared drive
+
+You can't do anything without their gmail and github. They cannot check off their checklist without read/write permissions. They will not be able to access the roster without access to the shared drive.
 
 # Resources
 
