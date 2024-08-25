@@ -9,11 +9,13 @@ These are instructions for how to how the developer lead or PM should onboard a 
 
 ### Tracking onboarding
 
-The onboarding tickets are our primary mechanism for tracking member onboarding. There are onboard tickets for each team (see R1). We onboard new members by using a re-usable markdown section, posted on the issue's original post (OP). This copied markdown serves as the checklist to be followed while processing the new member. As mentioned in the ticket's action items, please copy the needed markdown and re-post it as a new comment. To discourage lost progress, feel free to post the comment un-altered, frequently re-editing as needed. Please ensure that you provide the following information to the post:
+The onboarding tickets are our primary mechanism for tracking member onboarding. There are onboard tickets for each team (see R.1). We onboard new members by using a re-usable markdown section, posted on the issue's original post (OP). This copied markdown serves as the checklist to be followed while processing the new member. As mentioned in the ticket's action items, please copy the needed markdown and re-post it as a new comment. To discourage lost progress, feel free to post the comment un-altered, frequently re-editing as needed. Please ensure that you provide the following information to the post:
 - the current date in the YYYY-MM-DD format
 - the member's full name
 
 Note: The date is mostly used when the admin team needs to cross reference membership dates.
+
+In order to complete the onboarding process, you'll now need to complete the checklist by utilizing the links on the OP's `Resources/Instructions` section. When working through these with Bonnie, please move your windows into a split screen configuration, with the Resources on one side, and the new member's checklist on the other. See R.2
 
 ### Granting read / write permissions
 
@@ -21,8 +23,72 @@ The most important thing to signal to the member that they are being onboarded i
 
 # Resources
 
-### Related Onboarding Documents
+### R.1: Related Onboarding Links
 - Developers: https://github.com/hackforla/311-data/issues/1578
 - UI/UX Designers: https://github.com/hackforla/311-data/issues/1580
 - UX Researchers: (TODO)
 - Product Managers: https://github.com/hackforla/311-data/issues/1561
+
+### R.2 Example Copy/Paste Markdown
+
+
+<details><summary>Click to see example of copy/pate markdown</summary>
+<p>
+
+```
+#### Onboard: YYYY-MM-DD <name>
+- [ ] Slack channel membership
+ - [ ] Google Drive
+   - [ ] Add to drive as Contributor
+- [ ] Add to Google calendar invites
+   - [ ] Wednesday All-Team meeting
+- [ ] [Roster](https://docs.google.com/spreadsheets/d/1OsLDl7Ciwj7WjtzbgDz38g4kpOMNlUhdjlgzQxtQTvM/edit#gid=0)
+  - [ ] Send link
+  - [ ] Team member adds themselves
+  - [ ] Check for Public
+- [ ] GitHub
+     - [ ] Add to write team
+     - [ ] Add to read team
+     - [ ] Confirm that their name is on their Github 
+- [ ] Bookmark [Engineering Agenda Issue](https://github.com/hackforla/311-data/issues/1720)
+- [ ] Visit [Open Github Issues](https://github.com/hackforla/311-data/issues?q=is%3Aopen+is%3Aissue+label%3A%22Role%3A+Frontend%22+no%3Aassignee+-label%3ADependency+-label%3Adraft+-label%3AEpic)
+- [ ] Update team page on Wiki
+- [ ] Share Tokens and Environment Variables
+- [ ] Complete 311-Data repo [Quickstart](https://github.com/hackforla/311-data?tab=readme-ov-file#quick-start)
+
+
+<details><summary>Roster Required Fields</summary>
+<p>
+
+
+- Status: Active (required)
+- Role: whatever name you'd like, but Fullstack Dev is good for consistency (required)
+- Dashboard: M (I think it means member? required)
+- email: required
+- number/texting: optional
+- Slack Name: required
+- SlackID: required (click your slack picture > ellipses > copy member id)
+- everything else: optional
+
+<img src="https://github.com/hackforla/311-data/assets/6414668/45fc1596-ef3d-4aa5-a586-495e5eb1df58" width="254">
+
+</p>
+</details> 
+```
+
+
+</p>
+</details> 
+
+
+### R.3 Split Screen Configuration
+
+
+<details><summary>Click to see screenshot of split screen configuration</summary>
+<p>
+
+
+<img src="https://github.com/hackforla/311-data/assets/6414668/45fc1596-ef3d-4aa5-a586-495e5eb1df58" width="254">
+
+</p>
+</details> 
