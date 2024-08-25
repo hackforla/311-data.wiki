@@ -37,6 +37,29 @@ You can't do anything without their gmail and github. They cannot check off thei
 
 ### Checklist-Specific Tips
 
+- Slack channel membership
+  - Review R.6
+- Adding members to the 311-Data Shared Drive
+  - Review R.5
+    - Finding Shared Drives in the GDrive interface (left red box)
+    - Managing members (right red box)
+  - You will be receive a warning when attempting to add the member
+    - "<user> is external to Hack for LA, who owns the item..."
+    - This is expected. Click, "Share Anyway"
+  - Add a note
+    - e.g. Welcome to 311 Data Project's dev team. You are now granted access to the shared drive.
+- Add to Google calendar invites
+  - Edit event > Guests > Add Guests
+    - enter email
+    - save event
+  - Adding a new guest gives you an option to send invitation emails.
+    - Gmail will send out invitation emails to _everybody_ no matter what.
+    - This is expected and can't be helped.
+- Adding member to the Roster
+  - There is a dropdown section at the bottom of the copy/paste markdown section with the "Required Roster Fields" for devs
+  - Bonnie really hates it when members accidentally add 1000 rows to the bottom of the spreadsheet (see R.7)
+    - this can be avoided by adding a single row for each new expected member
+
 # Resources
 
 ### R.1: Related Onboarding Links
@@ -129,6 +152,28 @@ You can't do anything without their gmail and github. They cannot check off thei
 
 </p>
 </details>
+
+### R.6 Inviting to Slack Channels via Slash Action
+
+<details><summary>Click to see screenshot of Slack Slash Actions</summary>
+<p>
+
+![image](https://github.com/user-attachments/assets/cffc3dca-ff0d-4d2f-94b2-833bc7469287)
+
+</p>
+</details>
+
+### R.7 Adding New Rows to the Roster
+
+<details><summary>Click to see screenshot of the Add Rows button</summary>
+<p>
+
+Please simply add 1 row for the new member to avoid having to prune 1000 empty rows
+![image](https://github.com/user-attachments/assets/f5ca9a8b-854d-45bb-81ba-04ec1129a6c1)
+
+</p>
+</details>
+
 
 ### For Editors
 
