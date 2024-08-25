@@ -4,6 +4,7 @@ These are instructions for how to how the developer lead or PM should onboard a 
 # Outline
 1. Tracking Onboarding
 2. What to Prioritize
+3. Checklist-Specific Tips
 
 # Contents
 
@@ -33,6 +34,8 @@ No matter what the order of the checklist at the time of reading this, the follo
 3. Add the member as a Contributor to the 311-Data shared drive
 
 You can't do anything without their gmail and github. They cannot check off their checklist without read/write permissions. They will not be able to access the roster without access to the shared drive.
+
+### Checklist-Specific Tips
 
 # Resources
 
@@ -115,3 +118,26 @@ You can't do anything without their gmail and github. They cannot check off thei
 
 </p>
 </details>
+
+### R.5 GDrive Shared Drive
+
+
+<details><summary>Click to see screenshot of Managing the Shared 311 Data Drive </summary>
+<p>
+
+![image](https://github.com/user-attachments/assets/60960d3d-c8c3-4239-a718-74b1e55495b6)
+
+</p>
+</details>
+
+### For Editors
+
+```
+<details><summary>Click to see screenshot of ___ </summary>
+<p>
+
+Put Something Here
+
+</p>
+</details>
+```
