@@ -9,13 +9,12 @@
 | Shannan Bunch      | Front End Dev                              |                                                                                               |
 | Holly Worthen      | UX Research                                | [linkedin.com/in/holly-worthen-b293b959](https://www.linkedin.com/in/holly-worthen-b293b959/) |
 | Ryan Chase         | Engineering / PM                           | [linkedin.com/in/ryanfchase](https://www.linkedin.com/in/ryanfchase/)                         |
-| Anna Kim           | UX Design / PM                             | [linkedin.com/in/annaseulgikim](https://www.linkedin.com/in/anna-kim-080345249/)              |
 | Christopher Cotton | Product Manager                            | [linkedin.com/in/christopherjcotton](https://www.linkedin.com/in/christopherjcotton/)         |
 | Bethlihem Berhane  | Product Manager                            | [linkedin.com/in/bethlehem-berhane](http://www.linkedin.com/in/bethlehem-berhane)             |
 | Rong Ren           | UX Researcher                              | [linkedin.com/in/rrenasu](https://www.linkedin.com/in/rrenasu/)                               |
 | Brian Monroe       | UX Research                                | [linkedin.com/in/brian-m-monroe](https://www.linkedin.com/in/brian-m-monroe/)                 |
 | Mrudula Andey      | Data Scientist                             |                                                                                               |
-| Johnny Wu          | Fullstack Dev                              | [linkedin.com/in/johnnyhcwu](https://www.linkedin.com/in/johnnyhcwu/)                         |
+| Johnny Wu          | Fullstack Dev                              | linkedin.com/in/johnnyhcwu                                                                    |
 | Joy Truex          | UX Design                                  |                                                                                               |
 | Peter Gwon         | UX Design                                  |                                                                                               |
 | Paul Kim           | UX Design                                  | [linkedin.com/in/paulskimmm](https://www.linkedin.com/in/paulskimmm/)                         |
@@ -23,7 +22,14 @@
 | Billy Phan         | Fullstack Dev                              | [linkedin.com/in/billyphancode](https://www.linkedin.com/in/billyphancode/)                   |
 | Angela Wu          | UX Design                                  | [linkedin.com/in/angela-w-622301138](https://www.linkedin.com/in/angela-w-622301138/)         |
 | Allison Jeon       | UX Design                                  | [linkedin.com/in/allison-jeon](https://www.linkedin.com/in/allison-jeon/)                     |
-| Andrew Aquino      | Fullstack Dev                              | [linkedin.com/in/aqandrew](https://www.linkedin.com/in/aqandrew/) |
+| Tracy Nguyen       | Fullstack Dev                              |                                                                                               |
+| Andrew Aquino      | Fullstack Dev                              | [linkedin.com/in/aqandrew/](https://www.linkedin.com/in/aqandrew/)                            |
+| Kelly Downes       | Fullstack Dev                              | [https://www.linkedin.com/in/kelly-downes/](https://www.linkedin.com/in/kelly-downes/)        |
+| Danielle Andrews   | Fullstack Dev                              | [https://www.linkedin.com/in/daniellerandrews](https://www.linkedin.com/in/daniellerandrews)  |
+| Brandon Yu         | Fullstack Dev                              | [https://www.linkedin.com/in/brandoncyu/](https://www.linkedin.com/in/brandoncyu/)            |
+| Robleh Farah       | Product Manager                            | [https://www.linkedin.com/in/farahrobleh/](https://www.linkedin.com/in/farahrobleh/)          |
+| Dorian Deptuch     | Fullstack Dev                              |                                                                                               |
+| Sumit Sharma       | Product Manager                            | [https://www.linkedin.com/in/palak-keni/](https://www.linkedin.com/in/palak-keni/)            |
 
 ## Former Team Members
 
