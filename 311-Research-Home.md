@@ -2,7 +2,7 @@
 
 ## ⚠️  This page is under construction ⚠️ 
 
-| Name of Research Project  | Goal | Status | Plan | Script |
+| Name of Research Project  | Goal | Timeline & Status | Plan | Script |
 | ------------- | ------------- | --------------- | ---------------- | ------------- |
 | Comparative Analysis | Description here  | Complete | - | - |
 | Moderated Usability Study #1 | Description here | Complete | - | - |
