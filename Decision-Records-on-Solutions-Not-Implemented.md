@@ -2,6 +2,7 @@
 The title of the page should start with DR:. For example, see [DR: Use an existing add on converter called Docs to Markdown](https://github.com/hackforla/website/wiki/DR:-Use-an-existing-add-on-converter-called-Docs-to-Markdown).
 
 # Template:
+```
 This is a record in the [Decision Records on Solutions Not Implemented](https://github.com/hackforla/311-data/wiki/Decision-Records-on-Solutions-Not-Implemented).
 
 #### Issue 
@@ -11,5 +12,5 @@ This is a record in the [Decision Records on Solutions Not Implemented](https://
 
 --- 
 This page is part of the [Decision Record](https://github.com/hackforla/311-data/wiki/Decision-Records) section of the wiki
-
+```
 # Records
