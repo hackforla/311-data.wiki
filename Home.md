@@ -1,12 +1,20 @@
-Welcome to the 311-Data wiki. We are a team of volunteers working together to improve data accessibility. 
-Below are some resources to help new members get started in addition to serving as a point of reference throughout your time on the project. 
 
-# Project Definition
-Empower Neighborhood Associations to improve their analysis of their initiatives using 311 data. We work with the Los Angeles Neighborhood Initiative in order to make data on citizen ticketing requests available and easy to visualize. 
+# 311 Data
 
-## When and where do we meet?
+<img
+  src="https://www.hackforla.org/assets/images/projects/311data-beta.png"
+  alt="Computer screen showing 311 Data app"
+  width=480 >
+
+### Project Definition
+The 311 Data project seeks to empower local Neighborhood Councils to improve the ideation and analysis of their initiatives using the wealth of publicly available 311 data. We partnered with the Los Angeles Department of Neighborhood Empowerment and LA Neighborhood Councils to co-create and iterate analysis and tools (see 311-Data.org) to provide neighborhoods with actionable information at the local level through real time visualizations and comparison tools.
+
+### When and where do we meet?
 - Product Planning: 1st Wednesday each month - 7:00 PM (PST) - Team Leads and PMs
-- Team Meeting: Wednesday - 7:00 PM (PST) - All Members 
+- General Team Meeting: Wednesday - 7:00 PM (PST) - All Members 
+- Product Team Meeting: Thursdays - 7:00 PM (PST) - Product Managers, Leads (per request)
+- Dev Team Meeting: Saturdays - 10:00 AM (PST) - Developers, Dev Leads
+
 
 ### Learn About Our Product
 * [Product Overview](https://github.com/hackforla/311-data/wiki/Introduction-to-Our-Product)
