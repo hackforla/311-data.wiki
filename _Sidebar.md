@@ -1,7 +1,15 @@
 [Home](Home)  
 [Join Us](Joining-the-311-Team)  
 [Deliverables](Deliverables)  
-[UX Research Home](311-Research-Home)  
+
+<details>
+  <summary>
+    <a href="https://github.com/hackforla/311-data/wiki/311-Research-Home">UX Research</a>
+  </summary>
+
+  ⚠️ This section is WIP ⚠️ 
+
+</details>
 
 <details>
   <summary>
@@ -28,11 +36,8 @@
 
 
 <details>
-  <summary>Resources </summary>
+  <summary><a href="https://github.com/hackforla/311-data/wiki/Resources-Home">Resources</a></summary>
   <ul>
-    <li>
-    <a href="https://github.com/hackforla/311-data/wiki/Resources-Home">Resources Home</a>
-    </li>
     <li>
       <a href="https://github.com/hackforla/311-data/wiki/Existing-Tools">Other 311 Tools</a>
     </li>
