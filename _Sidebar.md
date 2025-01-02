@@ -1,6 +1,7 @@
 [Home](Home)  
 [Join Us](Joining-the-311-Team)  
 [Deliverables](Deliverables)  
+[Resources Home](Resources-Home)
 
 <details>
   <summary>
@@ -34,15 +35,3 @@
   </ul>
 </details>
 
-
-<details>
-  <summary><a href="https://github.com/hackforla/311-data/wiki/Resources-Home">Resources</a></summary>
-  <ul>
-    <li>
-      <a href="https://github.com/hackforla/311-data/wiki/Existing-Tools">Other 311 Tools</a>
-    </li>
-    <li>
-      <a href="https://github.com/hackforla/311-data/wiki/Visualization-Exploration">Visualization Exploration</a>
-    </li>
-  </ul>
-</details>
