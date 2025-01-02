@@ -1,7 +1,7 @@
 This is a record in the [Decision Records on Solutions Not Implemented](https://github.com/hackforla/311-data/wiki/Decision-Records-on-Solutions-Not-Implemented).
 
-#### Issue
-- [Link to Epic](https://github.com/hackforla/311-data/issues/1877) 
+#### Issues
+- [Epic: Prettier Code Formatting #1877](https://github.com/hackforla/311-data/issues/1877) 
 - [ER: Codebase Formatting Standards #1877](https://github.com/hackforla/311-data/issues/1872)
 
 #### Problem Statement
