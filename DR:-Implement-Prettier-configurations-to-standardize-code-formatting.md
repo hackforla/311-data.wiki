@@ -1,9 +1,8 @@
 This is a record in the [Decision Records on Solutions Not Implemented](https://github.com/hackforla/311-data/wiki/Decision-Records-on-Solutions-Not-Implemented).
 
 #### Issue
-- #1872
-- [Link to Issue](https://github.com/hackforla/311-data/issues/1872) 
-- https://github.com/hackforla/311-data/issues/1872
+- [Link to Epic](https://github.com/hackforla/311-data/issues/1877) 
+- [ER: Codebase Formatting Standards](https://github.com/hackforla/311-data/issues/1872)
 
 #### Problem Statement
 Current code base does not currently have formatting standards enforced. This is deteriorating the health of the code by reducing readability, causing unnecessary diff changes, and increasing maintenance time.
