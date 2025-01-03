@@ -39,7 +39,7 @@ Personas: [Civilian](https://drive.google.com/file/d/1HUhZeuQmt1hcx9VLqDFN3EXmGq
 [Product Road Map](https://docs.google.com/spreadsheets/d/1TipvVwhifg9vFwaLBvJJRC6B2Kpjj1AULDGl5hWVV2o/edit?usp=sharing)  
 [Feature List by Persona](https://docs.google.com/document/d/1DU6tN1xrBimskMpmKaCGntfJA6UxVwVaq0wa2lniqB0/edit)  
 [Decision Records](https://github.com/hackforla/311-data/wiki/Decision-Records)  
-Emergent Requirements(WIP)
+[Emergent Requests](https://github.com/hackforla/311-data/wiki/Emergent-Request)  
 
 ### External
 [Mayor's Sustainable Development Goals](https://sdg.lamayor.org/)  
