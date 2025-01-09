@@ -30,6 +30,7 @@
 | Robleh Farah       | Product Manager                            | [https://www.linkedin.com/in/farahrobleh/](https://www.linkedin.com/in/farahrobleh/)          |
 | Dorian Deptuch     | Fullstack Dev                              |                                                                                               |
 | Sumit Sharma       | Product Manager                            | [https://www.linkedin.com/in/palak-keni/](https://www.linkedin.com/in/palak-keni/)            |
+| Efren Marin | Fullstack Dev | [https://www.linkedin.com/in/efren-marin/](https://www.linkedin.com/in/efren-marin/) |
 
 ## Former Team Members
 
