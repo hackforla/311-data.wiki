@@ -14,8 +14,6 @@ A team of excellent engineers developing the 311-Data application.
 
 ****
 ### HOW OUR TEAMS COLLABORATE:
-![311-Data_Teams-Processes](https://github.com/user-attachments/assets/9a8cf37d-f942-4156-b839-675ceee87d5b)
 
-
-
+![311-Data_Teams-Process](https://github.com/user-attachments/assets/71fd6ece-0a5b-40f7-99a6-d33f6fff682e)
 
