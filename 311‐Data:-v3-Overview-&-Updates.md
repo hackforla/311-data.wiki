@@ -1,0 +1,25 @@
+# MAP
+
+
+### Priorities for updating Functionality of the Map
+**Step 1:** Implement new data ingestion 
+  
+        1.1 Socrata API
+
+        1.2 Huggingface repo > DuckDb
+
+
+**Step 2.** Make Map BLANK when first loaded
+
+
+**Step 3.** Cluster the requests
+
+
+-- 
+
+
+
+
+
+
+
