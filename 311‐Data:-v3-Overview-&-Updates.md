@@ -5,6 +5,8 @@ This page is under construction (as of 2025-02-05)
 
 
 ### Priorities for updating Functionality of the Map
+
+#### DEV
 **Step 1:** Implement new data ingestion 
   
         1.1 Socrata API
@@ -21,7 +23,10 @@ This page is under construction (as of 2025-02-05)
 -- 
 
 
-
+####DESIGN
+- - -
+- - -
+- - -
 
 
 
