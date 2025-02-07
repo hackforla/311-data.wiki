@@ -18,6 +18,17 @@ Using .jsx explicitly signals that a file contains JSX and needs transformation.
 This avoids the ambiguity of whether a .js file should be treated as JSX or plain JavaScript.
 
 ***
-
 ### Summary
 Vite enforces .jsx to optimize performance by skipping unnecessary AST transformations on .js files, ensuring a faster development experience.
+
+### Resources
+* https://github.com/vitejs/vite/issues/13715#issuecomment-1623393713 quoting Evan You, creator of Vite
+* https://stackoverflow.com/a/76726872/6432160
+
+### Migrated Files
+- components/Map/index.jsx
+- components/common/ChipList/index.jsx
+- components/main/Desktop/CouncilSelector/index.jsx
+- components/main/Desktop/FilterMenu.jsx
+- components/main/Desktop/TypeSelector/index.jsx
+- components/main/Desktop/index.jsx
