@@ -8,8 +8,8 @@ If Vite allowed JSX in .js files, it would have to parse every .js file using an
 **Performance Optimization**\
 By requiring JSX files to use the .jsx extension, Vite can:
 
-Quickly determine which files need JSX transformation.
-Skip heavy AST parsing for regular .js files, making builds and hot module replacement (HMR) faster.
+* Quickly determine which files need JSX transformation.
+* Skip heavy AST parsing for regular .js files, making builds and hot module replacement (HMR) faster.
 
 ***
 
@@ -19,11 +19,12 @@ This avoids the ambiguity of whether a .js file should be treated as JSX or plai
 
 ***
 ### Summary
-Vite enforces .jsx to optimize performance by skipping unnecessary AST transformations on .js files, ensuring a faster development experience.
+Vite enforces .jsx to optimize performance by skipping unnecessary  on .js files, ensuring a faster development experience.
 
 ### Resources
 * https://github.com/vitejs/vite/issues/13715#issuecomment-1623393713 quoting Evan You, creator of Vite
 * https://stackoverflow.com/a/76726872/6432160
+* [https://stackoverflow.com/questions/6235085/what-is-an-ast-transformation](https://stackoverflow.com/questions/6235085/what-is-an-ast-transformation)
 
 ### Migrated Files
 - components/Map/index.jsx
