@@ -1,7 +1,7 @@
 Traditionally, React components may be written in either .js or .jsx files. Our new build tool, Vite, requires that all files containing React components have the .jsx extension. This practice helps to prevent errors during Vite's static analysis of imported files.
 
 **Avoiding Unnecessary Processing**\
-If Vite allowed JSX in .js files, it would have to parse every .js file using an AST transformation, just in case it contained JSX. This would introduce significant performance costs, slowing down the development server.
+If Vite allowed JSX in .js files, it would have to parse every .js file using an [AST transformation](https://stackoverflow.com/questions/6235085/what-is-an-ast-transformation), just in case it contained JSX. This would introduce significant performance costs, slowing down the development server.
 
 ***
 
