@@ -7,4 +7,4 @@ Diagram of our Kanban Board process and general description of each Issue status
 ### Missing: In-Review status && updating Questions status requirements
 
 
-![311-Data_Kanban-Board](https://github.com/user-attachments/assets/d9d1dbaa-ba82-4dcc-a724-5edab88c265f)
+![311-Data_Kanban-Board_2 10](https://github.com/user-attachments/assets/d00d1f85-5af0-4385-ba1b-0231a24d2678)
