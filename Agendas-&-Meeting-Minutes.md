@@ -1,3 +1,8 @@
+### 2025-03-14 Note
+- PMs and UXR have decided that this page will probably get cleaned up in the next few months. Most of the content will be reorganized into a more correct location
+
+---
+
 # 2020
 August 2020 - Beta UX Interviews
 * [Interview 1 Summary](https://github.com/hackforla/311-data/wiki/20200810-UX-Interview-(Elida-Mendez)) 
