@@ -5,8 +5,8 @@
 
 # 2020
 August 2020 - Beta UX Interviews
-* [Interview 1 Summary](https://github.com/hackforla/311-data/wiki/20200810-UX-Interview-1) 
-* [Interview 2 Summary](https://github.com/hackforla/311-data/wiki/20200812-UX-Interview-2)
+* [Interview 1 Summary](https://docs.google.com/document/d/1s-VBNX9jr1Px6toP-ZQHH8cNVEH-ItbiAvAx8S62_NA/edit?usp=sharing) 
+* [Interview 2 Summary](https://docs.google.com/document/d/1w4g1W5H0AZhL1Or0ubCDvS-0XkevSIcs1NjtskQVGFI/edit?usp=sharing)
 
 [May 2020 - Database Q&A](https://github.com/hackforla/311-data/wiki/20200507---DB-Q&A-Notes)  
 [April 2020 - NC Workshop](https://github.com/hackforla/311-data/wiki/20200414-NC-Workshop-Meeting-Minutes)  
