@@ -14,6 +14,6 @@ Start here to find details about specific research
 * Research Glossary
 
 # Research GitHub Issues
-[311 data Project Board - research view](https://github.com/orgs/hackforla/projects/63/views/8)
-[311 data Project Board - ready for research lead view](https://github.com/orgs/hackforla/projects/63/views/18)
-[How to writer a UX Research issue](https://github.com/hackforla/311-data/wiki/How-to-Write-a-UX-Research-Issue)
+* [311 data Project Board - research view](https://github.com/orgs/hackforla/projects/63/views/8)
+* [311 data Project Board - ready for research lead view](https://github.com/orgs/hackforla/projects/63/views/18)
+* [How to writer a UX Research issue](https://github.com/hackforla/311-data/wiki/How-to-Write-a-UX-Research-Issue)
