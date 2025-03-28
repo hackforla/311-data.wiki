@@ -5,7 +5,7 @@
 
 <details>
   <summary>
-    <a href="https://github.com/hackforla/311-data/wiki/311-Research-Home">UX Research</a>
+    <a href="https://github.com/hackforla/311-data/wiki/Research">UX Research</a>
   </summary>
 
   ⚠️ This section is WIP ⚠️ 
