@@ -8,7 +8,7 @@
     <a href="https://github.com/hackforla/311-data/wiki/Research">UX Research</a>
   </summary>
 
-  ⚠️ This section is WIP ⚠️ 
+  ⚠️ This section is under construction
 
 </details>
 
