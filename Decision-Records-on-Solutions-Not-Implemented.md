@@ -14,3 +14,4 @@ This is a record in the [Decision Records on Solutions Not Implemented](https://
 This page is part of the [Decision Record](https://github.com/hackforla/311-data/wiki/Decision-Records) section of the wiki
 ```
 # Records
+* ⛔[DR: Implement Prettier configurations to standardize code formatting](https://github.com/hackforla/311-data/wiki/DR:-Implement-Prettier-configurations-to-standardize-code-formatting)
