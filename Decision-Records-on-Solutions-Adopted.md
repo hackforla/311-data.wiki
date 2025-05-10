@@ -15,8 +15,8 @@ This page is part of the [Decision Record](https://github.com/hackforla/311-data
 ```
 
 ### Wiki Navigation
-- [Decision Records Home](https://github.com/hackforla/311-data/wiki/Decision-Records)
-- [Decision Records on Solutions Not Implemented](https://github.com/hackforla/311-data/wiki/Decision-Records-on-Solutions-Not-Implemented)
+- 🏠[DR Home](https://github.com/hackforla/311-data/wiki/Decision-Records)
+- ⛔[DR Not Implemented](https://github.com/hackforla/311-data/wiki/Decision-Records-on-Solutions-Not-Implemented)
 
 # Records
 - [DR: Upgrade to Vite from webpack](https://github.com/hackforla/311-data/wiki/DR:-Upgrade-to-Vite-from-webpack)
