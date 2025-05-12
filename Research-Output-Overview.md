@@ -1,6 +1,6 @@
 # 311 Data - Research Output Overview
 
-This is a summary of the research done on the 311 data projects. As older projects have less documentation, we have only been able to include what's currently available. Please note that Research plan numbers 7-9 are not in use.
+This is a summary of the research done on the 311 data project. As older studies have less documentation, we have only been able to include what's currently available. Please note that Research plan numbers 7-9 are not in use.
 
 | Research Project  | Summary | Timeline & Status | Links | Participant Type |
 | ------------- | ------------- | --------------- | ------------- | ------------- |
