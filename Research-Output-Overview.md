@@ -16,5 +16,5 @@ This page will house all the research done by the 311 Data UX Research team. It'
 # Issue Links
 * [All research issues & epics](https://github.com/orgs/hackforla/projects/63/views/8)
 
-Related Wiki Pages
-[Research Home page](https://github.com/hackforla/311-data/wiki/Research)
+# Related Wiki Pages
+* [Research Home page](https://github.com/hackforla/311-data/wiki/Research)
