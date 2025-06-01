@@ -18,12 +18,12 @@ For open pull requests, developers are expected to provide an initial review bef
 
 #### Notification Schedule
 
-The scheduled reminders are set up on the [311 Data Team's Scheduled Reminders page on Github](https://github.com/orgs/hackforla/teams/311-data-write/settings/reminders/), configured to push updates to Slack when any new pull requests emerge. This specific scheduled reminder is set to push daily notifications anytime between 9 AM to 9 PM PST throughout the week. These Github notifications are delivered to the `#311-data-engineering` channel on Slack, reaching the targeted audience of developers and reviewers.
+The scheduled reminders are set up on the [311 Data Team's Scheduled Reminders page on Github](https://github.com/orgs/hackforla/teams/311-data-write/settings/reminders/), configured to push updates to Slack when any new pull requests emerge. This specific scheduled reminder is set to run 1x / wk on Wednesdays at 9 AM PT. These Github notifications are delivered to the `#311-data-engineering` channel on Slack, reaching the targeted audience of developers and reviewers.
 
 #### Notification Details
 Notifications are sent to Slack for the following: pull requests that require review requests, and reminders to PR authors after one review is completed.
 
- The following pull requests are **not** included in the notification schedule: requests that are in draft mode and requests that already have 2 or more approvals.
+The following pull requests are **not** included in the notification schedule: PRs starting with `WIP`, requests that are in draft mode and requests that already have 2 or more approvals.
 
 ### Feasibility Determination
 
