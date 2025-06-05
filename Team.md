@@ -21,8 +21,6 @@
 |Shu|Design| |
 |Tracy Nguyen|Dev|linkedin.com/in/tracy-n|
 |Efren Marin|Dev| |
-|Gillian Terzis|Design| |
-|Dana Chou|Design|https://www.linkedin.com/in/danachou/|
 |Audreen Fune|Research|https://www.linkedin.com/in/audreen-fune-4865b8239/|
 
 ## Former Team
@@ -72,6 +70,7 @@
 |Crystal Juarez|Design|-|
 |Dan Wang|PM|linkedin.com/in/danwang0|
 |Dana Chen|REPLACE UI/UX|linkedin.com/in/danarchen|
+|Dana Chou|Design|https://www.linkedin.com/in/danachou/|
 |Daniel Garcia |Data|linkedin.com/in/danvgar|
 |Daniel Torres|Dev|linkedin.com/in/dtorres09|
 |Danielle Rubio|Design|linkedin.com/in/daniellemrubio|
@@ -87,6 +86,7 @@
 |Genna Erlikhman|Data|-|
 |George Jreig|Data|linkedin.com/in/georgejreig|
 |George Su|Dev|linkedin.com/in/george-su|
+|Gillian Terzis|Design| |
 |Graem Krietzman|PM|linkedin.com/in/graem-krietzman|
 |Hannah Livnat|Dev|linkedin.com/in/hannah-livnat|
 |Henry Pak|Dev|linkedin.com/in/pakhenry|
