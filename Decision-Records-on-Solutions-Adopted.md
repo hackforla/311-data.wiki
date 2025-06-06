@@ -20,3 +20,4 @@ This page is part of the [Decision Record](https://github.com/hackforla/311-data
 
 # Records
 - [DR: Upgrade to Vite from webpack](https://github.com/hackforla/311-data/wiki/DR:-Upgrade-to-Vite-from-webpack)
+- [DR: Add decision record for Pull Request Slack notifications](https://github.com/hackforla/311-data/wiki/DR:-Add-decision-record-for-Pull-Request-Slack-notifications)
