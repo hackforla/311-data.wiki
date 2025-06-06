@@ -8,3 +8,4 @@ Decision Records are wiki pages that document the process of incorporating or re
 
 ### All the decision records
 * ⛔[DR: Implement Prettier configurations to standardize code formatting](https://github.com/hackforla/311-data/wiki/DR:-Implement-Prettier-configurations-to-standardize-code-formatting)
+* ✅[DR: Add decision record for Pull Request Slack notifications](https://github.com/hackforla/311-data/wiki/DR:-Add-decision-record-for-Pull-Request-Slack-notifications)
