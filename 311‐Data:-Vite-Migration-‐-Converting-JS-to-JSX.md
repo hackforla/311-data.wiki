@@ -35,3 +35,6 @@ Vite enforces .jsx to optimize performance by skipping unnecessary  on .js files
 - components/main/Desktop/FilterMenu.jsx
 - components/main/Desktop/TypeSelector/index.jsx
 - components/main/Desktop/index.jsx
+
+### Related 311 Tickets
+- [DEV - Write documentation requiring React components to have .jsx extension instead of .js #1823](https://github.com/hackforla/311-data/issues/1823)
