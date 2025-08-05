@@ -23,8 +23,8 @@ Vite enforces .jsx to optimize performance by skipping unnecessary  on .js files
 
 ### Resources
 
-- 🌐 https://github.com/vitejs/vite/issues/13715#issuecomment-1623393713
-  - quoting Evan You, creator of Vite
+- 🌐 [Why only .jsx extension works with Vite not .js extension in React?](https://github.com/vitejs/vite/issues/13715#issuecomment-1623393713)
+  - quotes [Twitter Post](https://x.com/youyuxi/status/1362050255009816577) by Evan You, creator of Vite
 - 🌐 [What is an AST Transformation? - Stack Overflow](https://stackoverflow.com/questions/6235085/what-is-an-ast-transformation)
 - 🌐 [How to configure Vite to allow JSX syntax in JS files? - StackOverflow](https://stackoverflow.com/a/76726872/6432160)
 
