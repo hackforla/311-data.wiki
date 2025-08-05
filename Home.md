@@ -9,21 +9,20 @@
 ### Project Definition
 The 311 Data project seeks to empower local Neighborhood Councils to improve the ideation and analysis of their initiatives using the wealth of publicly available 311 data. We partnered with the Los Angeles Department of Neighborhood Empowerment and LA Neighborhood Councils to co-create and iterate analysis and tools (see 311-Data.org) to provide neighborhoods with actionable information at the local level through real time visualizations and comparison tools.
 
-### When and where do we meet?
-- Product Planning: 1st Wednesday each month - 7:00 PM (PST) - Team Leads and PMs
-- General Team Meeting: Wednesday - 7:00 PM (PST) - All Members 
-- Product Team Meeting: Thursdays - 7:00 PM (PST) - Product Managers, Leads (per request)
-- Dev Team Meeting: Saturdays - 10:00 AM (PST) - Developers, Dev Leads
-
-
-### Learn About Our Product
+### Learn More About Our Product
 * [Product Overview](https://github.com/hackforla/311-data/wiki/Introduction-to-Our-Product)
 * [Introduction to Our Users](https://github.com/hackforla/311-data/wiki/Introduction-to-Our-Users)
 
-### New Here? Start with Onboarding
+### Join Us
 * [Joining the 311-Data Team](https://github.com/hackforla/311-data/wiki/Joining-the-311-Team)
 * [How to Communicate with the Team](https://github.com/hackforla/311-data/wiki/How-to-Communicate-with-the-Team)
 * [How the Hack for LA Kanban Board Works](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit)
+
+### When and where do we meet?
+- Product Planning: 1st Wednesday each month, 7:00 PM - 8:00 PM PST
+- General Team Meeting: Wednesday, 7:00 PM - 8:00 PM PST
+- Product Team Meeting: Thursdays, 7:00 PM - 8:00 PM PST
+- Dev Team Meeting: Wednesdays, 6:00 PM - 7:00 PM PST
 
 ### Navigating GitHub
 * [How to Read and Interpret Labels](https://github.com/hackforla/311-data/wiki/How-to-Read-and-Interpret-Labels)
