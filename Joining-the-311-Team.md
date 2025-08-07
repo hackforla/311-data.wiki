@@ -7,7 +7,7 @@ If you have not read the [Guide for New Volunteers](https://github.com/hackforla
 
 1. Join the [#311-data](https://hackforla.slack.com/archives/CJY4R382X) Slack channel and introduce yourself
 1. Send [Ryan](https://hackforla.slack.com/team/U052L9R6ETD) a slack message with an introduction including the following information: name, role, email, GitHub handle and phone number. 
-1. Read [How Hack for LA Uses Kanban](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit)
+1. Read the [Introduction to our Product](https://github.com/hackforla/311-data/wiki/Introduction-to-Our-Product) and [How Hack for LA Uses Kanban](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit)
 1. Read specific steps on how to onboard for your role 
 
 ## Additional details by role 
