@@ -10,6 +10,11 @@
 
   ⚠️ This section is under construction
 
+<ul>
+    <li>
+      <a href="https://github.com/hackforla/311-data/wiki/Research-Output-%E2%80%90-Summary-Table">Research Summary Table</a>    
+    </li>
+</ul>
 </details>
 
 <details>
