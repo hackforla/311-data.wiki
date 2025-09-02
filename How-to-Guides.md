@@ -1,0 +1,1 @@
+[How to Create Issues](https://github.com/hackforla/311-data/wiki/How-to-Create-Issues) 
