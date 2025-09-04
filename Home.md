@@ -28,6 +28,10 @@ The 311 Data project seeks to empower local Neighborhood Councils to improve the
 * [How to Read and Interpret Labels](https://github.com/hackforla/311-data/wiki/How-to-Read-and-Interpret-Labels)
 * [Getting the Most Out of GitHub Issues](https://www.hackforla.org/guide-pages/github-issues)
 
+### How to Guides
+* **Read First**: [How to Create Issues](https://github.com/hackforla/311-data/wiki/How-to-Create-Issues)
+* [How to Recruit](https://github.com/hackforla/311-data/issues/1410)
+
 ### Issue Formatting
 * **Read First**: [How to Create Issues](https://github.com/hackforla/311-data/wiki/How-to-Create-Issues) 
 * [Writing an Issue - Data Science](https://github.com/hackforla/311-data/wiki/How-to-Write-an-Issue-for-a-Data-Scientist)
