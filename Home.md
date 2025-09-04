@@ -46,7 +46,7 @@ Check for missing labels
 - [Milestone](https://github.com/hackforla/311-data/issues?q=is%3Aopen+is%3Aissue+no%3Amilestone+-label%3A%22Milestone%3A+Missing%22+)
 - [no project](https://github.com/hackforla/311-data/issues?q=is%3Aissue+is%3Aopen+no%3Aproject)
 
-### Role-Specific Onboarding
+### Onboarding
 * [Developer](https://github.com/hackforla/311-data/wiki/How-to-Join-the-Engineering-Team)
 * [UI/UX Design Team](https://github.com/hackforla/311-data/wiki/Joining-the-UI-UX-Team-at-311-Data)
 * [UI/UX Research Team](https://github.com/hackforla/311-data/wiki/Joining-the-UI-UX-Research-Team)
