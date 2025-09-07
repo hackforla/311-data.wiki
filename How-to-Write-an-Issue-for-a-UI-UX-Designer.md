@@ -15,6 +15,12 @@ This page explains how to create design tickets using the **Blank Design Issue T
 
 ---
 
+## Emphasis on Iteration
+
+Design work should be **documented week to week**. Each iteration shows progress, captures feedback, and keeps everyone aligned. Think of iteration sections as a running log of design decisions — valuable for PMs, engineers, and future reference.  
+
+---
+
 ## Using the Design Issue Template
 
 When opening a design ticket, use the **Blank Design Issue Template** provided in GitHub. Below are the key sections and how to complete them:  
@@ -50,11 +56,6 @@ When opening a design ticket, use the **Blank Design Issue Template** provided i
 
 ---
 
-## Emphasis on Iteration
-
-Design work should be **documented week to week**. Each iteration shows progress, captures feedback, and keeps everyone aligned. Think of iteration sections as a running log of design decisions — valuable for PMs, engineers, and future reference.  
-
----
 
 ## Best Practices
 
