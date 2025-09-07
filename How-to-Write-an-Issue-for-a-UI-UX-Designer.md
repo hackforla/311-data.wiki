@@ -6,7 +6,7 @@ This page explains how to create design tickets using the **Blank Design Issue T
 
 ## How to Use This Template
 
-- **Overview:** Write a 1–2 sentence “X for Y” summary (e.g., *“We need to update the nav header to work for mobile devices.”*).  
+- **Overview:** Write a 1–2 sentence “X for Y” summary (e.g., *“We need to update the nav header so that users on mobile devices can view and dismiss the header.”*).  
 - **Action Items:** Break down the design work into a checklist of specific requirements and steps.  
 - **Design Iterations:** Add a new section each week with notes and screenshots; use the dropdown snippet provided.  
 - **In Progress/In Review:** Move tickets between these states to reflect status for PMs and teammates.  
