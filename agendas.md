@@ -1,13 +1,13 @@
 ### Weekly Agendas
-- [PM](https://github.com/hackforla/311-data/issues/1902)
-- [General](https://github.com/hackforla/311-data/issues/1907)
-- [Dev](https://github.com/hackforla/311-data/issues/1909)
+- [PM](https://github.com/hackforla/311-data/issues/2063)
+- [General](https://github.com/hackforla/311-data/issues/2064)
+- [Dev](https://github.com/hackforla/311-data/issues/2066)
 
 ### Once Per Month
-- [Product Planning](https://github.com/hackforla/311-data/issues/1908)
+- [Product Planning](https://github.com/hackforla/311-data/issues/2065)
 
 ### Unused / As-Needed
-- https://github.com/hackforla/311-data/issues/1913
+- https://github.com/hackforla/311-data/issues/2067
 
 
 ### Label: "Feature: agenda" 
